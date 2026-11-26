@@ -245,6 +245,16 @@ Rehberler kişisel kullanım ve bilgilendirme amaçlıdır; uygulama sürümleri
 
 ---
 
+## Web Sitesi (GitHub Pages)
+
+Bu depo GitHub Pages ile (Jekyll, varsayılan tema) yayınlanır: https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/
+
+- `_config.yml`: site başlığı, açıklama, dil (`tr`), `jekyll-seo-tag` (canonical, Open Graph, JSON-LD) ve `jekyll-sitemap` (`/sitemap.xml`).
+- `_includes/head-custom.html`: merkezi ziyaret sayacı (`t.js`, çerezsiz) ve GA4 (`ga.js`, `<meta name="ga-id">`); DNT / GPC açıksa ikisi de çalışmaz.
+- `llms.txt`: yapay zeka ajanları için rehber listesi; yeni rehber eklenince buraya da eklenir. `robots.txt` yalnız belgedir (proje sitelerinde crawler'lar kullanıcı sitesinin kökündeki `robots.txt`'i okur).
+
+---
+
 ## Sorumluluk Reddi
 
 Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar ve eklentiler:

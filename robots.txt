@@ -1,0 +1,25 @@
+# Önerdiğim Uygulama ve Eklentiler (GitHub Pages proje sitesi) - herkese açık; tüm tarayıcılara izin var.
+# Not: Proje sitelerinde crawler'lar yalnız https://dogukannparlak.github.io/robots.txt dosyasını okur;
+# bu dosya belgeleme ve kullanıcı sitesi deposuna taşınabilmesi için burada durur.
+
+User-agent: *
+Allow: /
+
+# ── AI arama / yanıt motoru ve kullanıcı adına gezen ajanlar ──
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# ── AI eğitim / veri seti tarayıcıları (izin Doğukan'ın kararı; kapatmak için Allow yerine Disallow: /) ──
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/sitemap.xml

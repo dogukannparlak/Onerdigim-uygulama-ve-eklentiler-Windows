@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Alt tuşuna basılı tutarak pencereleri başlık çubuğuna tıklamadan taşımanı ve yeniden boyutlandırmanı sağlar.
 
-1.67 · Windows 10/11 · Ücretsiz · Sistem Araçları
+1.68 · Windows 10/11 · Ücretsiz · Sistem Araçları
 
 ---
 
@@ -114,4 +114,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-23*
+*Son güncelleme: 2026-11-29*

@@ -99,9 +99,9 @@ winget install RevoUninstaller.RevoUninstaller
 ## 🔗 Faydalı Bağlantılar
 
 - 🌐 [Resmi Web Sitesi](https://www.revouninstaller.com/)
-- 📥 [Free İndirme](https://www.revouninstaller.com/free-download/)
-- 📖 [Nasıl Yapılır Rehberleri](https://www.revouninstaller.com/support/how-to-guides/)
-- ❓ [SSS](https://www.revouninstaller.com/support/faq/)
+- 📥 [Free İndirme](https://www.revouninstaller.com/revo-uninstaller-free-download/)
+- 📖 [Nasıl Yapılır Rehberleri](https://www.revouninstaller.com/support/#howto)
+- ❓ [SSS](https://www.revouninstaller.com/support/#faq)
 
 ---
 
@@ -127,4 +127,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

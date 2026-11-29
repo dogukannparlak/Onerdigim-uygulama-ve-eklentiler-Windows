@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Microsoft'un resmi Windows sistem araçları paketi; pencere yönetimi, hızlı başlatıcı, OCR, renk seçici ve onlarca yardımcı modül sunar.
 
-0.9x · Windows 10/11 · MIT / ücretsiz · Sistem araçları
+0.102 · Windows 10/11 · MIT / ücretsiz · Sistem araçları
 
 ---
 
@@ -969,7 +969,7 @@ Get-WinEvent -LogName Application -MaxEvents 10 | Where-Object { $_.ProviderName
 - 🌐 [Resmi Dokümantasyon (TR)](https://learn.microsoft.com/tr-tr/windows/powertoys/)
 - 💾 [GitHub](https://github.com/microsoft/PowerToys)
 - 📦 [GitHub Releases](https://github.com/microsoft/PowerToys/releases)
-- 🏪 [Microsoft Store](https://apps.microsoft.com/detail/XP89DCGQGKSL6D)
+- 🏪 [Microsoft Store](https://apps.microsoft.com/detail/XP89DCGQ3K6VLD)
 - 📦 [WinGet paketi](https://winget.run/pkg/Microsoft/PowerToys)
 
 ---
@@ -996,4 +996,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-23*
+*Son güncelleme: 2026-11-29*

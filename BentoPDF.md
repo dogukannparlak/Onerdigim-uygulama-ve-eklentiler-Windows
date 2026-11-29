@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Dosyalarını sunucuya yüklemeden tarayıcıda PDF birleştirme, bölme, sıkıştırma ve dönüştürme yapan gizlilik odaklı araç seti.
 
-2.8.4 · Web (tarayıcı) · Açık kaynak (AGPL) · PDF Araçları
+2.8.12 · Web (tarayıcı) · Açık kaynak (AGPL) · PDF Araçları
 
 ---
 
@@ -121,4 +121,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

@@ -462,13 +462,12 @@ Brave Shields ile birlikte hangi eklentilerin çalışacağını ve tarayıcı d
 
 #### Manifest V2 uzantıları
 
-Chrome Web Store Manifest V2'yi kaldırsa bile Brave seçili MV2 eklentilerini kendi sunucularında barındırır. İçerik Brave tarafından denetlenmez; resmi eklenti sayfasından bilgi al.
+Chrome Web Store Manifest V2 eklentilerini kaldırsa bile Brave dört MV2 eklentisini (AdGuard, uBlock Origin, uMatrix, NoScript) kendi sunucusunda barındırır; bunlar Chrome Web Store'dan kurulmaz. Brave bu desteği "best-effort" olarak tanımlıyor ve garanti vermiyor ([Brave blog](https://brave.com/blog/brave-shields-manifest-v3/)).
 
 **uBlock Origin (tam sürüm) kurulumu:**
 
 1. `brave://settings/extensions/v2` adresine git
-2. **uBlock Origin'i etkinleştir** anahtarını aç
-3. Gerekirse [Chrome Web Store - uBlock Origin](https://chromewebstore.google.com/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm) üzerinden kurulumu tamamla
+2. Listeden uBlock Origin'i indirip etkinleştir
 
 
 | Eklenti           | Önerilen | Açıklama                                                                                                               |
@@ -602,4 +601,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-24*
+*Son güncelleme: 2026-11-29*

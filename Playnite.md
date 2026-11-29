@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Steam, Epic, GOG, Xbox ve diğer platformlardaki oyunlarını tek kütüphanede toplayan açık kaynak oyun başlatıcısı.
 
-10.53 · Windows 10/11 · MIT / ücretsiz · Oyun
+10.66 · Windows 10/11 · MIT / ücretsiz · Oyun
 
 ---
 
@@ -135,4 +135,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

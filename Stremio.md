@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Film, dizi ve canlı yayın içeriklerini eklentilerle tek arayüzde toplayan modern medya merkezi.
 
-4.4.x · Windows / Android · Ücretsiz · Medya / Streaming
+5.0.x · Windows / Android · Ücretsiz · Medya / Streaming
 
 ---
 
@@ -49,7 +49,7 @@ winget install Stremio.Stremio
 
 1. **Hesap oluştur:** Uygulamayı aç → ücretsiz hesap oluştur veya giriş yap
 2. **Senkron:** Ayarlardan bulut senkronizasyonunun açık olduğunu doğrula
-3. **Resmi eklentiler:** Puzzle ikonu → **Add-ons** → YouTube, OpenSubtitles, WatchHub kur
+3. **Resmi eklentiler:** Sol menüde **Add-ons** (puzzle ikonu) → YouTube, OpenSubtitles, WatchHub kur
 4. **Trakt (isteğe bağlı):** Trakt.tv hesabın varsa Trakt eklentisini bağla
 
 > 💡 Eklenti kurduğunda ayarlar hesabına kaydedilir; başka cihazda giriş yapınca otomatik gelir.
@@ -71,6 +71,8 @@ winget install Stremio.Stremio
 | **Pano** | Devam eden diziler, yeni bölümler, öneriler |
 | **Keşfet** | Arama, tür filtreleri, popüler içerikler |
 | **Kütüphane** | Eklediğin film/diziler, izleme durumu |
+| **Takvim** | Yaklaşan bölümler ve çıkış tarihleri |
+| **Add-ons** | Eklenti kurma ve yönetme |
 
 ---
 
@@ -87,7 +89,7 @@ Stremio'nun asıl gücü eklentilerdedir. Eklentiler sunucu tarafında çalış�
 
 ### Eklenti kurma
 
-1. Sol üstteki **puzzle** ikonuna tıkla → **Add-ons**
+1. Sol menüden **Add-ons** (puzzle ikonu) sekmesini aç
 2. Listeden **Install** ile kur
 3. Veya yapılandırma linkini yapıştır (Torrentio gibi)
 
@@ -153,4 +155,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

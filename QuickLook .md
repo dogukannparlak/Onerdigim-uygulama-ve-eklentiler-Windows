@@ -31,7 +31,7 @@ QuickLook, Dosya Gezgini, masaüstü ve Aç/Kaydet pencerelerinde seçili dosyay
 2. **QuickLook** ara (yayıncı: Paddy Xu)
 3. **Al** veya **Yükle** butonuna tıkla
 
-[Store bağlantısı](https://www.microsoft.com/store/apps/9NV4BS3L1H4S)
+[Store bağlantısı](https://apps.microsoft.com/detail/9NV4BS3L1H4S)
 
 > Otomatik güncelleme ve kolay kaldırma için Store sürümü tercih edilir.
 
@@ -95,7 +95,7 @@ winget install QL-Win.QuickLook
 
 ## 🔗 Faydalı Bağlantılar
 
-- 🏪 [Microsoft Store](https://www.microsoft.com/store/apps/9NV4BS3L1H4S)
+- 🏪 [Microsoft Store](https://apps.microsoft.com/detail/9NV4BS3L1H4S)
 - 💾 [GitHub Sayfası](https://github.com/QL-Win/QuickLook)
 - 📦 [Son Sürüm (Release)](https://github.com/QL-Win/QuickLook/releases/latest)
 - 🔌 [Plugin Listesi](https://github.com/QL-Win)
@@ -124,4 +124,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

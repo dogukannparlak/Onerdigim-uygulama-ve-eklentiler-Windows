@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Windows'un gizli ayarlarına, sistem araçlarına ve optimizasyon seçeneklerine tek arayüzden erişmeni sağlayan ücretsiz sistem yönetim aracı.
 
-2.x · Windows 10/11 · Ücretsiz · Sistem yönetimi
+3.x · Windows 10/11 · Ücretsiz (isteğe bağlı ücretli eklenti) · Sistem yönetimi
 
 ---
 
@@ -23,9 +23,13 @@ WinToys sol menüsünde 6 sekme vardır; rehber bu yapıya göre düzenlenmişti
 - **Sağlık** - Temizlik, güncelleme, onarım (DISM/SFC/CHKDSK), pil raporu
 - **İnce Ayarlar** - Masaüstü, Explorer, gizlilik, reklam ve sistem tweak'leri
 
+> 📝 WinToys 3.0'da (Kasım 2026) bazı adlar değişti: **Performans** sayfası artık **Optimizations**, **Uygulamalar** sayfası **Uninstaller**, Giriş'teki **Sistem** kartı **Platform**. Ayrıca bir **Ayarlar (Settings)** sayfası eklendi. Bu rehberdeki başlıklar eski adları kullanır; menüde bulamazsan yeni adına bak. Profil içe/dışa aktarma gibi bazı özellikler isteğe bağlı ücretli **Wintoys+** eklentisinin parçasıdır; temel uygulama ücretsizdir.
+
 ---
 
 ## 📥 İndirme ve Kurulum
+
+WinToys kapalı kaynaklıdır ve GitHub'da yayımlanmaz; geliştiricinin resmi dağıtım kanalı Microsoft Store'dur.
 
 ### Yöntem 1: Microsoft Store ( Önerilen )
 
@@ -33,17 +37,19 @@ WinToys sol menüsünde 6 sekme vardır; rehber bu yapıya göre düzenlenmişti
 2. **WinToys** ara
 3. **Al** butonuna tıkla
 
+Doğrudan bağlantı: [apps.microsoft.com/detail/9P8LTPGCBZXD](https://apps.microsoft.com/detail/9P8LTPGCBZXD)
+
 ### Yöntem 2: WinGet (Terminal)
 
 ```powershell
-winget install "WinToys"
+winget install --id 9P8LTPGCBZXD --source msstore
 ```
 
 ### Yöntem 3: UniGetUI
 
 > UniGetUI açıkken arama çubuğuna **WinToys** yaz ve kur.
 
-**Alternatif:** [GitHub Releases](https://github.com/bogdandonduk/WinToys/releases) - kurulum dosyası (`WinToys-x.x.x-Setup.exe`) veya taşınabilir ZIP (`WinToys.exe`).
+**Çevrimdışı kurulum:** Geliştirici, MSIX paketiyle çevrimdışı kurulum için [ayrı bir rehber](https://bogdan-patraucean.github.io/about/wintoys/offline.html) yayımlıyor; rehber "ortalama kullanıcı için değil" uyarısıyla başlar. Gereken en düşük Windows sürümü 10.0.19044.1706'dır.
 
 ---
 
@@ -54,6 +60,18 @@ winget install "WinToys"
 3. **Giriş sayfasını incele:** Donanım kartları ve canlı istatistiklerle sistemin genel durumunu kontrol et
 
 > 💡 Tam liste göremiyorsan WinToys'u sağ tık → **Yönetici olarak çalıştır** ile aç.
+
+---
+
+## 🚀 Temel Kullanım
+
+1. Sol menüden ihtiyacına uygun sekmeyi aç
+2. Bir seçeneğin ne yaptığını anlamak için üzerine gel; açıklama tooltip olarak görünür
+3. Anahtarı değiştir; bazı ayarlar yeniden başlatma isteyebilir (3.0'da bekleyen ayarlar bildirim rozetiyle sol menüde sayılır)
+4. Bir ayarı geri almak için 3.0'daki geri yükleme penceresini kullan; uygulamayı ilk açtığından beri değişen ayarları listeler
+5. Uygulamalar ve Hizmetler listelerinde arama kutusuna hızlı geçmek için **Ctrl + F** kullanılabilir (3.0 ile geldi)
+
+> 💡 Her sekmenin ayrıntısı aşağıda. Hizmet, performans ve ince ayarlarda önce küçük değişiklik yap, sonucu gör.
 
 ---
 
@@ -581,7 +599,7 @@ Güvenlik riski taşıyabilecek gelişmiş ayarlar - dikkatli kullan.
 ## 🔗 Faydalı Bağlantılar
 
 - 🌐 [Resmi Web Sitesi](https://bogdan-patraucean.github.io/about/wintoys/)
-- 💾 [GitHub Releases](https://github.com/bogdandonduk/WinToys/releases)
+- 📦 [Çevrimdışı Kurulum Rehberi](https://bogdan-patraucean.github.io/about/wintoys/offline.html)
 - 📖 [Changelog](https://bogdan-patraucean.github.io/about/wintoys/changelog.html)
 - ❓ [SSS](https://bogdan-patraucean.github.io/about/wintoys/faq.html)
 - 🏪 [Microsoft Store](https://apps.microsoft.com/detail/9P8LTPGCBZXD)
@@ -590,7 +608,7 @@ Güvenlik riski taşıyabilecek gelişmiş ayarlar - dikkatli kullan.
 
 ## 📝 Notlar
 
-> WinToys'ta 6 sekme vardır (Giriş, Uygulamalar, Hizmetler, Performans, Sağlık, İnce Ayarlar) - hepsi bu rehberde anlatılır. Hizmet, performans, onarım ve ince ayarlarda acele etme; her seçeneğin üzerine gelince açıklama tooltip'i görünür. İnce Ayarlar bölümündeki **Benim ayarım** sütunu kişisel kurulumu yansıtır.
+> Bu rehber WinToys'un 6 sekmesini (Giriş, Uygulamalar, Hizmetler, Performans, Sağlık, İnce Ayarlar) 2.x arayüzüne göre anlatır; 3.0'daki yeni adlar yukarıdaki nottadır. Hizmet, performans, onarım ve ince ayarlarda acele etme; her seçeneğin üzerine gelince açıklama tooltip'i görünür. İnce Ayarlar bölümündeki **Benim ayarım** sütunu kişisel kurulumu yansıtır.
 
 ---
 
@@ -610,4 +628,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-23*
+*Son güncelleme: 2026-11-29*

@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Windows'ta birden fazla monitörün parlaklığını tek yerden, kaydırıcı ile kolayca ayarlamanı sağlar.
 
-4.14 · Windows 10/11 · Ücretsiz · Sistem Araçları
+4.16 · Windows 10/11 · Ücretsiz · Sistem Araçları
 
 ---
 
@@ -112,4 +112,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-23*
+*Son güncelleme: 2026-11-29*

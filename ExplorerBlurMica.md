@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Windows Dosya Gezgini'ne blur, Acrylic veya Mica efekti ekleyerek şeffaf, modern bir görünüm sağlar.
 
-2.0.1 · Windows 10/11 · Açık kaynak (LGPL/GPL) · Görsel / Kişiselleştirme
+2.1.0 · Windows 10/11 · Ücretsiz (LGPL-3.0 lisanslı depo) · Görsel / Kişiselleştirme
 
 ---
 
@@ -21,7 +21,7 @@ ExplorerBlurMica, yalnızca **Dosya Gezgini** pencerelerine cam benzeri arka pla
 - **RGBA renk kontrolü** - Karışım rengini ve şeffaflığı ince ayarla
 - **Temiz arayüz** - Adres çubuğu, scrollbar ve WinUI arka planlarını kaldır
 - **Hafif kurulum** - DLL kaydı; arka planda çalışan ayrı bir uygulama yok
-- **Ücretsiz ve açık kaynak** - GitHub'dan indirilir
+- **Ücretsiz** - GitHub'dan indirilir; geliştirici 2.0.0'dan beri tam kaynak kodu yayımlamadığını belirtiyor
 
 ---
 
@@ -132,7 +132,7 @@ a=120
 
 ## 📝 Notlar
 
-> ExplorerBlurMica bir shell extension'dır; yönetici haklarıyla kayıt edilir ve Explorer sürecine müdahale eder. Windows güncellemelerinden sonra efekt kaybolursa `register.cmd`'yi yeniden çalıştırmak yeterli olabilir. Resmi son sürüm Şubat 2024'ten beri 2.0.1; yeni Windows sürümlerinde uyumluluk sorunu yaşarsan GitHub Issues sayfasını kontrol et.
+> ExplorerBlurMica bir shell extension'dır; yönetici haklarıyla kayıt edilir ve Explorer sürecine müdahale eder. Windows güncellemelerinden sonra efekt kaybolursa `register.cmd`'yi yeniden çalıştırmak yeterli olabilir. Son sürüm 2.1.0 (Ekim 2026); yeni Windows sürümlerinde uyumluluk sorunu yaşarsan GitHub Issues sayfasını kontrol et.
 
 ---
 
@@ -152,4 +152,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

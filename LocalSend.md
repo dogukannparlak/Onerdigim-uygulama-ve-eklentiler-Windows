@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Aynı WiFi ağındaki cihazlar arasında internet veya bulut olmadan dosya paylaşmanı sağlar.
 
-1.17 · Windows / Android / iOS / macOS / Linux · Ücretsiz · Dosya Paylaşımı
+1.19 · Windows / Android / iOS / macOS / Linux · Ücretsiz · Dosya Paylaşımı
 
 ---
 
@@ -106,4 +106,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-23*
+*Son güncelleme: 2026-11-29*

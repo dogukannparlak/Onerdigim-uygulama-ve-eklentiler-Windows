@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Windows'ta toplu uygulama kurulumu, sistem tweak'leri, onarım araçları ve güncelleme politikalarını tek arayüzden yöneten ücretsiz PowerShell aracı.
 
-2026.x · Windows 10/11 · MIT / ücretsiz · Sistem yönetimi
+26.11.x · Windows 10/11 · MIT / ücretsiz · Sistem yönetimi
 
 ---
 
@@ -39,17 +39,11 @@ Bu rehberde 4 ana sekme anlatılır: **Install**, **Tweaks**, **Config**, **Upda
 irm "https://christitus.com/win" | iex
 ```
 
-Script indirilir ve WinUtil arayüzü açılır. Her çalıştırmada güncel sürüm çekilir; internet bağlantısı gerekir.
+Script indirilir ve WinUtil arayüzü açılır. Her çalıştırmada güncel sürüm çekilir; internet bağlantısı gerekir. Resmi sitedeki yönergeye göre Başlat düğmesine sağ tıklayıp **Terminal (Yönetici)** seçmen yeterlidir.
 
-### Yöntem 2: WinGet
+> Ayrı bir kurulum yok; WinUtil bir PowerShell betiği olarak çalışır ve kapatınca bellekten kalkar. Uygulanan değişiklikler kapattıktan sonra da kalır.
 
-```powershell
-winget install ChrisTitusTech.WinUtil
-```
-
-Kurulumdan sonra WinUtil'i yönetici PowerShell'den başlat.
-
-### Yöntem 3: GitHub Releases
+### Yöntem 2: GitHub Releases
 
 1. [github.com/ChrisTitusTech/winutil/releases](https://github.com/ChrisTitusTech/winutil/releases) adresine git
 2. `winutil.ps1` dosyasını indir
@@ -61,13 +55,25 @@ Kurulumdan sonra WinUtil'i yönetici PowerShell'den başlat.
 
 ---
 
-## ⚙️ İlk Kullanım
+## ⚙️ İlk Kurulum ve Önerilen Ayarlar
 
 1. **Yönetici izni:** WinUtil sistem dosyalarına dokunur; normal kullanıcı hesabıyla tam çalışmaz
 2. **Geri yükleme noktası:** Tweaks sekmesinde **Restore Point - Create** ile veya Windows Ayarları → Sistem → Kurtarma üzerinden oluştur
 3. **Sekme seç:** İhtiyacına göre Install, Tweaks, Config veya Updates sekmesine geç
 
 > 💡 Emin değilsen önce **Install** ile uygulama kur, ardından Tweaks'te **Standard** hazır seçimini incele; hepsini birden uygulama.
+
+---
+
+## 🚀 Temel Kullanım
+
+1. Yönetici PowerShell'de `irm "https://christitus.com/win" | iex` komutunu çalıştır
+2. **Install** sekmesinde uygulamaları işaretle → **Install/Upgrade Applications**
+3. **Tweaks** sekmesinde yalnızca ne yaptığını bildiğin maddeleri seç; önce **Restore Point - Create** ile geri yükleme noktası oluştur
+4. Sorun çıkarsa **Config** sekmesindeki **Fixes** araçlarını veya Tweaks'te **Undo Selected Tweaks** düğmesini kullan
+5. **Updates** sekmesinden Windows Update politikasını ihtiyacına göre ayarla
+
+> 💡 Her sekmenin ayrıntısı aşağıda anlatılıyor. Değişiklikler WinUtil kapandıktan sonra da kalır; geri almak için aracı yeniden açman gerekir.
 
 ---
 
@@ -387,7 +393,7 @@ Tüm Windows güncellemelerini tamamen kapatır. Güvenlik yamaları da gelmez; 
 
 ## 📝 Notlar
 
-> WinUtil'de bu rehberde anlatılan 4 sekme vardır: Install, Tweaks, Config, Updates. Tweaks sekmesinde 50'den fazla madde bulunur; emin olmadığın Advanced maddelere dokunma. Her maddenin üzerine gelince kısa İngilizce açıklama görünür. Değişiklik yapmadan önce **Restore Point - Create** seçmeyi unutma.
+> WinUtil'de bu rehberde anlatılan 4 sekme vardır: Install, Tweaks, Config, Updates. Resmi site 67 belgelenmiş tweak listeliyor; emin olmadığın Advanced maddelere dokunma. Her maddenin üzerine gelince kısa İngilizce açıklama görünür. Değişiklik yapmadan önce **Restore Point - Create** seçmeyi unutma.
 
 ---
 
@@ -407,4 +413,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-23*
+*Son güncelleme: 2026-11-29*

@@ -2,7 +2,7 @@
 
 > **Kısa Açıklama:** Çok sayıda programı toplu kaldırır; artık dosya ve kayıt defteri kalıntılarını temizler.
 
-6.1 · Windows 10/11 · Apache 2.0 / ücretsiz · Sistem Araçları
+6.3 · Windows 10/11 · Apache 2.0 / ücretsiz · Sistem Araçları
 
 ---
 
@@ -129,4 +129,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

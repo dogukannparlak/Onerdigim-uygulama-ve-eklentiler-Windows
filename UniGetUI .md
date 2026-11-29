@@ -8,7 +8,7 @@ Güncel · Windows 10/11 · Ücretsiz / açık kaynak · Sistem Araçları
 
 ## 📌 Genel Bakış
 
-UniGetUI (eski adı WingetUI), Windows'ta komut satırı bilgisi gerektirmeden yazılım kurulumu ve güncellemesi yapmanı sağlar. WinGet, Chocolatey, Scoop, pip, npm ve .NET Tool paketlerini tek yerden yönetir. Bu repodaki diğer uygulama rehberlerinde geçen "UniGetUI ile kur" yöntemi bu aracı kullanır.
+UniGetUI (eski adı WingetUI; Mart 2026'dan beri Devolutions tarafından sürdürülüyor, MIT lisanslı ve ücretsiz), Windows'ta komut satırı bilgisi gerektirmeden yazılım kurulumu ve güncellemesi yapmanı sağlar. WinGet, Chocolatey, Scoop, pip, npm ve .NET Tool paketlerini tek yerden yönetir. Bu repodaki diğer uygulama rehberlerinde geçen "UniGetUI ile kur" yöntemi bu aracı kullanır.
 
 ---
 
@@ -18,7 +18,8 @@ UniGetUI (eski adı WingetUI), Windows'ta komut satırı bilgisi gerektirmeden y
 - **Arama ve keşif** - Paket adı veya açıklama ile ara
 - **Toplu işlem** - Birden fazla paketi aynı anda kur, güncelle veya kaldır
 - **Otomatik güncelleme** - Güncelleme bildirimi ve zamanlanmış kontrol
-- **Export/Import** - Paket listesini yedekle ve başka PC'ye aktar
+- **Export/Import ve yedek** - Paket listesini dışa aktar, yerel dosyaya veya gizli GitHub Gist'e yedekle, başka PC'ye aktar
+- **Paket başına seçenekler** - Her pakete özel kurulum anahtarı, eski sürüm kurma, güncellemeyi atlama
 - **Türkçe dil desteği** - 30+ dil arasında Türkçe mevcut
 
 ---
@@ -44,8 +45,12 @@ winget install --exact --id Devolutions.UniGetUI
 ### Yöntem 3: GitHub Release
 
 1. [GitHub Releases](https://github.com/Devolutions/UniGetUI/releases) sayfasına git
-2. `UniGetUI.Installer.exe` indir
-3. Yönetici olarak çalıştır
+2. `UniGetUI.Installer.x64.exe` (ARM64 için `UniGetUI.Installer.arm64.exe`) indir; kurulum gerektirmeyen taşınabilir `.zip` paketleri de var
+3. Çalıştır
+
+Scoop ve Chocolatey ile de kurulur: `scoop bucket add extras` + `scoop install extras/unigetui` veya `choco install unigetui`.
+
+> ⚠️ Resmî sürüm yalnızca [devolutions.net/unigetui](https://devolutions.net/unigetui/) ve GitHub deposundadır; `wingetui.com` ve `unigetui.com` sahte sitelerdir, projenin README'si de bunlara karşı uyarır.
 
 ---
 
@@ -81,8 +86,7 @@ winget install --exact --id Devolutions.UniGetUI
 | ------- | ----- |
 | `Ctrl + F` | Arama |
 | `Ctrl + R` / `F5` | Listeyi yenile |
-| `Ctrl + Shift + U` | Tümünü güncelle |
-| `Ctrl + ,` | Ayarlar |
+| `Ctrl + A` | Listedeki tümünü seç |
 
 ---
 
@@ -93,7 +97,7 @@ winget install --exact --id Devolutions.UniGetUI
 | Paket kurulamıyor | Winget veya izin sorunu | Terminali yönetici aç; `winget install --id Paket.Adı` ile dene |
 | Winget algılanmıyor | App Installer eski | Microsoft Store'dan App Installer güncelle |
 | Erişim reddedildi | UAC / antivirus | UniGetUI'yi yönetici olarak çalıştır; güvenlik duvarı istisnası ekle |
-| .NET hatası | Runtime eksik | [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download) kur |
+| Açılmıyor / çöküyor | Bozuk kurulum veya eski sürüm | Güncel kurucuyu (`UniGetUI.Installer.x64.exe`, ARM64 için `.arm64.exe`) yeniden çalıştır; resmi sürümler NativeAOT derlemesidir, ayrıca .NET kurmak gerekmez (kaynak: resmi README) |
 | Yavaş arama | Önbellek | Ayarlardan önbelleği temizle ve listeyi yenile |
 
 ---
@@ -128,4 +132,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

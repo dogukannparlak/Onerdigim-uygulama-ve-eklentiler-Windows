@@ -50,8 +50,8 @@ Alternatif: [GitHub Releases](https://github.com/JosefNemec/Playnite/releases)
 ## ⚙️ İlk Kurulum ve Önerilen Ayarlar
 
 1. **İlk sihirbaz:** Açılışta yüklü platformları (Steam, Epic, GOG…) otomatik tespit et → onayla
-2. **Kütüphane güncelle:** `Ctrl + F5` ile oyunları içe aktar
-3. **Metadata:** Ayarlar → Kütüphane → otomatik metadata ve görsel indirmeyi aç (IGDB önerilir)
+2. **Kütüphane güncelle:** `F5` ile oyunları içe aktar
+3. **Metadata:** Ayarlar → Metadata bölümünden metadata kaynağını seç; içe aktarırken otomatik indirme seçeneğini aç (IGDB önerilir)
 4. **Başlangıçta güncelle:** Ayarlardan açılışta kütüphane taramasını etkinleştir (isteğe bağlı)
 
 > 💡 Oyun başlamıyorsa ilgili platform istemcisinin (Steam, Epic vb.) kurulu ve giriş yapılmış olması gerekir.
@@ -64,11 +64,11 @@ Alternatif: [GitHub Releases](https://github.com/JosefNemec/Playnite/releases)
 
 1. Playnite'ı aç - oyunlar grid veya liste görünümünde listelenir
 2. Oyuna çift tıkla veya **Play** - ilgili platform üzerinden başlar
-3. Yeni oyun eklediysen **Ctrl + F5** ile kütüphaneyi yenile
+3. Yeni oyun eklediysen **F5** ile kütüphaneyi yenile
 
 ### Manuel oyun / emülatör
 
-1. **Ctrl + Shift + A** → Oyun ekle
+1. **Insert** (veya menüden Add Game) → Oyun ekle
 2. El ile, emülatör veya klasör tarama seçeneklerinden birini kullan
 
 ### Big Picture (TV modu)
@@ -81,12 +81,15 @@ Alternatif: [GitHub Releases](https://github.com/JosefNemec/Playnite/releases)
 | Kısayol | İşlev |
 | ------- | ----- |
 | `Ctrl + F` | Hızlı arama |
-| `Ctrl + F5` | Kütüphaneyi güncelle |
+| `F5` | Kütüphaneyi güncelle |
 | `Ctrl + D` | Metadata indir |
-| `F2` | Filtre paneli |
+| `Ctrl + G` | Filtre paneli |
+| `Ctrl + E` | Gezgin paneli |
+| `Insert` | Oyun ekle |
 | `F3` | Seçili oyunu düzenle |
 | `F11` | Tam ekran / Big Picture |
-| `Ctrl + ,` | Ayarlar |
+| `F4` | Ayarlar |
+| `F9` | Add-ons (eklenti/tema) penceresi |
 
 ---
 
@@ -95,7 +98,7 @@ Alternatif: [GitHub Releases](https://github.com/JosefNemec/Playnite/releases)
 | Sorun | Neden Olur | Çözüm |
 | ----- | ---------- | ----- |
 | Oyun başlamıyor | Platform istemcisi kapalı | Steam/Epic/GOG uygulamasını aç; giriş yap |
-| Oyun listede yok | Kütüphane güncel değil | `Ctrl + F5`; Ayarlar → Entegrasyonlar → platformu kontrol et |
+| Oyun listede yok | Kütüphane güncel değil | `F5`; kütüphane entegrasyonu ayarlarında ilgili platformun etkin olduğunu kontrol et |
 | Kapak görseli yok | Metadata inmemiş | Oyun → Düzenle → Meta veri indir; veya `Ctrl + D` |
 | Yanlış oyun yolu | Taşınmış kurulum | Oyun → Düzenle → Kurulum → executable yolunu düzelt |
 | Xbox / Game Pass sorunu | Xbox uygulaması | Microsoft Store Xbox app güncel mi; hesaba giriş yap |

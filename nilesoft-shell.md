@@ -44,6 +44,8 @@ winget install Nilesoft.Shell
 
 > WinGet hata verirse terminali **yönetici olarak** açıp tekrar dene.
 
+Diğer yollar (resmi indirme sayfasında): Scoop `scoop install nilesoft-shell` (gerekirse önce `scoop bucket add extras`; sonrasında yönetici terminalde `shell -register -restart`), Chocolatey `choco install nilesoft.shell` ve kurulumsuz **Portable** paket (arm64/x86 sürümleri de var). Resmi site yalnızca kendi sitesinden indirmeyi önerir.
+
 ### Yöntem 3: UniGetUI
 
 > UniGetUI açıkken arama çubuğuna **Nilesoft Shell** yaz ve kur.
@@ -65,7 +67,7 @@ Kurulumdan sonra:
 | `imports/` | Kurulum klasörü | İçe aktarılan menü dosyaları |
 | `shell.log` | Kurulum klasörü | Hata kayıtları |
 
-> 💡 Yapılandırma dosyaları varsayılan olarak program klasöründedir; `%USERPROFILE%\.nilesoft\` yolu eski veya özel kurulumlarda kullanılabilir.
+> 💡 Yapılandırma dosyaları program klasöründedir (Scoop kurulumunda `%USERPROFILE%\scoop\apps\nilesoft-shell\current\`). Kaldırma: program klasöründeki `unst000.exe` / `unstall.exe` (taşınabilir sürümde `shell -unregister -restart`).
 
 ---
 
@@ -145,4 +147,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

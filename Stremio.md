@@ -8,7 +8,7 @@
 
 ## 📌 Genel Bakış
 
-Stremio, Netflix, YouTube, Twitch gibi farklı kaynaklardaki içerikleri tek uygulamada birleştiren bir medya toplayıcısıdır. Eklenti tabanlı çalışır; ücretsiz hesapla kütüphanen, izleme geçmişin ve eklenti ayarların tüm cihazlarda senkronize olur. iOS sürümünde eklenti desteği sınırlıdır.
+Stremio, Netflix, YouTube, Twitch gibi farklı kaynaklardaki içerikleri tek uygulamada birleştiren bir medya toplayıcısıdır. Eklenti tabanlı çalışır; ücretsiz hesapla kütüphanen, izleme geçmişin ve eklenti ayarların tüm cihazlarda senkronize olur. iOS sürümünde eklenti desteği sınırlıdır (resmi indirme sayfasında "limited version" olarak geçer; AB, Brezilya ve Japonya'da AltStore PAL ile tam sürüm sunulur).
 
 ---
 
@@ -99,7 +99,7 @@ Stremio'nun asıl gücü eklentilerdedir. Eklentiler sunucu tarafında çalış�
 2. **Sağlayıcı seç:**
    - **YTS** - Filmler, düşük boyut, 4K
    - **1337x** - Geniş içerik yelpazesi
-   - **RARBG** - Yüksek kalite, güvenilir
+   - **RARBG** - Site Mayıs 2023'te kapandı; yapılandırma sayfasında listelense de güncel içerik beklenmemeli, seçmenin anlamı yok
    - **EZTV** - TV dizileri
 3. **Kalite filtreleri:** 1080p / 4K tercih et; CAM ve Screener gibi düşük kaliteyi hariç tut
 4. **Real-Debrid API** (isteğe bağlı) - Daha hızlı ve kararlı akış

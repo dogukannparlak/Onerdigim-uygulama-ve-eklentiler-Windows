@@ -31,7 +31,7 @@ VLC, VideoLAN tarafından geliştirilen evrensel bir medya oynatıcısıdır. MP
 2. **Download VLC** butonuna tıkla
 3. Kurulum sihirbazını takip et
 
-> Kurulumda istenmeyen yazılım tekliflerine dikkat et; yalnızca VLC'yi seç.
+> Resmi VLC kurucusu ek yazılım önermez; kurulum sırasında teklif çıkıyorsa indirdiğin dosya resmi kaynaktan değildir. Üçüncü taraf "indirme" sitelerinden kaçın; VLC güncellemelerini de yalnızca resmi siteden/Store'dan al.
 
 ### Yöntem 2: Microsoft Store
 
@@ -82,8 +82,10 @@ winget install VideoLAN.VLC
 | `F` / `F11` | Tam ekran        |
 | `Ctrl + O`  | Dosya aç         |
 | `Ctrl + L`  | Oynatma listesi  |
-| `+` / `-`   | Ses seviyesi     |
-| `[` / `]`   | Oynatma hızı     |
+| `Ctrl + ↑` / `Ctrl + ↓` | Ses seviyesi |
+| `+` / `-`   | Oynatma hızı (hızlı / yavaş); `=` normal hıza döner |
+| `[` / `]`   | Oynatma hızı (ince ayar) |
+| `Ctrl + N`  | Ağ akışı aç      |
 
 
 ---
@@ -112,7 +114,7 @@ winget install VideoLAN.VLC
 
 ## 📝 Notlar
 
-> VLC çok yönlüdür ama günlük kullanımda çoğu kişi yalnızca dosya açmak için kullanır. Gelişmiş özellikler (IPTV, ekran kaydı, Chromecast) mevcuttur; ayrıntılar için resmi wiki'ye bak. Kurulumda sunulan ek yazılımları reddetmek güvenli kurulum için önerilir.
+> VLC çok yönlüdür ama günlük kullanımda çoğu kişi yalnızca dosya açmak için kullanır. Gelişmiş özellikler (IPTV, ekran kaydı, Chromecast) mevcuttur; ayrıntılar için resmi wiki'ye bak. Resmi indirme sayfasındaki güncel Windows sürümü 3.0.24'tür.
 
 ---
 
@@ -132,4 +134,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

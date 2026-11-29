@@ -8,7 +8,7 @@ Güncel · Windows 10/11 · Ücretsiz / açık kaynak · İndirme
 
 ## 📌 Genel Bakış
 
-qBittorrent, dosyaları merkezi sunucudan değil diğer kullanıcılardan (P2P) parçalar halinde indiren BitTorrent protokolünü kullanan bir istemcidir. `.torrent` dosyası veya magnet link ile indirme başlatılır. µTorrent'e reklamsız alternatif olarak bilinir; Web arayüzü, arama ve RSS desteği sunar.
+qBittorrent, dosyaları merkezi sunucudan değil diğer kullanıcılardan (P2P) parçalar halinde indiren BitTorrent protokolünü kullanan bir istemcidir. `.torrent` dosyası veya magnet link ile indirme başlatılır. µTorrent'e reklamsız alternatif olarak bilinir; Web arayüzü, arama ve RSS desteği sunar. Yerleşik arama motoru eklentileri Python gerektirir (Windows kurucusuyla gelmez; Python'u ayrıca kurman gerekir).
 
 ---
 
@@ -46,6 +46,8 @@ winget install qBittorrent.qBittorrent
 1. **Dil:** Araçlar → Seçenekler → Davranış → Arayüz dili → **Türkçe**
 2. **İndirme klasörü:** Araçlar → Seçenekler → İndirmeler → Varsayılan kayıt yolu
 
+> ⚠️ Web arayüzünü (Seçenekler → Web UI) açarsan kendi güçlü kullanıcı adı/şifreni belirle (eski sürümlerdeki bilinen varsayılan şifreyi kullanma) ve arayüzü internete açma.
+
 > 💡 İndirme tamamlandıktan sonra paylaşım (seeding) devam eder; bant genişliğini tüketmemesi için hız limiti veya otomatik durdurma ayarla.
 
 ---
@@ -62,7 +64,7 @@ winget install qBittorrent.qBittorrent
 
 1. Magnet linkini kopyala
 2. **Ctrl + Shift + O** → linki yapıştır
-3. Veya qBittorrent açıkken **Ctrl + V** (pano otomatik algılanır)
+3. Veya qBittorrent penceresi açıkken **Ctrl + V** ile panodaki magnet/URL'yi yapıştır
 
 ### Klavye kısayolları
 
@@ -71,9 +73,11 @@ winget install qBittorrent.qBittorrent
 | ------------------ | ----------------------- |
 | `Ctrl + O`         | Torrent dosyası ekle    |
 | `Ctrl + Shift + O` | Magnet / URL ekle       |
-| `Ctrl + P`         | Duraklat / devam et     |
+| `Ctrl + S`         | Seçili torrent'i başlat |
+| `Ctrl + P`         | Seçili torrent'i durdur |
 | `Delete`           | Seçili torrent'i kaldır |
-| `F3`               | RSS okuyucu             |
+| `Alt + O`          | Seçenekler              |
+| `Alt + 2` / `Alt + 3` | Arama / RSS sekmesi  |
 
 
 ---
@@ -122,4 +126,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

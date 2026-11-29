@@ -33,13 +33,15 @@ QuickLook, Dosya Gezgini, masaüstü ve Aç/Kaydet pencerelerinde seçili dosyay
 
 [Store bağlantısı](https://apps.microsoft.com/detail/9NV4BS3L1H4S)
 
-> Otomatik güncelleme ve kolay kaldırma için Store sürümü tercih edilir.
+> Otomatik güncelleme ve kolay kaldırma için Store sürümü uygundur; ancak resmi karşılaştırmaya göre Store (appx) sürümü Aç/Kaydet pencerelerinde önizleme **yapmaz** ve taşınabilir mod sunmaz. Resmî wiki tam özellik için `.msi` kurucusunu önerir (Chocolatey'de de var).
 
 ### Yöntem 2: WinGet (Terminal)
 
 ```powershell
 winget install QL-Win.QuickLook
 ```
+
+Scoop kullanıyorsan: `scoop bucket add extras` ardından `scoop install quicklook`.
 
 ### Yöntem 3: UniGetUI
 
@@ -87,7 +89,7 @@ winget install QL-Win.QuickLook
 | ------------------------------ | ----------------------- | -------------------------------------------------------------------------------------- |
 | Space çalışmıyor               | Odak başka pencerede    | Explorer'a tıkla; Everything arama kutusu açıksa kapat                                 |
 | Önizleme açılmıyor             | Servis durmuş           | QuickLook'u yeniden başlat; gerekirse WinGet sürümünü dene                             |
-| Win11 donma / şeffaflık hatası | Görüntü API uyumsuzluğu | `%APPDATA%\QuickLook\user_config.ini` → `[Appearance]` altında `UseTransparency=false` |
+| Win11 donma / şeffaflık hatası | Görüntü API uyumsuzluğu | kurulu sürümde `%APPDATA%\pooi.moe\QuickLook\QuickLook.config` (XML; Store sürümünde konum farklıdır, resmi `OPTIONS.md`'ye bak) içinde `<UseTransparency>False</UseTransparency>` yaz |
 
 
 
@@ -104,7 +106,7 @@ winget install QL-Win.QuickLook
 
 ## 📝 Notlar
 
-> Store sürümünde bazı gelişmiş özellikler veya plugin desteği sınırlı olabilir; sorun yaşarsan GitHub/WinGet sürümünü dene. Windows Defender bazen QuickLook'u yanlış pozitif olarak işaretleyebilir - resmi kaynaktan indirdiğinden emin ol.
+> Store sürümünde Aç/Kaydet penceresi önizlemesi yoktur (resmi wiki); sorun yaşarsan GitHub (`.msi`) veya WinGet sürümünü dene. Ok tuşlarıyla gezinme, önizleme penceresi odakta olmasa da çalışır. Windows Defender bazen QuickLook'u yanlış pozitif olarak işaretleyebilir - resmi kaynaktan indirdiğinden emin ol.
 
 ---
 

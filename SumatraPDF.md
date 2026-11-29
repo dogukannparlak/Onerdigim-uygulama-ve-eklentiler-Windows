@@ -8,7 +8,7 @@ Güncel · Windows · Açık kaynak (GPL) · PDF Araçları
 
 ## 📌 Genel Bakış
 
-SumatraPDF, performans ve sadelik odaklı açık kaynaklı bir belge okuyucudur. Düşük bellek kullanımı, anında açılış ve minimal arayüzüyle PDF, e-kitap ve çizgi roman formatlarını görüntüler. PDF düzenleme veya oluşturma sunmaz; salt okuma odaklıdır.
+SumatraPDF, performans ve sadelik odaklı açık kaynaklı bir belge okuyucudur. Düşük bellek kullanımı, anında açılış ve minimal arayüzüyle PDF, e-kitap ve çizgi roman formatlarını görüntüler. Esas olarak okuyucudur; tam bir PDF düzenleyici değildir, ancak 3.3 sürümünden beri vurgulama, altını çizme, metin notu, damga gibi annotation'lar ekleyip PDF'ye kaydedebilir (`Ctrl+Shift+S`).
 
 ---
 
@@ -16,8 +16,8 @@ SumatraPDF, performans ve sadelik odaklı açık kaynaklı bir belge okuyucudur.
 
 - **Hafif ve hızlı** - Düşük RAM kullanımı, anında açılış
 - **Taşınabilir** - ZIP veya tek EXE; kurulum zorunlu değil
-- **Çoklu format** - PDF, EPUB, MOBI, DjVu, XPS, CBZ/CBR, CHM
-- **Minimal arayüz** - Menü varsayılan gizli (F9); odak okuma
+- **Çoklu format** - PDF, EPUB, MOBI, DjVu, XPS, CBZ/CBR, CHM, FB2 ve düz metin/Markdown; PostScript ve DVI için ek bileşen (Ghostscript / LaTeX) gerekir. EPUB ve MOBI'de yalnız şifresiz dosyalar açılır
+- **Minimal arayüz** - Menü çubuğu `F9` ile gösterilip gizlenir; `Ctrl+K` komut paleti
 - **Arama ve gezinme** - Metin arama, sayfa atlama
 - **Açık kaynak** - Kod GitHub'da incelenebilir
 
@@ -32,7 +32,7 @@ SumatraPDF, performans ve sadelik odaklı açık kaynaklı bir belge okuyucudur.
 3. ZIP dosyasını indir ve çıkart
 4. `SumatraPDF.exe` dosyasını çalıştır
 
-> Taşınabilir sürüm kurulum gerektirmez. Kalıcı kurulum isteyenler aynı sayfadan installer sürümünü de indirebilir.
+> Taşınabilir sürüm kurulum gerektirmez ve varsayılan okuyucu olarak kendini kaydetmez; ayarları `.exe`'nin yanında tutar. Installer sürümü dosya ilişkilendirmesini kaydeder, isteğe bağlı olarak önizleme/küçük resim/arama filtresi ekler ve ayarları `%LOCALAPPDATA%\SumatraPDF` altında saklar.
 
 ### Yöntem 2: WinGet (Terminal)
 
@@ -100,7 +100,7 @@ scoop install sumatrapdf
 
 ## 📝 Notlar
 
-> SumatraPDF salt okuma odaklıdır; PDF düzenleme veya birleştirme için Bento PDF gibi farklı araçlarla birlikte kullanılabilir. Adobe Acrobat Reader'a kıyasla çok daha hafiftir; gelişmiş PDF düzenleme özellikleri sunmaz.
+> SumatraPDF okuma odaklıdır (temel annotation desteği vardır); PDF birleştirme, bölme veya sıkıştırma için Bento PDF gibi farklı araçlarla birlikte kullanılabilir. Adobe Acrobat Reader'a kıyasla çok daha hafiftir; gelişmiş PDF düzenleme özellikleri sunmaz.
 
 ---
 
@@ -120,4 +120,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

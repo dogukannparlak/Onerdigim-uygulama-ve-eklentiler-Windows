@@ -8,7 +8,7 @@
 
 ## 📌 Genel Bakış
 
-PowerToys, Windows deneyimini güçlendiren ücretsiz ve açık kaynaklı bir araç koleksiyonudur. Microsoft tarafından resmi olarak desteklenir; [resmi dokümantasyonda](https://learn.microsoft.com/tr-tr/windows/powertoys/) **30 yardımcı program** listelenir. Pencere düzenleme, toplu yeniden adlandırma, ekrandan metin çıkarma, klavye yeniden eşleme gibi işlemleri ayrı uygulamalara gerek kalmadan tek pakette sunar. Her modül PowerToys Settings üzerinden ayrı ayrı açılıp kapatılabilir; **tüm modül kısayolları varsayılan değerlerdir ve istediğin tuş kombinasyonuna değiştirilebilir.**
+PowerToys, Windows deneyimini güçlendiren ücretsiz ve açık kaynaklı bir araç koleksiyonudur. Microsoft tarafından resmi olarak desteklenir; [resmi dokümantasyonda](https://learn.microsoft.com/tr-tr/windows/powertoys/) **30'dan fazla yardımcı program** listelenir. Pencere düzenleme, toplu yeniden adlandırma, ekrandan metin çıkarma, klavye yeniden eşleme gibi işlemleri ayrı uygulamalara gerek kalmadan tek pakette sunar. Her modül PowerToys Settings üzerinden ayrı ayrı açılıp kapatılabilir; **tüm modül kısayolları varsayılan değerlerdir ve istediğin tuş kombinasyonuna değiştirilebilir.**
 
 > En güncel bilgi için [Microsoft PowerToys resmi sitesini](https://learn.microsoft.com/tr-tr/windows/powertoys) ve kurulu uygulamadaki **PowerToys Settings** ekranını kontrol et. Modül listesi, kısayollar ve ayar adları sürüme göre değişebilir.
 
@@ -46,7 +46,7 @@ winget install -e --id Microsoft.PowerToys
 ### Yöntem 4: GitHub Releases
 
 1. [github.com/microsoft/PowerToys/releases](https://github.com/microsoft/PowerToys/releases) adresine git
-2. En son sürümü indir: `PowerToysUserSetup-x.x.x-x64.exe`
+2. En son sürümü indir: kullanıcı bazlı `PowerToysUserSetup-x.x.x-x64.exe` (ARM64 için `-arm64.exe`; tüm kullanıcılar için `PowerToysSetup-...` makine geneli kurucusu da vardır)
 3. Kurulum dosyasını çalıştır
 
 **Alternatif:** Chocolatey - `choco install powertoys`
@@ -109,7 +109,7 @@ Bu rehberde geçen tüm kısayollar (`Win + Shift + C`, `Win + Ctrl + T` vb.) **
 
 ## 🔌 Modüller
 
-PowerToys paketinde 30 modül vardır; bu rehberde kullandığım **16 modül** kategori sırasıyla anlatılır. Settings'te modül adı İngilizce veya Türkçe görünebilir - her başlıkta ikisi birlikte verilmiştir.
+PowerToys paketinde 30'dan fazla modül vardır; bu rehberde kullandığım **16 modül** kategori sırasıyla anlatılır. Settings'te modül adı İngilizce veya Türkçe görünebilir - her başlıkta ikisi birlikte verilmiştir.
 
 #### İçindekiler
 
@@ -167,9 +167,9 @@ PowerToys paketinde 30 modül vardır; bu rehberde kullandığım **16 modül** 
 
 ### 🎨 1- Command Palette - Komut Paleti
 
-> Eski adı **PowerToys Run**; işlev aynıdır.
+> **PowerToys Run'ın halefi olan, ayrı bir modüldür** (PowerToys Run da resmi modül listesinde ayrıca durur). Resmi belgelerdeki varsayılan etkinleştirme tuşu `Win + Alt + Space`.
 
-macOS Spotlight veya Linux dmenu benzeri hızlı başlatıcı ve komut merkezi. Uygulama arama, dosya bulma, hesaplama, sistem komutları ve onlarca yerleşik uzantı sunar. PowerToys Settings'te **Command Palette** / **Komut Paleti** adıyla geçer (eski adı: PowerToys Run).
+macOS Spotlight veya Linux dmenu benzeri hızlı başlatıcı ve komut merkezi. Uygulama arama, dosya bulma, hesaplama, sistem komutları ve onlarca yerleşik uzantı sunar. PowerToys Settings'te **Command Palette** / **Komut Paleti** adıyla geçer.
 
 #### Ne sağlar?
 
@@ -186,7 +186,7 @@ macOS Spotlight veya Linux dmenu benzeri hızlı başlatıcı ve komut merkezi. 
 2. Komut veya uygulama adı yaz
 3. Enter ile çalıştır; ok tuşları veya fare ile seç
 
-Tuş kombinasyonu tamamen sana bağlıdır - rehberde sabit bir kısayol varsayılmaz.
+Kısayol değiştirilebilir; varsayılan `Win + Alt + Space`'tir.
 
 #### Ayarlar sekmesi
 
@@ -265,7 +265,7 @@ Komutlara hızlı erişim için isteğe bağlı araç çubuğu - henüz önizlem
 | **Her zaman en üstte tut** | Tam ekran olmayan uygulamaların üzerinde kalır             |
 
 
-> ⚠️ Eski rehberlerde geçen **PowerToys Run → Plugins** yapısı artık **Komut Paleti → Uzantılar** sekmesidir. Tam ekranda kısayol çalışmıyorsa **Genel** sekmesindeki tam ekran koruma seçeneklerini veya **3 kez hızlı basma** geçişini kontrol et.
+> ⚠️ Eski rehberlerdeki **PowerToys Run → Plugins** yapısı Komut Paleti'nde **Uzantılar** sekmesine karşılık gelir; PowerToys Run ise ayrı bir modül olarak durmaya devam eder. Tam ekranda kısayol çalışmıyorsa **Genel** sekmesindeki tam ekran koruma seçeneklerini veya **3 kez hızlı basma** geçişini kontrol et.
 
 ---
 

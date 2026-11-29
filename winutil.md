@@ -41,6 +41,8 @@ irm "https://christitus.com/win" | iex
 
 Script indirilir ve WinUtil arayüzü açılır. Her çalıştırmada güncel sürüm çekilir; internet bağlantısı gerekir. Resmi sitedeki yönergeye göre Başlat düğmesine sağ tıklayıp **Terminal (Yönetici)** seçmen yeterlidir.
 
+> ⚠️ `irm ... | iex` internetten indirilen betiği doğrudan çalıştırır. Çalıştırmadan önce [kaynak kodu](https://github.com/ChrisTitusTech/winutil) inceleyebilir veya `winutil.ps1`'i Releases'ten indirip okuyarak çalıştırabilirsin. Geliştirme dalı (`christitus.com/windev`) kararlı değildir; günlük kullanımda kararlı komutu kullan.
+
 > Ayrı bir kurulum yok; WinUtil bir PowerShell betiği olarak çalışır ve kapatınca bellekten kalkar. Uygulanan değişiklikler kapattıktan sonra da kalır.
 
 ### Yöntem 2: GitHub Releases
@@ -70,8 +72,9 @@ Script indirilir ve WinUtil arayüzü açılır. Her çalıştırmada güncel s�
 1. Yönetici PowerShell'de `irm "https://christitus.com/win" | iex` komutunu çalıştır
 2. **Install** sekmesinde uygulamaları işaretle → **Install/Upgrade Applications**
 3. **Tweaks** sekmesinde yalnızca ne yaptığını bildiğin maddeleri seç; önce **Restore Point - Create** ile geri yükleme noktası oluştur
-4. Sorun çıkarsa **Config** sekmesindeki **Fixes** araçlarını veya Tweaks'te **Undo Selected Tweaks** düğmesini kullan
-5. **Updates** sekmesinden Windows Update politikasını ihtiyacına göre ayarla
+4. Otomasyon: resmi README'ye göre hazır ayar komut satırından da uygulanabilir: `& ([ScriptBlock]::Create((irm https://christitus.com/win))) -Preset Standard` (hazır ayarlar: `Standard`, `Minimal`, `Advanced`)
+5. Sorun çıkarsa **Config** sekmesindeki **Fixes** araçlarını veya Tweaks'te **Undo Selected Tweaks** düğmesini kullan
+6. **Updates** sekmesinden Windows Update politikasını ihtiyacına göre ayarla
 
 > 💡 Her sekmenin ayrıntısı aşağıda anlatılıyor. Değişiklikler WinUtil kapandıktan sonra da kalır; geri almak için aracı yeniden açman gerekir.
 
@@ -381,6 +384,10 @@ Tüm Windows güncellemelerini tamamen kapatır. Güvenlik yamaları da gelmez; 
 | Script indirilemiyor / internet hatası | [GitHub Releases](https://github.com/ChrisTitusTech/winutil/releases)'ten `winutil.ps1` indirip manuel çalıştır     |
 | Tweak sonrası sistem bozuldu           | Tweaks'te **Undo Selected Tweaks** veya Windows **Sistem Geri Yükleme**                                             |
 | WinGet kurulum hatası                  | Config → **WinGet - Reinstall**                                                                                     |
+| `WinUtil is unable to run on your system` | PowerShell **Constrained Language Mode**'da; bu modda WinUtil çalışmaz (resmi Known Issues)                    |
+| `Class not registered` / önyüklü uygulama kaldırma çok uzun sürüyor | PowerShell 7'nin Store (MSIX) sürümü DISM komutlarını bozar; `winget install --id Microsoft.PowerShell --source winget --installer-type wix` ile MSI sürümünü kur |
+| Start menüsü geri alma tweak'i çalışmıyor | Mayıs 2026'daki KB5089573 güncellemesiyle Microsoft eski Start menüsü kodunu kaldırdı; geri getirilemiyor (resmi Known Issues) |
+| Ultimate Performance planı uygulanmıyor | Bazı dizüstülerde donanım bu planı desteklemez; beklenen davranış |
 
 
 ---

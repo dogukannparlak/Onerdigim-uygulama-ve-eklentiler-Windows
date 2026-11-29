@@ -17,7 +17,7 @@ Revo Uninstaller, önce programın kendi kaldırıcısını çalıştırır, ard
 - **Derin tarama** - Kaldırma sonrası artık dosya ve registry temizliği
 - **Hunter Mode** - Simge veya pencereye sürükleyerek program bul ve kaldır
 - **Windows UWP** - Mağaza uygulamalarını ayrı listeden yönet
-- **Yedekleme** - Kaldırma öncesi otomatik geri yükleme noktası
+- **Yedekleme** - Kaldırma öncesi geri yükleme noktası; çok seviyeli yedekleme sistemi yalnızca Pro'da
 - **Ek araçlar (Free)** - Başlangıç yöneticisi, geçici dosya ve tarayıcı temizliği
 - **Pro ekstraları** - Zorla kaldırma, toplu kaldırma, kurulum monitörü, Logs Database
 
@@ -28,8 +28,8 @@ Revo Uninstaller, önce programın kendi kaldırıcısını çalıştırır, ard
 ### Yöntem 1: Resmi Site - Önerilen
 
 1. [revouninstaller.com](https://www.revouninstaller.com/) adresine git
-2. **Revo Uninstaller Free** veya **Pro** indir (30 gün Pro denemesi mevcut)
-3. Kurulum sihirbazını takip et - istenmeyen ek yazılım tekliflerine dikkat et
+2. **Revo Uninstaller Free** veya **Pro** indir (Pro için ücretsiz deneme sunuluyor; Free ve Pro için ayrıca taşınabilir sürümler vardır, Pro Portable ayrı lisanslıdır)
+3. Kurulum sihirbazını takip et; ekranlardaki ek seçenekleri okumadan geçme
 
 ### Yöntem 2: WinGet (Terminal) - Free
 
@@ -52,7 +52,7 @@ winget install RevoUninstaller.RevoUninstaller
 3. **Hunter Mode:** Sistem tepsisindeki veya masaüstündeki bilinmeyen programlar için kullan
 4. **Free vs Pro:** Günlük kullanımda Free yeterli; zorla kaldırma veya toplu silme gerekiyorsa Pro düşün
 
-> 💡 Modern 64-bit Windows'ta Free sürümün 64-bit program desteği sınırlı olabilir; sorun yaşarsan Pro veya [BCU](Bulk-Crap-Uninstaller%20.md) alternatifine bak.
+> 💡 Free sürümde sorun yaşarsan (ör. kaldırıcısı olmayan veya kaydı bozuk programlar) Pro'nun zorla kaldırması ya da [BCU](Bulk-Crap-Uninstaller%20.md) alternatifi işe yarayabilir.
 
 ---
 
@@ -75,7 +75,11 @@ winget install RevoUninstaller.RevoUninstaller
 
 | Özellik | Free | Pro |
 | ------- | ---- | --- |
-| Artık tarama | Evet | Evet |
+| Standart kaldırma sonrası artık tarama | Evet | Evet |
+| Windows uygulamaları ve tarayıcı eklentisi kaldırma | Evet | Evet |
+| Ek temizleme araçları (8 adet) | Evet | Evet |
+| Genişletilmiş artık tarama | Hayır | Evet |
+| Çok seviyeli yedekleme | Hayır | Evet |
 | Hunter Mode | Evet | Evet |
 | Zorla kaldırma | Hayır | Evet |
 | Toplu kaldırma | Hayır | Evet |
@@ -89,10 +93,8 @@ winget install RevoUninstaller.RevoUninstaller
 | Sorun | Neden Olur | Çözüm |
 | ----- | ---------- | ----- |
 | Sistem bozuldu | Kritik registry silindi | Geri yükleme noktasından dön; Gelişmiş taramada dikkatli ol |
-| 64-bit program kaldırılamıyor | Free sürüm sınırı | Pro kullan veya BCU dene |
+| Program kaldırılamıyor / listede yok | Kaldırıcı bozuk veya Free sürüm sınırı | Pro **Forced Uninstall** ya da BCU dene |
 | WinGet eski sürüm | Paket gecikmesi | [revouninstaller.com](https://www.revouninstaller.com/) üzerinden güncel sürüm indir |
-| Kurulumda ek yazılım | Installer bundle | Önerilen yazılımları reddet; özelleştirilmiş kurulum seç |
-| Program listede yok | Bozuk kayıt | Pro **Forced Uninstall** veya BCU **Force Uninstall** |
 
 ---
 

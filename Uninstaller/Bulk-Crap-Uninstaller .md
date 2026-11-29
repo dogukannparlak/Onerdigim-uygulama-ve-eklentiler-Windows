@@ -31,7 +31,7 @@ Bulk Crap Uninstaller (BCU), Windows'un yerleşik kaldırıcısının ötesinde 
 2. **Download** ile en güncel sürümü indir
 3. **Setup** (normal kurulum) veya **Portable** (taşınabilir) dosyasını çalıştır
 
-> **Setup:** .NET 8 gerekirse otomatik kurulur. **Portable:** .NET dahil, dosya boyutu daha büyük.
+> **Setup:** .NET 8 gerekirse otomatik kurulur. **Portable:** .NET dahil, dosya boyutu daha büyük. Resmi README ayrıca .NET çalışma zamanı gerektiren, çok daha küçük bir **net** taşınabilir varyantından söz eder; GitHub Releases'te en güncel dosyalar (`BCUninstaller_x.y_setup.exe`, `_portable.7z`) bulunur. Gereksinim: Windows 10 veya üstü (v6 serisi).
 
 ### Yöntem 2: Resmi Site
 
@@ -109,7 +109,7 @@ Alternatif: [GitHub Releases](https://github.com/Klocman/Bulk-Crap-Uninstaller/r
 
 ## 📝 Notlar
 
-> BCU güçlü bir araçtır; kayıt defteri ve sistem dosyalarına müdahale eder. Kritik Windows bileşenlerini kaldırmaktan kaçın. [Revo-vs-Bulk-Crap-Uninstaller.md](Revo-vs-Bulk-Crap-Uninstaller.md) dosyasında Revo ile karşılaştırmaya bakabilirsin - toplu kaldırma ve ücretsiz kullanım için BCU genelde tercih edilir.
+> Resmi README'de proje "bakımcı arıyor" uyarısı taşır; sürüm sıklığı değişebilir. BCU'nun komut satırı sürümü (BCU-console) liste/dışa aktarma ve kuru çalıştırma (dry-run) gibi seçenekler sunar (6.3 sürüm notları). BCU güçlü bir araçtır; kayıt defteri ve sistem dosyalarına müdahale eder. Kritik Windows bileşenlerini kaldırmaktan kaçın. [Revo-vs-Bulk-Crap-Uninstaller.md](Revo-vs-Bulk-Crap-Uninstaller.md) dosyasında Revo ile karşılaştırmaya bakabilirsin - toplu kaldırma ve ücretsiz kullanım için BCU genelde tercih edilir.
 
 ---
 

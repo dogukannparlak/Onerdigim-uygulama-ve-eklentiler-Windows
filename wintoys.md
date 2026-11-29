@@ -29,7 +29,7 @@ WinToys sol menüsünde 6 sekme vardır; rehber bu yapıya göre düzenlenmişti
 
 ## 📥 İndirme ve Kurulum
 
-WinToys kapalı kaynaklıdır ve GitHub'da yayımlanmaz; geliştiricinin resmi dağıtım kanalı Microsoft Store'dur.
+WinToys kapalı kaynaklıdır ve GitHub'da yayımlanmaz; geliştiricinin resmi dağıtım kanalı Microsoft Store'dur. Geliştirici SSS'de uygulamanın taklit edildiğini ve GitHub'da "pro sürüm" vaadiyle zararlı yazılım dağıtan sahte depolar bulunduğunu belirtiyor; yalnızca Store veya geliştiricinin sitesinden kur.
 
 ### Yöntem 1: Microsoft Store ( Önerilen )
 

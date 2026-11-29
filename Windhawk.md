@@ -49,8 +49,10 @@ winget install -e --id RamenSoftware.Windhawk
 
 1. **UAC onayı:** Kurulum ve çalışma için yönetici izni gerekir - onayla
 2. **Servis:** Windhawk arka plan servisi otomatik başlar; sistem tepsisinden eriş
-3. **Otomatik güncelleme:** Ayarlar → Updates → **Auto-update mods** aç
+3. **Otomatik güncelleme:** Ayarlar'da mod güncellemelerini otomatik yapacak seçeneği aç (ad sürüme göre değişebilir)
 4. **Az modla başla:** Önce 1–2 mod kur; sorun çıkarsa hangi modun etkilediğini bulmak kolay olur
+
+> ⚠️ Windhawk'ın motoru varsayılan olarak kritik sistem süreçleri hariç çoğu sürece enjekte olur (resmi wiki: *Injection targets and critical system processes*). Bu yüzden kod-enjeksiyonuna duyarlı yazılımlarla (ör. bazı anti-cheat'li oyunlar, antivirüsler) çakışabilir; sorun yaşarsan ilgili süreci **Process exclusion list**'e ekle.
 
 > 💡 Mod kurduktan sonra Explorer veya görev çubuğu yeniden başlamazsa bilgisayarı yeniden başlat veya ilgili modu kapat/aç.
 
@@ -77,12 +79,12 @@ winget install -e --id RamenSoftware.Windhawk
 
 ### Mod güncelleme
 
-- Otomatik: Ayarlar → Updates → **Auto-update mods**
+- Otomatik: Ayarlar'daki mod güncelleme seçeneği
 - Manuel: **Installed mods** → güncelleme olan modda **Update**
 
 ### Manuel mod (gelişmiş)
 
-Geliştirici mod dosyası (`.wh.cpp`) varsa: Ayarlar → Advanced → **Load mod from file**
+Kendi yazdığın veya dosyadan gelen modlar (`.wh.cpp`) için Windhawk'ın mod düzenleyicisini kullan; yalnızca kaynağını okuyup anladığın modları yükle
 
 ---
 
@@ -864,7 +866,7 @@ Sistem tepsisi ikonlarını mod ayarlarından tek tek aç/kapat - JSON gerekmez:
 | Mod çalışmıyor                         | Windows güncellemesi                     | Modu güncelle; Windhawk’ı yeniden başlat; gerekirse PC’yi yeniden başlat             |
 | Explorer/görev çubuğu bozuldu          | Uyumsuz veya çakışan mod                 | **Installed mods**’ta son kurduğun modu kapat; sorun düzelirse kaldır                |
 | Kurulum/güncelleme hatası              | WinGet hash uyumsuzluğu                  | Resmi siteden indirip manuel kur                                                     |
-| Antivirüs uyarısı                      | Process injection                        | Resmi kaynaktan kur; mod kaynak kodunu incele; güvenmediğin modu yükleme             |
+| Antivirüs uyarısı / bazı program çöküyor | Windhawk motoru çoğu sürece kod enjekte eder (resmi wiki) | Resmi kaynaktan kur; antivirüste istisna tanımla; uyumsuz programı Ayarlar → Advanced settings → More advanced settings → **Process exclusion list**'e ekle; güvenmediğin modu yükleme |
 | Sistem yavaşladı                       | Çok fazla aktif mod                      | Kullanmadıklarını kapat; modları tek tek test et                                     |
 | UAC sürekli soruyor                    | Yönetici gereksinimi                     | Normal davranış; Windhawk yönetici olarak çalışmalı                                  |
 | Start menüsü / tema bozuk              | Start menu layout + hazır tema çakışması | **Theme → None** + `disableNewStartMenuLayout: 1`; veya layout’u kapatıp temayı dene |
@@ -907,4 +909,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-23*
+*Son güncelleme: 2026-11-29*

@@ -20,7 +20,7 @@ Detaylı rehberler: [Revo-Uninstaller .md](Revo-Uninstaller%20.md) · [Bulk-Crap
 | **Lisans** | Freeware / ticari | Apache 2.0, açık kaynak |
 | **Odak** | Tek program, derin artık tarama | Toplu kaldırma, otomasyon |
 | **Arayüz** | Daha sade, yeni kullanıcı dostu | İşlevsel, güç kullanıcı odaklı |
-| **Artık temizliği** | Güçlü (Güvenli/Orta/Gelişmiş) | Evet, kaldırma sonrası tarama |
+| **Artık temizliği** | Güçlü (Güvenli/Orta/Gelişmiş); genişletilmiş tarama Pro'da | Evet, kaldırma sonrası tarama |
 | **Toplu kaldırma** | Yalnızca Pro | Free'de var |
 | **Zorla kaldırma** | Pro | Free'de var |
 | **Hunter Mode** | Evet | Hayır |
@@ -36,7 +36,7 @@ Detaylı rehberler: [Revo-Uninstaller .md](Revo-Uninstaller%20.md) · [Bulk-Crap
 | Normal uygulamalar | ✅ | ✅ |
 | Gizli / korumalı uygulamalar | ⚠️ Sınırlı | ✅ |
 | Taşınabilir (portable) yazılımlar | ❌ | ✅ |
-| Windows Store (UWP) | ✅ (Pro ile güçlü) | ✅ |
+| Windows Store (UWP) | ✅ (Free'de de var) | ✅ |
 | Steam / Oculus oyunları | ❌ | ✅ |
 | Chocolatey paketleri | ❌ | ✅ |
 | Windows Özellikleri / Update | ❌ | ✅ |
@@ -111,4 +111,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

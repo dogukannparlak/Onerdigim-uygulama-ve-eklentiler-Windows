@@ -94,7 +94,7 @@ Ayrıntılar: aşağıdaki **Arama motoru** ayar bölümü.
 
 1. `brave://extensions` adresine git
 2. Chrome Web Store'dan eklenti yükle (Brave uyumludur)
-3. Önerilen eklentiler için: [chrome-extensions/README.md](chrome-extensions/README.md)
+3. Önerilen eklentiler için: [Chromium Eklentileri](https://github.com/dogukannparlak/Onerdigim-uygulama-ve-eklentiler-chromium)
 
 ---
 
@@ -438,7 +438,7 @@ Adres çubuğundaki aramalar varsayılan motora gider. Normal ve gizli pencere i
 
 **Ayarlar yolu:** `brave://settings/extensions`
 
-Brave Shields ile birlikte hangi eklentilerin çalışacağını ve tarayıcı düzeyindeki uzantı izinlerini buradan yönetirsin. Önerilen eklenti listesi: [chrome-extensions/README.md](chrome-extensions/README.md)
+Brave Shields ile birlikte hangi eklentilerin çalışacağını ve tarayıcı düzeyindeki uzantı izinlerini buradan yönetirsin. Önerilen eklenti listesi: [Chromium Eklentileri](https://github.com/dogukannparlak/Onerdigim-uygulama-ve-eklentiler-chromium)
 
 #### Genel ayarlar
 
@@ -474,7 +474,7 @@ Chrome Web Store Manifest V2'yi kaldırsa bile Brave seçili MV2 eklentilerini k
 | Eklenti           | Önerilen | Açıklama                                                                                                               |
 | ----------------- | -------- | ---------------------------------------------------------------------------------------------------------------------- |
 | **NoScript**      | Kapalı   | Sayfa bazlı script engelleme; Shields ile birlikte çoğu kullanıcı için gereksiz                                        |
-| **uBlock Origin** | **Açık** | Güçlü reklam/izleyici engelleme - rehber: [uBlock Origin](chrome-extensions/Gizlilik%20ve%20Gu%CC%88venlik/uBlock-Origin.md) |
+| **uBlock Origin** | **Açık** | Güçlü reklam/izleyici engelleme - rehber: [uBlock Origin](https://github.com/dogukannparlak/Onerdigim-uygulama-ve-eklentiler-chromium/blob/main/Gizlilik%20ve%20G%C3%BCvenlik/uBlock-Origin.md) |
 | **uMatrix**       | Kapalı   | uBlock Origin ile birlikte genelde fazla katman                                                                        |
 | **AdGuard**       | Kapalı   | Shields + uBlock yeterliyse ek AdGuard gerekmez                                                                        |
 
@@ -575,7 +575,7 @@ Abonelik yoksa bu ayarlar etkisiz kalır.
 - 📖 [Yardım Merkezi](https://support.brave.com/)
 - 🔄 [Brave Sync yardımı](https://support.brave.com/hc/en-us/articles/15112645150091)
 - 🗣️ [Topluluk](https://community.brave.app/)
-- 🧩 [Chrome Eklentileri Koleksiyonu](chrome-extensions/README.md)
+- 🧩 [Chromium Eklentileri Koleksiyonu](https://github.com/dogukannparlak/Onerdigim-uygulama-ve-eklentiler-chromium)
 - 📦 [WinGet Paketi](https://winget.run/pkg/Brave/Brave)
 
 ---

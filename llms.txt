@@ -1,8 +1,9 @@
 # Önerdiğim Uygulama ve Eklentiler
 
-> Windows için seçilmiş uygulama ve Chrome eklentisi rehberleri: her rehberde kurulum yöntemleri, önerilen ayarlar, temel kullanım ve bilinen sorunlar. Türkçe, bilgilendirme amaçlı, kişisel seçki. Yazar: Doğukan Parlak.
+> Windows için seçilmiş uygulama rehberleri: her rehberde kurulum yöntemleri, önerilen ayarlar, temel kullanım ve bilinen sorunlar. Türkçe, bilgilendirme amaçlı, kişisel seçki. Yazar: Doğukan Parlak.
 
 Aynı koleksiyonun macOS sürümü ayrı bir depodadır: https://github.com/dogukannparlak/Onerdigim-uygulama-ve-eklentiler-macos
+Chrome / Edge / Brave eklenti rehberleri ayrı bir depodadır: https://github.com/dogukannparlak/Onerdigim-uygulama-ve-eklentiler-chromium
 
 ## Sayfalar
 
@@ -41,31 +42,7 @@ Aynı koleksiyonun macOS sürümü ayrı bir depodadır: https://github.com/dogu
 
 ## Chrome eklentileri
 
-- [AdBlock](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Gizlilik%20ve%20G%C3%BCvenlik/AdBlock.html): Tarayıcıda reklam, pop-up ve izleyicileri engelleyerek daha hızlı ve sade bir gezinme sağlar.
-- [Buster: Captcha Solver for Humans](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Gizlilik%20ve%20G%C3%BCvenlik/Buster-Captcha-Solver.html): reCAPTCHA sesli doğrulamalarını konuşma tanıma ile çözerek zor CAPTCHA ekranlarını geçmene yardımcı olur.
-- [I don't care about cookies](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Gizlilik%20ve%20G%C3%BCvenlik/I-dont-care-about-cookies.html): Web sitelerindeki çerez onay pencerelerini otomatik kapatır veya kabul eder; tekrarlayan banner yorgunluğunu ortadan kaldırır.
-- [uBlock Origin](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Gizlilik%20ve%20G%C3%BCvenlik/uBlock-Origin.html): Açık kaynak, geniş spektrumlu içerik engelleyici; reklam, izleyici ve zararlı domain filtreleme - düşük CPU ve bellek kullanımıyla.
-- [AdBlock](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Gizlilik%20ve%20G%C3%BCvenlik/AdBlock.html): Tarayıcıda reklam, pop-up ve izleyicileri engelleyerek daha hızlı ve sade bir gezinme sağlar.
-- [Buster: Captcha Solver for Humans](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Gizlilik%20ve%20G%C3%BCvenlik/Buster-Captcha-Solver.html): reCAPTCHA sesli doğrulamalarını konuşma tanıma ile çözerek zor CAPTCHA ekranlarını geçmene yardımcı olur.
-- [I don't care about cookies](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Gizlilik%20ve%20G%C3%BCvenlik/I-dont-care-about-cookies.html): Web sitelerindeki çerez onay pencerelerini otomatik kapatır veya kabul eder; tekrarlayan banner yorgunluğunu ortadan kaldırır.
-- [uBlock Origin](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Gizlilik%20ve%20G%C3%BCvenlik/uBlock-Origin.html): Açık kaynak, geniş spektrumlu içerik engelleyici; reklam, izleyici ve zararlı domain filtreleme - düşük CPU ve bellek kullanımıyla.
-- [Dark Reader](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/G%C3%B6r%C3%BCn%C3%BCm%20Ve%20Okuma/Dark-Reader.html): Karanlık modu desteklemeyen web sitelerine otomatik koyu tema uygular; gece gezinmede göz yorgunluğunu azaltır.
-- [Immersive Translate](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/G%C3%B6r%C3%BCn%C3%BCm%20Ve%20Okuma/Immersive-Translate.html): Web sayfalarını, PDF'leri ve video altyazılarını orijinal metnin yanında çevirerek iki dilli okuma deneyimi sunar.
-- [Medium Parser](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/G%C3%B6r%C3%BCn%C3%BCm%20Ve%20Okuma/Medium-Parser.html): Medium'daki ücretli (member-only) makalelere alternatif yollarla erişim sağlar; Google Cache ve web arşivlerini kullanır.
-- [GoFullPage](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Medya/GoFullPage.html): Açık olan web sayfasının tamamının ekran görüntüsünü alır; kaydırma gerektiren uzun sayfalar için idealdir.
-- [Hover Zoom+](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Medya/Hover-Zoom%2B.html): Fare imlecini resim veya video üzerine getirdiğinde otomatik büyütme yapar; tıklamadan hızlı önizleme sağlar.
-- [Resim içinde Resim - Kayan Video Oynatıcı](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Medya/Picture-in-Picture.html): Videoları oynatma kontrolleriyle kayan PiP penceresinde izlemenizi sağlar; gezinmeye devam ederken video ekranda kalır.
-- [Save image as Type](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Medya/Save-image-as-Type.html): Web'deki resimlere sağ tıklayarak PNG, JPG veya WebP formatında kaydetmeni sağlar.
-- [Volume Master](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Medya/Volume-Master.html): Her tarayıcı sekmesinin ses seviyesini ayrı ayrı kontrol eder ve gerektiğinde yükseltir.
-- [Augmented Steam](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Steam%20ve%20Oyun/Augmented-Steam.html): Steam mağaza ve kütüphane sayfalarına fiyat karşılaştırma, filtreleme ve kişiselleştirme özellikleri ekler.
-- [Steam TRY](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Steam%20ve%20Oyun/Steam-TRY.html): Steam'deki oyun ve market fiyatlarını anlık kur ile Türk Lirası olarak gösterir.
-- [SteamDB](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Steam%20ve%20Oyun/SteamDB%20.html): Steam mağaza ve topluluk sayfalarına fiyat geçmişi, oyuncu istatistikleri ve SteamDB bağlantıları ekler.
-- [Search by Image](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Web%20Ara%C3%A7lar%C4%B1/Search-by-Image.html): Google, Bing, Yandex, TinEye ve 30'dan fazla motorla tersine görsel arama yapmanı sağlar.
-- [Web Archives](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/Web%20Ara%C3%A7lar%C4%B1/Web-Archives%20.html): Açık olan web sayfasının arşivlenmiş veya önbelleğe alınmış sürümlerini Wayback Machine ve benzeri servislerde hızlıca arar.
-- [Enhancer for YouTube](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/YouTube/Enhancer-for-YouTube.html): YouTube oynatıcısına hız, kalite, tema ve dikkat dağıtıcı engelleme gibi gelişmiş özelleştirme seçenekleri ekler.
-- [Multiselect for YouTube](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/YouTube/Multiselect-for-YouTube.html): YouTube playlist'lerinde birden fazla videoyu seçip kopyalama, taşıma ve sıralama işlemlerini kolaylaştırır.
-- [SponsorBlock](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/YouTube/SponsorBlock.html): YouTube videolarındaki sponsor, intro ve abone ol hatırlatması gibi bölümleri otomatik atlar.
-- [YouTube Playlist Duration Calculator](https://dogukannparlak.github.io/Onerdigim-uygulama-ve-eklentiler-Windows/chrome-extensions/YouTube/YouTube-Playlist-Duration-Calculator.html): YouTube playlist'lerinin toplam süresini hesaplar ve küçük listelerde videoları sıralama seçenekleri sunar.
+- Ayrı depoya taşındı: https://github.com/dogukannparlak/Onerdigim-uygulama-ve-eklentiler-chromium
 
 ## Notlar
 

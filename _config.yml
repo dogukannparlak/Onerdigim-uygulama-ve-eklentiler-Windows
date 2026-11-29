@@ -1,6 +1,6 @@
 # GitHub Pages (Jekyll, varsayılan tema). url/baseurl'i GitHub kendisi doldurur (depo adı değişse de bozulmaz).
 title: Önerdiğim Uygulama ve Eklentiler
-description: "Windows için seçilmiş uygulama ve Chrome eklentisi rehberleri: kurulum, önerilen ayarlar, kullanım ve bilinen sorunlar. Türkçe."
+description: "Windows için seçilmiş uygulama rehberleri: kurulum, önerilen ayarlar, kullanım ve bilinen sorunlar. Türkçe."
 lang: tr
 author: Doğukan Parlak
 plugins:

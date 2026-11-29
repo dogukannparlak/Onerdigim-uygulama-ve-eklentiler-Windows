@@ -1,22 +1,21 @@
 # Önerdiğim Uygulama ve Eklentiler
 
-> Windows, tarayıcı ve günlük kullanım için özenle seçilmiş uygulama ve eklenti rehberleri — kurulum, ayar ve kullanım adımlarıyla birlikte.
+> Windows ve günlük kullanım için özenle seçilmiş uygulama rehberleri — kurulum, ayar ve kullanım adımlarıyla birlikte.
 
-Windows · Chrome / Edge / Brave · Ücretsiz seçenekler ağırlıklı · Bilgilendirme amaçlı
+Windows · Ücretsiz seçenekler ağırlıklı · Bilgilendirme amaçlı
 
-> **macOS kullanıcısı mısın?** Aynı koleksiyonun macOS rehberleri: [Önerdiğim Uygulama ve Eklentiler — macOS](https://github.com/dogukannparlak/Onerdigim-uygulama-ve-eklentiler-macos)
+> **macOS kullanıcısı mısın?** Aynı koleksiyonun macOS rehberleri: [Önerdiğim Uygulama ve Eklentiler — macOS](https://github.com/dogukannparlak/Onerdigim-uygulama-ve-eklentiler-macos) · Tarayıcı eklentileri: [Chromium Eklentileri](https://github.com/dogukannparlak/Onerdigim-uygulama-ve-eklentiler-chromium)
 
 ---
 
 ## Genel Bakış
 
-Bu repository, kişisel kullanım için seçtiğim uygulama ve eklentilerin son kullanıcı rehberlerini içerir. Rehberler **Windows odaklıdır**; kurulum ve ayar adımları Windows 10/11 için yazılır. Her rehberde kurulum yöntemleri, önerilen ayarlar, temel kullanım ve bilinen sorunlar yer alır; mümkün olduğunca resmi kaynaklara yönlendirilir.
+Bu repository, kişisel kullanım için seçtiğim uygulamaların son kullanıcı rehberlerini içerir. Rehberler **Windows odaklıdır**; kurulum ve ayar adımları Windows 10/11 için yazılır. Her rehberde kurulum yöntemleri, önerilen ayarlar, temel kullanım ve bilinen sorunlar yer alır; mümkün olduğunca resmi kaynaklara yönlendirilir.
 
 
 | Koleksiyon             | İçerik                 |
 | ---------------------- | ---------------------- |
 | **Uygulamalar**        | 24 rehber · 8 kategori |
-| **Chrome eklentileri** | 21 rehber · 6 kategori |
 
 
 ---
@@ -35,15 +34,6 @@ Onerdigim-uygulama-ve-eklentiler/
 │   ├── Paket Ve Kurulum/
 │   ├── Dosya Gezgini/
 │   ├── Tarayıcılar/
-│   └── README.md
-│
-├── chrome-extensions/
-│   ├── Gizlilik ve Güvenlik/
-│   ├── Görünüm Ve Okuma/
-│   ├── Medya/
-│   ├── YouTube/
-│   ├── Steam ve Oyun/
-│   ├── Web Araçları/
 │   └── README.md
 │
 ├── TEMPLATE.md
@@ -161,70 +151,7 @@ Tarayıcı kurulum ve ayar rehberleri.
 
 ## Chrome Eklentileri
 
-Chrome, Edge ve Brave için eklenti rehberleri. Tam liste: [chrome-extensions/README.md](chrome-extensions/README.md)
-
-### Gizlilik ve Güvenlik
-
-
-| Eklenti                                                                                                     | Ne işe yarar                                                     |
-| ----------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| [AdBlock](chrome-extensions/Gizlilik%20ve%20Gu%CC%88venlik/AdBlock.md)                                      | Reklam, pop-up ve izleyici engelleme                             |
-| [uBlock Origin](chrome-extensions/Gizlilik%20ve%20Gu%CC%88venlik/uBlock-Origin.md)                          | Açık kaynak reklam ve izleyici engelleyici; Brave'de MV2 desteği |
-| [I don't care about cookies](chrome-extensions/Gizlilik%20ve%20Gu%CC%88venlik/I-dont-care-about-cookies.md) | Çerez onay pencerelerini otomatik kapatma                        |
-| [Buster: Captcha Solver](chrome-extensions/Gizlilik%20ve%20Gu%CC%88venlik/Buster-Captcha-Solver.md)         | reCAPTCHA sesli doğrulamalarını otomatik çözme                   |
-
-
-### Görünüm Ve Okuma
-
-
-| Eklenti                                                                                             | Ne işe yarar                                |
-| --------------------------------------------------------------------------------------------------- | ------------------------------------------- |
-| [Dark Reader](chrome-extensions/G%C3%B6r%C3%BCn%C3%BCm%20Ve%20Okuma/Dark-Reader.md)                 | Tüm sitelerde otomatik karanlık mod         |
-| [Immersive Translate](chrome-extensions/G%C3%B6r%C3%BCn%C3%BCm%20Ve%20Okuma/Immersive-Translate.md) | İki dilli web, PDF ve altyazı çevirisi      |
-| [Medium Parser](chrome-extensions/G%C3%B6r%C3%BCn%C3%BCm%20Ve%20Okuma/Medium-Parser.md)             | Medium ücretli makalelere alternatif erişim |
-
-
-### Medya
-
-
-| Eklenti                                                                   | Ne işe yarar                           |
-| ------------------------------------------------------------------------- | -------------------------------------- |
-| [GoFullPage](chrome-extensions/Medya/GoFullPage.md)                       | Tam sayfa ekran görüntüsü              |
-| [Hover Zoom+](chrome-extensions/Medya/Hover-Zoom%2B.md)                   | Fare ile resim / video büyütme         |
-| [Resim içinde Resim (PiP)](chrome-extensions/Medya/Picture-in-Picture.md) | Kayan PiP penceresinde video izleme    |
-| [Save image as Type](chrome-extensions/Medya/Save-image-as-Type.md)       | Resmi PNG / JPG / WebP olarak kaydetme |
-| [Volume Master](chrome-extensions/Medya/Volume-Master.md)                 | Sekme bazlı ses kontrolü ve yükseltme  |
-
-
-### YouTube
-
-
-| Eklenti                                                                                           | Ne işe yarar                                     |
-| ------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
-| [Enhancer for YouTube](chrome-extensions/YouTube/Enhancer-for-YouTube.md)                         | Oynatıcı özelleştirme, hız, tema, Shorts gizleme |
-| [Multiselect for YouTube](chrome-extensions/YouTube/Multiselect-for-YouTube.md)                   | Playlist çoklu seçim ve toplu düzenleme          |
-| [SponsorBlock](chrome-extensions/YouTube/SponsorBlock.md)                                         | Sponsor ve gereksiz segment atlama               |
-| [Playlist Duration Calculator](chrome-extensions/YouTube/YouTube-Playlist-Duration-Calculator.md) | Playlist toplam süre hesaplama                   |
-
-
-### Steam ve Oyun
-
-
-| Eklenti                                                                   | Ne işe yarar                                 |
-| ------------------------------------------------------------------------- | -------------------------------------------- |
-| [Augmented Steam](chrome-extensions/Steam%20ve%20Oyun/Augmented-Steam.md) | Steam fiyat karşılaştırma ve kişiselleştirme |
-| [Steam TRY](chrome-extensions/Steam%20ve%20Oyun/Steam-TRY.md)             | Steam fiyatlarını TL olarak gösterme         |
-| [SteamDB](chrome-extensions/Steam%20ve%20Oyun/SteamDB%20.md)              | Fiyat geçmişi ve oyuncu istatistikleri       |
-
-
-### Web Araçları
-
-
-| Eklenti                                                                          | Ne işe yarar                                 |
-| -------------------------------------------------------------------------------- | -------------------------------------------- |
-| [Search by Image](chrome-extensions/Web%20Ara%C3%A7lar%C4%B1/Search-by-Image.md) | Tersine görsel arama; 30+ arama motoru       |
-| [Web Archives](chrome-extensions/Web%20Ara%C3%A7lar%C4%B1/Web-Archives%20.md)    | Wayback Machine ve arşiv servislerinde arama |
-
+Chrome, Edge ve Brave eklenti rehberleri artık ayrı bir depoda, Windows ve macOS için ortak: **[Önerdiğim Uygulama ve Eklentiler — Chromium Eklentileri](https://github.com/dogukannparlak/Onerdigim-uygulama-ve-eklentiler-chromium)**
 
 ---
 

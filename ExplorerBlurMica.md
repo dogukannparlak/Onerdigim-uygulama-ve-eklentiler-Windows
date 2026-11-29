@@ -85,11 +85,11 @@ a=120
 ```
 
 - **Acrylic (`effect=1`)** - Win10/11'de en dengeli seçenek
-- **Temizleme seçenekleri** - Adres çubuğu, scrollbar ve WinUI arka planı kaldırılır
-- `**showLine=true`** - Sol panel ile dosya listesi arasındaki ayırıcı çizgiyi gizler
+- **Temizleme seçenekleri** - Adres çubuğu, scrollbar ve WinUI arka planı kaldırılır (`clearBarBg=true` iken kaydırma çubuğunu sistem değil eklenti çizer; görünümü sistemdekinden farklı olabilir)
+- `**showLine=true`** - Sol panel (TreeView) ile dosya listesi arasındaki ayırıcı çizgiyi gösterir; çizgi istemiyorsan `false` yap
 - **Renkler** - Açık modda beyaz ton, koyu modda siyah ton; `a` değeri şeffaflığı belirler (0–255)
 
-> 💡 Düşük performanslı sistemlerde `effect=0` veya `a` değerini düşürmeyi dene.
+> 💡 Performans sorununda `a` değerini düşürmeyi veya başka bir efekt türünü dene (`effect=0` Blur, Win11 22H2 sonrasında çalışmaz).
 
 ---
 
@@ -118,7 +118,7 @@ a=120
 | Explorer çöküyor | Uyumsuz efekt veya ayar | `ESC` basılı tut → `uninstall.cmd` çalıştır → `config.ini`'yi varsayılana döndür |
 | Renkler yanlış   | Hatalı RGBA değeri      | `r/g/b/a` değerlerinin 0–255 arasında olduğundan emin ol                         |
 | Mica çalışmıyor  | Win10 veya eski Win11   | `effect=1` (Acrylic) veya `effect=3` dene                                        |
-| Performans düşük | Yoğun blur/Mica         | `effect=0` kullan veya `a` değerini düşür                                        |
+| Performans düşük | Yoğun blur/Mica         | `a` değerini düşür veya başka bir efekt türü dene (`effect=0` yeni Win11'de yok) |
 
 
 ---

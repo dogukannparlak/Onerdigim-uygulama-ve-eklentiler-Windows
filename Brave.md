@@ -23,6 +23,7 @@ Tarayıcı gizliliğini karşılaştırmak için [PrivacyTests.org](https://priv
 - **Global Privacy Control (GPC)** - Veri satışını reddetme sinyali (varsayılan açık)
 - **Brave Sync** - Uçtan uca şifreli cihazlar arası senkronizasyon; hesap gerekmez
 - **Chrome eklenti uyumluluğu** - Chrome Web Store eklentileri çalışır
+- **Ek özellikler** - Brave Rewards (BAT), Leo (yapay zekâ asistanı), Brave Search ve VPN gibi bileşenler gelir; kullanmıyorsan ilgili ayarlardan kapatılabilir
 - **Gizli / Tor penceresi** - Yerel oturum izolasyonu; isteğe bağlı Tor üzerinden gezinme
 
 ---
@@ -363,7 +364,7 @@ Gizlilik ve güvenlik → **Güvenlik** menüsünden veya doğrudan yukarıdaki 
 | **Köprüleri kullan**                                       | Kapalı   | Tor engellenen ağlarda gerekir; normal kullanımda kapalı |
 
 
-> Tor penceresi normal gizli pencereden daha yavaştır; yalnızca ekstra anonimlik gerektiğinde kullan.
+> Tor penceresi normal gizli pencereden daha yavaştır; yalnızca ekstra anonimlik gerektiğinde kullan. Brave'in kendi yardım sayfasına göre bu pencere, Tor'u vekil olarak kullanan normal bir gizli penceredir ve Tor Browser'ın koruma önlemlerinin çoğunu uygulamaz; can güvenliğin anonimliğe bağlıysa Tor Browser kullan.
 
 #### Veri toplama
 
@@ -388,17 +389,17 @@ Tarayıcı karşılaştırması için [PrivacyTests.org](https://privacytests.or
 
 **Ayarlar yolu:** `brave://settings/braveSync`
 
-**Brave Sync**, yer imleri, geçmiş, şifreler, açık sekmeler, uzantılar ve ayarları cihazlar arasında senkronize eder. Google veya başka bir hesap gerekmez; veriler **uçtan uca şifreli** aktarılır ve yalnızca senin belirlediğin parola / kurtarma kodu ile okunabilir.
+**Brave Sync**, yer imleri, geçmiş, şifreler, açık sekmeler, uzantılar ve ayarları cihazlar arasında senkronize eder. Google veya başka bir hesap gerekmez; veriler **uçtan uca şifreli** aktarılır ve yalnızca sende bulunan **Sync kodu** (24 kelimelik zincir kodu) ile okunabilir.
 
 **Kurulum:**
 
 1. `brave://settings/braveSync` adresine git (veya Ayarlar → **Sync**)
 2. **Yeni sync zinciri başlat** veya mevcut zincire **Katıl**
-3. Güçlü bir **sync parolası** belirle; kurtarma kodunu güvenli bir yere kaydet
-4. Senkronize edilecek verileri seç (yer imleri, geçmiş, şifreler vb.)
-5. Diğer cihazda aynı adımları tekrarla; **Katıl** seçeneğiyle aynı sync kodunu ve parolayı gir
+3. Cihaz eklerken gösterilen **Sync kodunu** (24 kelime; QR olarak da gösterilir) güvenli bir yere kaydet; kodu bilen herkes zincire katılabilir, kimseyle paylaşma
+4. Senkronize edilecek verileri seç (yer imleri, geçmiş, şifreler, açık sekmeler, ayarlar, uzantılar vb.); sonradan **Ayarlar → Sync** altından değiştirilebilir
+5. Diğer cihazda mevcut zincire **Katıl** seçeneğiyle Sync kodunu gir
 
-> ⚠️ Sync parolasını veya kurtarma kodunu kaybedersen verilere erişim kurtarılamaz. Brave sunucularında şifreli veri tutulur; anahtar yalnızca sende kalır.
+> ⚠️ Sync kodunu kaybedersen ve zincirde erişimli bir cihazın kalmazsa verilere erişim kurtarılamaz. Brave sunucularında şifreli veri tutulur; anahtar yalnızca cihazlarında kalır. Uzantıların cihazlar arası gerçekten eşitlendiğini her cihazda kontrol et.
 
 ---
 

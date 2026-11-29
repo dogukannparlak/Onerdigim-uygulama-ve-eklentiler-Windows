@@ -30,7 +30,7 @@ Güncel · Windows · Açık kaynak (LGPL) · Sistem Araçları
 1. [7-zip.org](https://www.7-zip.org/) adresine git
 2. **Download** bölümünden **64-bit Windows x64** kurulum dosyasını indir
 3. İndirilen `.exe` dosyasını çalıştır ve kurulum sihirbazını takip et
-4. Kurulumda **Associate 7-Zip with file extensions** seçeneğini işaretle
+4. Kurulum bitince dosya ilişkilendirmesini 7-Zip → Tools → Options → System sekmesinden ayarla
 
 > 32-bit sistem kullanıyorsan sitedeki 32-bit sürümü seç.
 
@@ -55,7 +55,7 @@ choco install 7zip
 ## ⚙️ İlk Kurulum ve Önerilen Ayarlar
 
 1. **Dosya ilişkilendirme:** `.7z`, `.zip`, `.rar` gibi uzantıları 7-Zip ile aç (kurulumda veya 7-Zip → Tools → Options → System).
-2. **PATH (isteğe bağlı):** Komut satırından `7z` kullanmak için kurulumda PATH'e ekleme seçeneğini aç.
+2. **PATH (isteğe bağlı):** Kurucu PATH'e ekleme seçeneği sunmaz; komut satırından `7z` kullanmak için `C:\Program Files\7-Zip` klasörünü PATH'e kendin ekle (ya da tam yolla çağır).
 3. **Varsayılan format:** En iyi sıkıştırma için `.7z`; paylaşım/uyumluluk için `.zip` tercih et.
 
 > 💡 **İpucu:** Şifreli arşivlerde **AES-256** kullan; eski ZipCrypto zayıftır.
@@ -101,13 +101,14 @@ choco install 7zip
 
 - 🌐 [Resmi Web Sitesi](https://www.7-zip.org/)
 - 📥 [İndirme Sayfası](https://www.7-zip.org/download.html)
-- 📖 [Komut Satırı Kılavuzu](https://www.7-zip.org/faq.html)
+- 📖 [SSS](https://www.7-zip.org/faq.html)
+- 📖 [Komut satırı sürümü (7z) hakkında](https://www.7-zip.org/7z.html)
 
 ---
 
 ## 📝 Notlar
 
-> 7-Zip salt arşivleme aracıdır; bulut yedekleme veya senkronizasyon sunmaz. Paylaşılan arşivlerde `.zip` daha evrensel kabul görür; kişisel yedeklerde `.7z` daha iyi sıkıştırır. Şifre unutulursa arşiv kurtarılamaz - parolayı güvenli bir yerde sakla.
+> 7-Zip kendiliğinden güncellenmez; sürüm geçmişinde (history.txt) arşiv işleyicilerindeki güvenlik açıkları için düzeltmeler listelenir; bu yüzden elle ya da WinGet/UniGetUI ile güncelle. 7-Zip salt arşivleme aracıdır; bulut yedekleme veya senkronizasyon sunmaz. Paylaşılan arşivlerde `.zip` daha evrensel kabul görür; kişisel yedeklerde `.7z` daha iyi sıkıştırır. Şifre unutulursa arşiv kurtarılamaz - parolayı güvenli bir yerde sakla.
 
 ---
 
@@ -127,4 +128,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

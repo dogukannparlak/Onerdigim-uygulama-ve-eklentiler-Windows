@@ -30,9 +30,9 @@ Everything, Windows'un yerleşik aramasına kıyasla dosya adlarını neredeyse 
 1. [voidtools.com](https://www.voidtools.com/) adresine git
 2. **Download** → **x64 Installer** (veya sisteme uygun sürüm) indir
 3. Kurulum sihirbazını takip et
-4. İsteğe bağlı: **Lite** sürüm - ETP/FTP/HTTP sunucu özellikleri olmadan daha sade kurulum
+4. İsteğe bağlı: **Lite** sürüm - ETP/FTP sunucusu olmayan sade kurulum; resmi SSS'ye göre komut satırı arayüzü (ES), SDK ve ekran okuyucu/erişilebilirlik desteği de Lite'ta çalışmaz
 
-> Normal sürüm çoğu kullanıcı için uygundur; yalnızca arama istiyorsan Lite yeterli olabilir.
+> Normal sürüm çoğu kullanıcı için uygundur; ES veya ekran okuyucu kullanmıyorsan Lite yeterli olabilir. Kararlı sürüm 1.4.1'dir; sitede ayrıca 1.5 beta indirmesi bulunur (dosya içeriği indeksleme gibi ek özellikler getirir, beta olduğunu unutma).
 
 ### Yöntem 2: WinGet (Terminal)
 
@@ -102,7 +102,7 @@ Sol menüdeki kategorilerden günlük kullanımda işine yarayanlar:
 - **Dışında Tutma** - Temp, `$Recycle.Bin` gibi klasörleri aramadan hariç tut
 - **Yeniden Oluşturmaya Zorla** - İndeks bozulursa sıfırdan tara
 
-> ETP/FTP ve HTTP Sunucusu gelişmiş özelliklerdir; yalnızca ağ üzerinden erişim gerekiyorsa kullan. Lite sürümde bu seçenekler yoktur.
+> ETP/FTP ve HTTP Sunucusu gelişmiş özelliklerdir; yalnızca ağ üzerinden erişim gerekiyorsa kullan. Açarsan kullanıcı adı/parola belirle; aksi halde ağdaki herkes dosya adlarını görebilir. ETP/FTP sunucusu Lite sürümde yoktur.
 
 ---
 
@@ -172,4 +172,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

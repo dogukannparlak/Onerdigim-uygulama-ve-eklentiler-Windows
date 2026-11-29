@@ -8,7 +8,7 @@
 
 ## 📌 Genel Bakış
 
-BentoPDF, 50'den fazla PDF aracını tek çatı altında sunan, gizlilik odaklı bir web uygulamasıdır. İşlemler tarayıcında (client-side) gerçekleşir; dosyalar sunucuya yüklenmez. Kayıt, limit veya filigran olmadan ücretsiz kullanılabilir. SumatraPDF gibi salt okuma araçlarının yerine geçmez; PDF düzenleme ve işleme ihtiyaçları için tamamlayıcıdır.
+BentoPDF, 50'den fazla PDF aracını tek çatı altında sunan, gizlilik odaklı bir web uygulamasıdır. İşlemler tarayıcında (client-side) gerçekleşir; dosyalar sunucuya yüklenmez. Kayıt, limit veya filigran olmadan ücretsiz kullanılabilir (AGPL-3.0; ticari lisans yalnız kapalı kaynak ürünlere gömmek isteyenler içindir). SumatraPDF gibi salt okuma araçlarının yerine geçmez; PDF düzenleme ve işleme ihtiyaçları için tamamlayıcıdır.
 
 ---
 
@@ -34,7 +34,7 @@ Kurulum gerekmez; tarayıcıdan kullanılır.
 3. Dosyayı sürükle veya seç - işlem tarayıcıda gerçekleşir
 4. Sonucu indir
 
-> Chrome, Edge, Firefox ve mobil tarayıcılarda çalışır. Sayfa yüklendikten sonra çevrimdışı kullanım da mümkündür.
+> Chrome, Edge, Firefox ve mobil tarayıcılarda çalışır. Dosyaların kendisi yüklenmez; ancak bazı araçların WASM modülleri (PyMuPDF, Ghostscript, CoherentPDF) çalışma anında jsDelivr CDN'inden indirilir, bu yüzden ilk kullanımda internet gerekir. Tam çevrimdışı/air-gap kullanım için self-host kurulumunda WASM ayarlarını yapman gerekir (resmi README → *Air-Gapped / Offline Deployment*).
 
 ### Yöntem 2: Self-Host - İsteğe Bağlı
 

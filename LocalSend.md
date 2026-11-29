@@ -27,13 +27,17 @@ LocalSend, AirDrop benzeri yerel ağ dosya transferi sunan açık kaynak bir uyg
 1. [localsend.org/tr](https://localsend.org/tr) adresine git
 2. **İndir** butonuna tıkla ve Windows sürümünü kur
 
-### Yöntem 2: WinGet (Terminal)
+### Yöntem 2: Microsoft Store
+
+[LocalSend - Microsoft Store](https://www.microsoft.com/store/apps/9NCB4Z0TZ6RR) - resmi README'de listelenir; Store sürümü kendiliğinden güncellenir. Windows 10 veya üstü gerekir (Windows 7 için son sürüm 1.15.4).
+
+### Yöntem 3: WinGet (Terminal)
 
 ```powershell
 winget install LocalSend.LocalSend
 ```
 
-### Yöntem 3: UniGetUI
+### Yöntem 4: UniGetUI
 
 > UniGetUI açıkken arama çubuğuna **LocalSend** yaz ve kur.
 
@@ -86,7 +90,7 @@ winget install LocalSend.LocalSend
 
 ## 📝 Notlar
 
-> Gmail taslaklarına veya USB kabloya gerek kalmadan telefon–PC arası dosya aktarımı için pratik bir çözüm. Otomatik güncelleme yok; güncellemeleri elle veya WinGet ile yap.
+> Gmail taslaklarına veya USB kabloya gerek kalmadan telefon–PC arası dosya aktarımı için pratik bir çözüm. Resmi README'ye göre uygulamanın kendi otomatik güncellemesi yok; Store ya da paket yöneticisi (WinGet, Scoop, Chocolatey) üzerinden kurup güncellemeleri oradan al. Taşınabilir ZIP sürümü de vardır.
 
 ---
 

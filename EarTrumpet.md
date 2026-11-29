@@ -16,6 +16,8 @@ EarTrumpet, Windows'un varsayılan ses karıştırıcısının ötesinde uygulam
 
 - **Uygulama bazlı ses** - Her programın seviyesi ayrı kaydırıcı
 - **Cihaz yönetimi** - Varsayılan çıkış/giriş cihazını hızlı değiştir
+- **Uygulamayı başka cihaza taşıma** - Bir uygulamanın sesini (ör. Discord) varsayılandan farklı bir çıkış cihazına yönlendir
+- **Yapılandırılabilir kısayollar** - Ayarlardan klavye kısayolları tanımlanabilir
 - **Sistem tepsisi** - Bildirim alanından anında erişim
 - **Görsel ses çubukları** - Hangi uygulamanın ses verdiğini gör
 - **Tema desteği** - Açık, koyu veya sistem teması
@@ -128,4 +130,4 @@ Bu repository yalnızca bilgilendirme amaçlıdır. Burada önerilen uygulamalar
 
 ---
 
-*Son güncelleme: 2026-05-22*
+*Son güncelleme: 2026-11-29*

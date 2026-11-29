@@ -17,6 +17,7 @@ Monitorian, Windows'un yerleşik parlaklık kontrolünün ötesinde harici monit
 - **Çoklu monitör** - Her ekran için ayrı parlaklık kaydırıcısı
 - **Birlikte ayarla** - Tüm monitörleri tek seferde değiştir
 - **Tepsi simgesi** - Bildirim alanından hızlı erişim
+- **Kontrast ve aralık** - Monitör başına parlaklık/kontrast aralığı ayarlanabilir; hassas dokunmatik panelde iki parmakla yatay kaydırma parlaklığı değiştirir (aynı anda en fazla 4 monitör gösterilir)
 
 ---
 
@@ -78,7 +79,7 @@ Monitör adına **basılı tut** - düzenlenebilir hale gelir; monitörleri ayı
 | ----- | ----- |
 | Harici monitör listede yok | Monitör OSD → DDC/CI açık; kablo/dock uyumluluğunu kontrol et |
 | Parlaklık değişmiyor | Monitör modeli DDC/CI desteklemiyor olabilir; farklı bağlantı dene |
-| Laptop ekranı görünmüyor | Normal - çoğu laptop ekranı dahili kontrol kullanır; harici monitörler için tasarlanmış |
+| Laptop ekranı görünmüyor | Resmi README dahili ekranı dışlamaz ("harici olanlar dahil" tüm monitörleri hedefler); yine de dahili panel sürücüye bağlıdır - ekran sürücüsünü güncelle, Windows'un kendi parlaklık kaydırıcısı çalışıyor mu kontrol et |
 
 ---
 
@@ -92,7 +93,7 @@ Monitör adına **basılı tut** - düzenlenebilir hale gelir; monitörleri ayı
 
 ## 📝 Notlar
 
-> Harici monitör parlaklığını fiziksel tuşlara basmadan ayarlamak isteyenler için en pratik seçeneklerden biri. Store sürümünde kısayol tuşları gibi ek özellikler abonelikle sunulur; temel parlaklık kontrolü ücretsizdir.
+> Harici monitör parlaklığını fiziksel tuşlara basmadan ayarlamak isteyenler için en pratik seçeneklerden biri. Store sürümünde kısayol tuşları ve komut satırı seçenekleri (`monitorian /set ...`) gibi ek özellikler abonelikle sunulur; temel parlaklık kontrolü ücretsizdir. Gereksinim: Windows 10 (1607) veya üstü (Store), .NET Framework 4.8.
 
 ---
 

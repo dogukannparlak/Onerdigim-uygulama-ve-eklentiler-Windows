@@ -25,7 +25,7 @@ AltSnap, Linux'taki gibi **Alt + sürükle** ile pencere taşımayı Windows'a g
 ### Yöntem 1: GitHub Releases ( Önerilen )
 
 1. [GitHub Releases](https://github.com/RamonUnch/AltSnap/releases) sayfasına git
-2. **AltSnapX.XX_setup.exe** indir ve kur
+2. Kurulum dosyasını indir ve kur: 64-bit için `AltSnap1.68-x64-inst.exe`, 32-bit için `AltSnap1.68-inst.exe` (kurulum gerektirmeyen taşınabilir `bin` zip paketleri de var; ARM64 için `bin_ARM64.zip`)
 
 ### Yöntem 2: WinGet (Terminal)
 
@@ -80,7 +80,7 @@ Ayarlar: Tepsi simgesine **çift tıkla**
 | ----- | ----- |
 | Yönetici penceresi taşınmıyor | Tepsi menüsü → **Elevate** |
 | Alt+Click çakışması (Photoshop, oyun vb.) | Tepsi simgesinden kapat veya Blacklist'e ekle |
-| Antivirüs uyarısı | Resmi [GitHub Releases](https://github.com/RamonUnch/AltSnap/releases) kaynağından indir |
+| Antivirüs uyarısı | Geliştirici bazı motorlardaki uyarıların yanlış pozitif olduğunu belirtiyor; AltSnap başka uygulamalara DLL enjekte etmez. Resmi [GitHub Releases](https://github.com/RamonUnch/AltSnap/releases) kaynağından indir |
 
 ---
 
@@ -94,7 +94,7 @@ Ayarlar: Tepsi simgesine **çift tıkla**
 
 ## 📝 Notlar
 
-> Birkaç gün alıştıktan sonra başlık çubuğuna tıklamak garip gelecek. Detaylı ayarlar ve gelişmiş özellikler için Wiki'ye bak.
+> Bazı gelişmiş seçenekler yalnız `AltSnap.ini` dosyasından açılır (tepsi simgesine orta tık). Birkaç gün alıştıktan sonra başlık çubuğuna tıklamak garip gelecek. Detaylı ayarlar ve gelişmiş özellikler için Wiki'ye bak.
 
 ---
 

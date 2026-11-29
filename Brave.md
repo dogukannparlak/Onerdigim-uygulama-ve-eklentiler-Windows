@@ -474,7 +474,7 @@ Chrome Web Store Manifest V2'yi kaldırsa bile Brave seçili MV2 eklentilerini k
 | Eklenti           | Önerilen | Açıklama                                                                                                               |
 | ----------------- | -------- | ---------------------------------------------------------------------------------------------------------------------- |
 | **NoScript**      | Kapalı   | Sayfa bazlı script engelleme; Shields ile birlikte çoğu kullanıcı için gereksiz                                        |
-| **uBlock Origin** | **Açık** | Güçlü reklam/izleyici engelleme - rehber: [uBlock Origin](chrome-extensions/Güvenlik%20ve%20Gizlilik/uBlock-Origin.md) |
+| **uBlock Origin** | **Açık** | Güçlü reklam/izleyici engelleme - rehber: [uBlock Origin](chrome-extensions/Gizlilik%20ve%20Gu%CC%88venlik/uBlock-Origin.md) |
 | **uMatrix**       | Kapalı   | uBlock Origin ile birlikte genelde fazla katman                                                                        |
 | **AdGuard**       | Kapalı   | Shields + uBlock yeterliyse ek AdGuard gerekmez                                                                        |
 

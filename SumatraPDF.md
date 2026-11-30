@@ -30,36 +30,7 @@ SumatraPDF, performans ve sadelik odaklı açık kaynaklı bir belge okuyucudur.
 
 ## 📥 İndirme ve Kurulum
 
-### Yöntem 1: Resmi Site (Önerilen)
-
-1. [sumatrapdfreader.org](https://www.sumatrapdfreader.org/download-free-pdf-viewer) adresine git
-2. **İndir** → **64-bit** seç
-3. ZIP dosyasını indir ve çıkart
-4. `SumatraPDF.exe` dosyasını çalıştır
-
-> Taşınabilir sürüm kurulum gerektirmez ve varsayılan okuyucu olarak kendini kaydetmez; ayarları `.exe`'nin yanında tutar. Installer sürümü dosya ilişkilendirmesini kaydeder, isteğe bağlı olarak önizleme/küçük resim/arama filtresi ekler ve ayarları `%LOCALAPPDATA%\SumatraPDF` altında saklar.
-
-### Yöntem 2: WinGet (Terminal)
-
-```powershell
-winget install SumatraPDF.SumatraPDF
-```
-
-### Yöntem 3: UniGetUI
-
-> UniGetUI açıkken arama çubuğuna **SumatraPDF** yaz ve kur.
-
-### Yöntem 4: Chocolatey
-
-```powershell
-choco install sumatrapdf
-```
-
-### Yöntem 5: Scoop
-
-```powershell
-scoop install sumatrapdf
-```
+[Resmî indirme sayfasından](https://www.sumatrapdfreader.org/download-free-pdf-viewer) kurucu paketini seç. Kurulum istemiyorsan aynı sayfadaki taşınabilir sürümü indir. Paket yöneticisi kullanılıyorsa alternatif olarak `winget install SumatraPDF.SumatraPDF` komutu var.
 
 ---
 

@@ -67,31 +67,9 @@ winget install VideoLAN.VLC
 
 ## 🚀 Temel Kullanım
 
-### Dosya oynatma
+Bir dosyayı VLC’ye sürükle veya **Ortam → Dosya Aç** seçeneğini kullan. Oynatma için **Space**, tam ekran için **F** tuşuna bas.
 
-1. VLC'yi aç → **Medya → Dosya Aç** (`Ctrl + O`)
-2. Veya video/ses dosyasını VLC penceresine **sürükle-bırak**
-3. Çift tıkla veya Enter ile oynat
-
-### Oynatma listesi
-
-1. **Medya → Dosya Aç** ile birden fazla dosya seç
-2. Veya **Ctrl + L** ile oynatma listesi panelini aç
-
-### Klavye kısayolları
-
-
-| Kısayol     | İşlev            |
-| ----------- | ---------------- |
-| `Space`     | Oynat / duraklat |
-| `F` / `F11` | Tam ekran        |
-| `Ctrl + O`  | Dosya aç         |
-| `Ctrl + L`  | Oynatma listesi  |
-| `Ctrl + ↑` / `Ctrl + ↓` | Ses seviyesi |
-| `+` / `-`   | Oynatma hızı (hızlı / yavaş); `=` normal hıza döner |
-| `[` / `]`   | Oynatma hızı (ince ayar) |
-| `Ctrl + N`  | Ağ akışı aç      |
-
+**Oynatma listesi:** Birden çok dosyayı pencereye ekle, **Ctrl + L** ile listeyi aç. Haricî metni eklemek için **Altyazı → Altyazı Dosyası Ekle** menüsüne bak.
 
 ---
 

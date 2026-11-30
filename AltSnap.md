@@ -58,24 +58,12 @@ Ayarlar: Tepsi simgesine **çift tıkla**
 
 ## 🚀 Temel Kullanım
 
-### Pencere taşıma
+| İş | Varsayılan hareket |
+| --- | --- |
+| Taşı | Alt + sol tuşa basılı tutup pencereyi sürükle. |
+| Boyutlandır | Alt + sağ tuşla pencereyi sürükle. |
 
-1. **Alt** tuşuna basılı tut
-2. Pencere içinde **sol tıkla** ve sürükle
-
-### Pencere yeniden boyutlandırma
-
-1. **Alt** tuşuna basılı tut
-2. Pencere içinde **sağ tıkla** ve sürükle
-
-### Kısayollar
-
-| Kısayol | İşlev |
-| ------- | ----- |
-| `Alt` + sol tık + sürükle | Taşı |
-| `Alt` + sağ tık + sürükle | Yeniden boyutlandır |
-| `Ctrl` (sürüklerken) | Öne getir |
-| Tepsi simgesi sol tık | Aç / kapat |
+Kısayol başka bir araçla çakışırsa AltSnap ayarlarında etkinleştirme tuşunu değiştir. Geçici olarak kapatmak için tepsi simgesini kullan.
 
 ---
 

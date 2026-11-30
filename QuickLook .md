@@ -66,24 +66,7 @@ Scoop kullanıyorsan: `scoop bucket add extras` ardından `scoop install quicklo
 
 ## 🚀 Temel Kullanım
 
-### Dosya önizleme
-
-1. Dosya Gezgini veya masaüstünde bir dosyayı seç
-2. **Space** tuşuna bas - önizleme penceresi açılır
-3. **↑ ↓ ← →** ile aynı klasördeki diğer dosyalara geç
-4. **Space** veya **Esc** ile kapat
-
-### Klavye kısayolları
-
-
-| Kısayol           | İşlev                             |
-| ----------------- | --------------------------------- |
-| `Space`           | Önizlemeyi aç / kapat             |
-| `Esc`             | Önizlemeyi kapat                  |
-| `Enter`           | Dosyayı varsayılan uygulamayla aç |
-| `↑ ↓ ← →`         | Diğer dosyalara geç               |
-| `Ctrl + Tekerlek` | PDF yakınlaştırma                 |
-
+Dosya Gezgini’nde bir dosya seç ve **Space** tuşuna bas. Önizleme açıldığında ok tuşlarıyla komşu dosyalara geç. Kapatmak için **Space** veya **Esc**, dosyayı varsayılan uygulamada açmak için **Enter** kullan. PDF önizlemesini **Ctrl + tekerlek** ile yakınlaştırabilirsin.
 
 ---
 

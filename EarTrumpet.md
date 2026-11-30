@@ -72,24 +72,10 @@ choco install eartrumpet
 
 ## 🚀 Temel Kullanım
 
-### Uygulama sesini ayarlama
+1. **Uygulama sesi:** Sistem tepsisindeki EarTrumpet simgesine tıkla. Ses çalan uygulamayı bul ve yalnız o kaydırıcıyı değiştir.
+2. **Çıkış:** Karıştırıcının üst bölümündeki çıkış seçimini aç ve hedef ses aygıtını seç.
 
-1. Bildirim alanındaki EarTrumpet simgesine **sol tıkla**
-2. Listeden uygulamayı bul (Discord, Chrome, Spotify vb.)
-3. Kaydırıcıyı istediğin seviyeye getir - diğer uygulamalar etkilenmez
-
-### Çıkış cihazı değiştirme
-
-1. EarTrumpet penceresinin üstünden çıkış cihazını seç (kulaklık, hoparlör, HDMI)
-2. Seçim anında uygulanır
-
-### Sistem tepsisi kısayolları
-
-| Eylem | İşlev |
-| ----- | ----- |
-| Sol tık | Ana karıştırıcı penceresini aç |
-| Sağ tık | Ayarlar ve bağlam menüsü |
-| Tekerlek (simge üzerinde) | Ana sistem ses seviyesi |
+Tepsi simgesinde sol tık karıştırıcıyı, sağ tık ayarları açar. Tekerlek ana çıkış sesini değiştirir.
 
 ---
 

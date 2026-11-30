@@ -294,6 +294,8 @@ Bildirim merkezi, takvim, hızlı ayarlar ve bildirim kartlarının görünümü
 
 ![Bildirim merkezi - koyu acrylic tema, yuvarlatılmış köşeler](assets/windhawk/notification-center-styler.png)
 
+*Kaynak: [Windows rehberi deposunda Doğukan Parlak’ın eklediği ekran görüntüsü](https://github.com/dogukannparlak/Onerdigim-uygulama-ve-eklentiler-Windows/commit/e59edc8) · Lisans: Görsel için ayrı yeniden kullanım lisansı belirtilmemiştir.*
+
 Koyu cam (acrylic) arka plan, gölgeler kaldırılmış, bildirim paneli ve takvim tek blokta; köşeler yuvarlatılmış.
 
 #### Ne sağlar?
@@ -443,9 +445,11 @@ Bu ayarın özeti:
 
 Start menüsünün düzenini, renklerini ve bileşenlerini XAML tabanlı `controlStyles` ile özelleştirir. Hazır temalar GitHub rehberinde; arama bölümü ayrıca `webContentStyles` (CSS) ile düzenlenebilir. Detaylar: [windhawk.net/mods/windows-11-start-menu-styler](https://windhawk.net/mods/windows-11-start-menu-styler) · Hazır temalar ve örnekler: [start menu styling guide](https://github.com/ramensoftware/windows-11-start-menu-styling-guide/tree/main)
 
-#### Nasıl görünüyor?
+![Başlat menüsünde arama, tüm uygulamalar ve sabitlenenlerin konumu (çizim)](assets/windhawk/baslat-duzeni-cizim.png)
 
-![Start menüsü - yan yana düzen, tüm uygulamalar + sabitlenen](assets/windhawk/start-menu-styler.png)
+*Çizim: Codex ile üretildi · Start Menu Styler yerleşim şeması.*
+
+#### Nasıl görünüyor?
 
 Sol tarafta **Tümü** (alfabetik uygulama listesi), sağ tarafta **Sabitlendi** (pin grid); üstte arama çubuğu. Önerilen bölüm ve “Tüm uygulamalar” butonu gizli - liste doğrudan açık.
 
@@ -737,11 +741,11 @@ Bu ayarın özeti:
 
 Görev çubuğuna yerleşen medya kontrolcüsü; çalan şarkının kapağı, başlığı ve oynat/duraklat/geç kontrollerini Windows 11 DWM stiliyle gösterir. v4 sürümü olay tabanlı çalışır - boştayken CPU kullanımı düşük, görev çubuğu animasyonlarıyla senkron hareket eder. Detaylar: [windhawk.net/mods/taskbar-music-lounge](https://windhawk.net/mods/taskbar-music-lounge)
 
+![Taskbar Music Lounge panelinin Başlat ve Ara ile göreli konumu (çizim)](assets/windhawk/muzik-paneli-konum-cizim.png)
+
+*Çizim: Codex ile üretildi · Müzik panelinin görev çubuğu konum şeması.*
+
 #### Nasıl görünüyor?
-
-![Taskbar Music Lounge - albüm kapağı, kontroller, şarkı adı](assets/windhawk/taskbar-music-lounge.png)
-
-![Taskbar Music Lounge - görev çubuğunun solunda, Start ve arama yanında](assets/windhawk/taskbar-music-lounge-taskbar.png)
 
 Görev çubuğunun solunda yuvarlatılmış panel; albüm kapağı, oynatma kontrolleri ve şarkı/ sanatçı metni. `OffsetX: 12` ile sol kenardan hafif boşluk.
 

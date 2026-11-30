@@ -114,6 +114,10 @@ Sol menüdeki kategorilerden günlük kullanımda işine yarayanlar:
 2. Arama kutusuna yaz - sonuçlar anında listelenir
 3. Dosyaya çift tıkla veya Enter ile aç
 
+![Everything ile sonuçları daraltma (çizim)](assets/everything/arama-cizim.png)
+
+*Çizim: Codex ile üretildi · Dosya adı, biçim ve klasör ayrı arama ipuçlarıdır.*
+
 ### Sık kullanılan sorgular
 
 | Sorgu | Sonuç |

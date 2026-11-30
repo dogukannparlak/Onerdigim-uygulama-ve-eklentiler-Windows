@@ -14,10 +14,6 @@ Nilesoft Shell, Dosya Gezgini, masaüstü ve görev çubuğundaki bağlam menüs
 
 *Kaynak: https://github.com/moudey/Shell (screenshots/file-manage.png) · Lisans: MIT*
 
-![Nilesoft Shell ile özelleştirilmiş sağ tık menüsü (View alt menüsü)](assets/nilesoft-shell/nilesoft-view.png)
-
-*Kaynak: https://github.com/moudey/Shell (screenshots/view.png) · Lisans: MIT*
-
 
 ---
 

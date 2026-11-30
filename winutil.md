@@ -16,10 +16,6 @@ Bu rehberde 4 ana sekme anlatılır: **Install**, **Tweaks**, **Config**, **Upda
 
 > En güncel bilgi için [resmi GitHub deposunu](https://github.com/ChrisTitusTech/winutil) ve [winutil.christitus.com](https://winutil.christitus.com) dokümantasyonunu kontrol et. Arayüz ve madde listesi sürüme göre değişebilir.
 
-![WinUtil Tweaks sekmesi ana ekranı](assets/winutil/winutil.png)
-
-*Kaynak: https://github.com/ChrisTitusTech/winutil (docs/src/assets/branding/title-screen.png) · Lisans: MIT*
-
 
 ---
 
@@ -97,6 +93,10 @@ Script indirilir ve WinUtil arayüzü açılır. Her çalıştırmada güncel s�
 | **Tema (ay/güneş)**                     | Arayüz koyu/açık mod                           |
 | **Bildirim / Ayarlar / Kapat**          | Bildirimler, WinUtil ayarları, pencereyi kapat |
 
+
+![WinUtil · Tweaks (çizim)](assets/winutil/tweaks-cizim.png)
+
+*Çizim: Codex ile üretildi · Ayarları uygulamadan önce seçimleri gözden geçirme.*
 
 ---
 

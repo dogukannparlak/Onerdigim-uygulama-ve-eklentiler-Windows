@@ -10,6 +10,10 @@
 
 WinToys, Windows Ayarlar uygulamasında dağınık duran veya hiç bulunmayan sistem yönetimi araçlarını tek yerde toplar. Donanım bilgisi, uygulama kaldırma, hizmet yönetimi, temizlik ve gizlilik ayarları gibi işlemleri terminal veya registry açmadan yapmanı sağlar. Windows'un yerleşik araçlarına kıyasla daha hızlı erişim ve açıklayıcı arayüz sunar.
 
+![WinToys sekme haritası (çizim)](assets/wintoys/sekmeler-cizim.png)
+
+*Çizim: Codex ile üretildi · İşlem türüne göre gidilecek bölüm.*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

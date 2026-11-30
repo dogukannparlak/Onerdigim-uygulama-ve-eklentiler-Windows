@@ -65,6 +65,10 @@ winget install RevoUninstaller.RevoUninstaller
 3. Tarama modunu seç (Güvenli / Orta / Gelişmiş)
 4. Bulunan artıkları incele → **Delete** ile temizle
 
+![Revo Uninstaller Free (çizim)](../assets/revo-uninstaller/artik-taramasi-cizim.png)
+
+*Çizim: Codex ile üretildi · Uygulama kaldırıldıktan sonra kalanları inceleme.*
+
 ### Hunter Mode
 
 1. Ana pencerede **Hunter Mode** ikonuna tıkla (hedef simgesi)

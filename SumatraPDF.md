@@ -10,10 +10,10 @@ Güncel · Windows · Açık kaynak (GPL) · PDF Araçları
 
 SumatraPDF, performans ve sadelik odaklı açık kaynaklı bir belge okuyucudur. Düşük bellek kullanımı, anında açılış ve minimal arayüzüyle PDF, e-kitap ve çizgi roman formatlarını görüntüler. Esas olarak okuyucudur; tam bir PDF düzenleyici değildir, ancak 3.3 sürümünden beri vurgulama, altını çizme, metin notu, damga gibi annotation'lar ekleyip PDF'ye kaydedebilir (`Ctrl+Shift+S`).
 
-![SumatraPDF ana penceresi](assets/sumatrapdf/sumatra.png)
 
-*Kaynak: Wikimedia Commons, SumatraPDf v3.5.15.jpg (https://commons.wikimedia.org/wiki/File:SumatraPDf_v3.5.15.jpg) · Lisans: CC BY-SA 4.0*
+![SumatraPDF ile belge okuma (çizim)](assets/sumatrapdf/okuma-cizim.png)
 
+*Çizim: Codex ile üretildi · Okuma sırasında en sık kullanılan üç işlem.*
 
 ---
 

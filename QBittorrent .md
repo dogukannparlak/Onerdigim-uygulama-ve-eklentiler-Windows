@@ -12,7 +12,7 @@ qBittorrent, dosyaları merkezi sunucudan değil diğer kullanıcılardan (P2P) 
 
 ![qBittorrent 5.0.1 ana penceresi (Windows)](assets/qbittorrent/qbit.jpg)
 
-*Kaynak: Wikimedia Commons, QBittorrent 5.0.1 screenshot.png (https://commons.wikimedia.org/wiki/File:QBittorrent_5.0.1_screenshot.png) · Lisans: GPL*
+*Kaynak: [Wikimedia Commons, QBittorrent 5.0.1 screenshot.png](https://commons.wikimedia.org/wiki/File:QBittorrent_5.0.1_screenshot.png), PNG’den JPEG’e dönüştürüldü · Lisans: [GPL-2.0 veya sonrası](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)*
 
 
 ---

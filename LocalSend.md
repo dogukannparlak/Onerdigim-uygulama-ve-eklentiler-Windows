@@ -10,10 +10,10 @@
 
 LocalSend, AirDrop benzeri yerel ağ dosya transferi sunan açık kaynak bir uygulamadır. Telefon, bilgisayar ve tablet arasında hesap açmadan, kablo takmadan dosya gönderebilirsin. Veriler yalnızca yerel ağda kalır; buluta yüklenmez.
 
-![LocalSend ile dosya alma ekranı (Windows 11)](assets/localsend/localsend.png)
 
-*Kaynak: https://localsend.org/img/screenshot-pc.webp (https://github.com/localsend/localsend) · Lisans: Apache-2.0*
+![LocalSend dosya alma ekranı ve ayrı dosyaların aktarım ilerlemesi](assets/localsend/dosya-alma.png)
 
+*Kaynak: [LocalSend resmî PC görseli](https://localsend.org/img/screenshot-pc.webp), aktarım paneline kırpıldı · Lisans: [Apache-2.0, kaynak proje](https://github.com/localsend/localsend/blob/main/LICENSE)*
 
 ---
 

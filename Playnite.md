@@ -10,6 +10,10 @@
 
 Playnite tüm oyunlarını tek arayüzde gösterir; kapak görselleri, filtreler ve istatistikler sunar. Oyun mağazası değildir - çoğu oyun yine Steam, Epic veya ilgili platform üzerinden başlatılır. Emülatör desteği ve Big Picture modu ile TV/kumanda kullanımına da uygundur.
 
+![Playnite masaüstü modunda gezinme, kütüphane filtresi ve oyun listesi](assets/playnite/masaustu-kutuphane.jpg)
+
+*Kaynak: [Playnite masaüstü modu belgesi](https://github.com/Playnite/Docs/blob/main/docs/manual/gettingStarted/playniteDesktopMode.md), sol gezinme ve oyun listesi alanlarına kırpıldı · Lisans: [MIT, Playnite team](https://github.com/Playnite/Docs/blob/main/LICENSE)*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

@@ -10,6 +10,10 @@
 
 BentoPDF, 50'den fazla PDF aracını tek çatı altında sunan, gizlilik odaklı bir web uygulamasıdır. İşlemler tarayıcında (client-side) gerçekleşir; dosyalar sunucuya yüklenmez. Kayıt, limit veya filigran olmadan ücretsiz kullanılabilir (AGPL-3.0; ticari lisans yalnız kapalı kaynak ürünlere gömmek isteyenler içindir). SumatraPDF gibi salt okuma araçlarının yerine geçmez; PDF düzenleme ve işleme ihtiyaçları için tamamlayıcıdır.
 
+![BentoPDF araç araması ve Merge PDF aracının bulunduğu kartlar](assets/bentopdf/araclar.jpg)
+
+*Kaynak: [BentoPDF README görseli](https://github.com/alam00000/bentopdf/blob/main/public/images/bentopdf-tools.png), araç listesine kırpıldı ve JPEG’e dönüştürüldü · Lisans: [AGPL-3.0](https://github.com/alam00000/bentopdf/blob/main/LICENSE)*
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

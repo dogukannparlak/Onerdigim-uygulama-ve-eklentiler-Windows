@@ -76,6 +76,10 @@ Bu rehberde her ayar kategorisi ayrı bölümde anlatılır. Aşağıdaki **Brav
 
 Shields şunları hedefler: üçüncü taraf reklamlar, cross-site izleyiciler, parmak izi girişimleri, bazı first-party reklamlar. Site düzgün çalışmıyorsa Shields'ı tamamen kapatmak yerine yalnızca ilgili özelliği (ör. izleyici engelleme) gevşetmek genelde yeterlidir.
 
+![Brave Kalkanları · Windows (çizim)](assets/brave/shields-cizim.png)
+
+*Çizim: Codex ile üretildi · Siteye özel ayar ile genel ayar arasındaki fark.*
+
 ### Gizlilik ve mahremiyet
 
 - **Gizli pencere** (`Ctrl + Shift + N`): Yerel geçmiş/çerez oturumu kapatılınca silinir; ISS veya site hâlâ trafiği görebilir

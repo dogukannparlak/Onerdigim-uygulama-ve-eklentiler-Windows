@@ -12,10 +12,6 @@ PowerToys, Windows deneyimini güçlendiren ücretsiz ve açık kaynaklı bir ar
 
 > En güncel bilgi için [Microsoft PowerToys resmi sitesini](https://learn.microsoft.com/tr-tr/windows/powertoys) ve kurulu uygulamadaki **PowerToys Settings** ekranını kontrol et. Modül listesi, kısayollar ve ayar adları sürüme göre değişebilir.
 
-![PowerToys modül simgeleri](assets/powertoys/powertoys.png)
-
-*Kaynak: https://github.com/microsoft/PowerToys (doc/images/readme/pt-hero.dark.png) · Lisans: MIT*
-
 
 ---
 
@@ -436,6 +432,10 @@ Geçerli bir uygulamayı daha küçük bir pencereye kırpar veya küçük resim
 ### 🪟 7- FancyZones - FancyZones
 
 Windows'un pencere yönetimini geliştirir; özelleştirilebilir bölge (zone) düzenleri oluşturup pencereleri bu bölgelere yaslamanı sağlar. Çoklu monitör kurulumları için optimize edilmiştir.
+
+![PowerToys FancyZones düzen düzenleyicisinde monitör seçimi ve şablonlar](assets/powertoys/fancyzones-duzenleri.png)
+
+*Kaynak: [Microsoft Learn, FancyZones](https://learn.microsoft.com/en-us/windows/powertoys/fancyzones#layout-editor-choose-your-layout) · Lisans: [CC BY 4.0, Microsoft dokümanı](https://github.com/MicrosoftDocs/windows-dev-docs/blob/docs/LICENSE)*
 
 #### Ne sağlar?
 

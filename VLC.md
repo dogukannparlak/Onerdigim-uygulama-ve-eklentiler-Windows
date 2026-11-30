@@ -12,7 +12,7 @@ VLC, VideoLAN tarafından geliştirilen evrensel bir medya oynatıcısıdır. MP
 
 ![VLC media player Windows 11 üzerinde video oynatırken](assets/vlc/vlc.jpg)
 
-*Kaynak: Wikimedia Commons, Big Buck Bunny viewed on VLC in Italian running on Windows 11.png (https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_viewed_on_VLC_in_Italian_running_on_Windows_11.png) · Lisans: CC BY-SA 4.0*
+*Kaynak: [Al3ksandar19, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_viewed_on_VLC_in_Italian_running_on_Windows_11.png), PNG’den JPEG’e dönüştürüldü · Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)*
 
 
 ---

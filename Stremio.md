@@ -84,7 +84,7 @@ winget install Stremio.Stremio
 
 ---
 
-## 🔌 Eklenti Ekosistemi
+## 🔌 Eklenti Ekosistemi <!-- toc-modules -->
 
 Stremio'nun asıl gücü eklentilerdedir. Eklentiler sunucu tarafında çalışır; tek tıkla kurulur ve hesabına senkron olur. Kurulum kolaydır; ancak üçüncü taraf sunucuların çalışır durumda olmasına bağımlısın.
 
@@ -92,8 +92,8 @@ Stremio'nun asıl gücü eklentilerdedir. Eklentiler sunucu tarafında çalış�
 
 | Eklenti | İşlev | Not |
 | ------- | ----- | --- |
-| YouTube, Twitch, WatchHub, OpenSubtitles, FilmOn | Yasal kaynaklar | Güvenli temel |
-| Torrentio, Cyberflix Catalog, USA TV | Topluluk kaynakları | Gri alan; kullanıcı sorumluluğu |
+| **YouTube**<!-- toc-module -->, **Twitch**<!-- toc-module -->, **WatchHub**<!-- toc-module -->, **OpenSubtitles**<!-- toc-module -->, **FilmOn**<!-- toc-module --> | Yasal kaynaklar | Güvenli temel |
+| Torrentio, **Cyberflix Catalog**<!-- toc-module -->, **USA TV**<!-- toc-module --> | Topluluk kaynakları | Gri alan; kullanıcı sorumluluğu |
 
 ### Eklenti kurma
 
@@ -104,7 +104,7 @@ Stremio'nun asıl gücü eklentilerdedir. Eklentiler sunucu tarafında çalış�
 <details markdown="1">
 <summary>Topluluk eklentisi ve Trakt ayrıntıları</summary>
 
-### Torrentio yapılandırma
+### Torrentio yapılandırma <!-- toc-module: Torrentio -->
 
 1. [torrentio.strem.fun/configure](https://torrentio.strem.fun/configure) adresine git
 2. **Sağlayıcı seç:**
@@ -116,7 +116,7 @@ Stremio'nun asıl gücü eklentilerdedir. Eklentiler sunucu tarafında çalış�
 4. **Real-Debrid API** (isteğe bağlı) - Daha hızlı ve kararlı akış
 5. Oluşan linki kopyala → Stremio **Add-ons** → yapıştır → Install
 
-### Trakt entegrasyonu
+### Trakt entegrasyonu <!-- toc-module: Trakt -->
 
 Trakt eklentisi kurulduğunda izlediğin bölümler otomatik senkron olur (scrobbling). İzleme istatistikleri, takvim ve kişisel notlar için [Trakt.tv](https://trakt.tv) hesabı gerekir.
 

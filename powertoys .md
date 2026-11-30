@@ -116,7 +116,7 @@ Bu rehberde geçen tüm kısayollar (`Win + Shift + C`, `Win + Ctrl + T` vb.) **
 
 ---
 
-## 🔌 Modüller
+## 🔌 Modüller <!-- toc-modules -->
 
 PowerToys paketinde 30'dan fazla modül vardır; bu rehberde kullandığım **16 modül** kategori sırasıyla anlatılır. Settings'te modül adı İngilizce veya Türkçe görünebilir - her başlıkta ikisi birlikte verilmiştir.
 
@@ -174,7 +174,7 @@ PowerToys paketinde 30'dan fazla modül vardır; bu rehberde kullandığım **16
 
 <a id="arac-1"></a>
 
-### 🎨 1- Command Palette - Komut Paleti
+### 🎨 1- Command Palette - Komut Paleti <!-- toc-module -->
 
 <details markdown="1">
 <summary>Komut Paleti ayarları ve uzantıları</summary>
@@ -285,7 +285,7 @@ Komutlara hızlı erişim için isteğe bağlı araç çubuğu - henüz önizlem
 
 <a id="arac-2"></a>
 
-### 🖌️ 2- Color Picker - Renk Seçici
+### 🖌️ 2- Color Picker - Renk Seçici <!-- toc-module -->
 
 Ekrandaki herhangi bir renkten HEX, RGB, HSL ve daha fazla format kodu çıkaran eyedropper aracı. Tasarımcılar ve geliştiriciler için vazgeçilmez.
 
@@ -323,7 +323,7 @@ Ekrandaki herhangi bir renkten HEX, RGB, HSL ve daha fazla format kodu çıkaran
 
 <a id="arac-3"></a>
 
-### 💡 3- Light Switch - Işık Düğmesi
+### 💡 3- Light Switch - Işık Düğmesi <!-- toc-module -->
 
 Günün saatine göre Windows açık/koyu temasını otomatik değiştirir. Gün ışığına uyumlu çalışma ortamı için pratik bir seçenektir.
 
@@ -331,7 +331,7 @@ Günün saatine göre Windows açık/koyu temasını otomatik değiştirir. Gün
 
 <a id="arac-4"></a>
 
-### 📝 4- Text Extractor - Metin Ayıklayıcısı
+### 📝 4- Text Extractor - Metin Ayıklayıcısı <!-- toc-module -->
 
 Ekrandaki herhangi bir görüntüden metin çıkaran OCR aracı. Windows'un yerleşik OCR motorunu kullanır.
 
@@ -362,7 +362,7 @@ Ekrandaki herhangi bir görüntüden metin çıkaran OCR aracı. Windows'un yerl
 
 <a id="arac-5"></a>
 
-### 📌 5- Always On Top - Her Zaman Üstte
+### 📌 5- Always On Top - Her Zaman Üstte <!-- toc-module -->
 
 Seçili pencereyi diğer tüm pencerelerin üstünde tutar. Referans doküman, hesap makinesi veya not defteri gibi sürekli görünür kalması gereken uygulamalar için idealdir.
 
@@ -416,7 +416,7 @@ Settings → **Always on top** altında iki ana bölüm vardır:
 
 <a id="arac-6"></a>
 
-### ✂️ 6- Crop And Lock - Kırp ve Kilitle
+### ✂️ 6- Crop And Lock - Kırp ve Kilitle <!-- toc-module -->
 
 Geçerli bir uygulamayı daha küçük bir pencereye kırpar veya küçük resim oluşturur. Başka programlarla çalışırken bir uygulamanın belirli bölümünü izlemek için kullanışlıdır. Detaylı referans: [Microsoft Learn - Crop And Lock](https://learn.microsoft.com/tr-tr/windows/powertoys/crop-and-lock)
 
@@ -442,7 +442,7 @@ Geçerli bir uygulamayı daha küçük bir pencereye kırpar veya küçük resim
 
 <a id="arac-7"></a>
 
-### 🪟 7- FancyZones - FancyZones
+### 🪟 7- FancyZones - FancyZones <!-- toc-module -->
 
 Windows'un pencere yönetimini geliştirir; özelleştirilebilir bölge (zone) düzenleri oluşturup pencereleri bu bölgelere yaslamanı sağlar. Çoklu monitör kurulumları için optimize edilmiştir.
 
@@ -566,7 +566,7 @@ Settings → **FancyZones** altında üç ana bölüm vardır:
 
 <a id="arac-8"></a>
 
-### 🤲 8- Grab And Move - Yakala ve Taşı
+### 🤲 8- Grab And Move - Yakala ve Taşı <!-- toc-module -->
 
 Değiştirici tuşu basılı tutarak pencere içinden herhangi bir yere sürükleyerek taşıma ve yeniden boyutlandırma yapmanı sağlar. Başlık çubuğu veya ince kenarlık hedeflemeden pencereyi yönetmek için kullanışlıdır. Detaylı referans: [Microsoft Learn - Grab And Move](https://learn.microsoft.com/tr-tr/windows/powertoys/grab-and-move)
 
@@ -597,7 +597,7 @@ Değiştirici tuşu basılı tutarak pencere içinden herhangi bir yere sürükl
 
 <a id="arac-9"></a>
 
-### ⌨️ 9- Keyboard Manager - Klavye Yöneticisi
+### ⌨️ 9- Keyboard Manager - Klavye Yöneticisi <!-- toc-module -->
 
 Klavye tuşlarını yeniden atamanı ve özel kısayollar oluşturmanı sağlar. Ergonomi iyileştirme ve özel workflow'lar için idealdir.
 
@@ -635,7 +635,7 @@ Klavye tuşlarını yeniden atamanı ve özel kısayollar oluşturmanı sağlar.
 
 <a id="arac-10"></a>
 
-### 🖱️ 10- Mouse utilities - Fare Yardımcı Programları
+### 🖱️ 10- Mouse utilities - Fare Yardımcı Programları <!-- toc-module -->
 
 Settings'te **Mouse utilities / Fare yardımcı programları** altında birleşik bir modül olarak geçer. İmleci bulma, tıklamaları vurgulama, uzun mesafe atlama ve nişangah çizme gibi alt araçları içerir. Detaylı referans: [Microsoft Learn - Mouse utilities](https://learn.microsoft.com/tr-tr/windows/powertoys/mouse-utilities)
 
@@ -689,7 +689,7 @@ Sunum ve ekran kaydı sırasında tıklamaları vurgular. `Win + Shift + H` ile 
 
 <a id="arac-11"></a>
 
-### ⌨️ 11- Quick Accent - Hızlı Aksan
+### ⌨️ 11- Quick Accent - Hızlı Aksan <!-- toc-module -->
 
 Aksan karakterlerini (é, ñ, ü, ç vb.) hızlı yazmayı sağlar. Çoklu dil desteği ile uluslararası karakter girişini kolaylaştırır.
 
@@ -727,7 +727,7 @@ n + Space = ñ
 
 <a id="arac-12"></a>
 
-### 📁 12- File Explorer add-ons - Dosya Gezgini Eklentileri
+### 📁 12- File Explorer add-ons - Dosya Gezgini Eklentileri <!-- toc-module -->
 
 SVG, PDF, Markdown, kaynak kod ve daha fazlası için Explorer'da **önizleme bölmesi** ve **küçük resim** desteği ekler. Dosyayı ayrı uygulama açmadan içeriğini görmene olanak tanır. Detaylı referans: [Microsoft Learn - File Explorer add-ons](https://learn.microsoft.com/tr-tr/windows/powertoys/file-explorer)
 
@@ -770,7 +770,7 @@ Kaynak kod önizlemesinde yazı tipi boyutu, maksimum dosya boyutu, JSON/XML bi�
 
 <a id="arac-13"></a>
 
-### 🔒 13- File Locksmith - Dosya Çilingiri
+### 🔒 13- File Locksmith - Dosya Çilingiri <!-- toc-module -->
 
 “Dosya kullanımda” hatalarında hangi sürecin dosyayı kilitlediğini gösterir. Silme, taşıma ve düzenleme sorunlarını hızlıca çözer.
 
@@ -794,7 +794,7 @@ Kaynak kod önizlemesinde yazı tipi boyutu, maksimum dosya boyutu, JSON/XML bi�
 
 <a id="arac-14"></a>
 
-### 🖼️ 14- Image Resizer - Resim Boyutlandırıcı
+### 🖼️ 14- Image Resizer - Resim Boyutlandırıcı <!-- toc-module -->
 
 Görüntüleri hızlı ve toplu olarak yeniden boyutlandırır. Web yayını, e-posta ekleri ve depolama optimizasyonu için idealdir.
 
@@ -821,7 +821,7 @@ Preset'leri Settings → **Image Resizer** → **Encoder settings** altından ö
 
 <a id="arac-15"></a>
 
-### 👁️ 15- Peek - Gözatma
+### 👁️ 15- Peek - Gözatma <!-- toc-module -->
 
 Explorer'da dosya seçip kısayola basarak uygulama açmadan hızlı önizleme yapmanı sağlar. Görüntü, Office belgesi, video, Markdown, kaynak kod ve daha fazlasını destekler. Detaylı referans: [Microsoft Learn - Peek](https://learn.microsoft.com/tr-tr/windows/powertoys/peek)
 
@@ -849,7 +849,7 @@ Explorer'da dosya seçip kısayola basarak uygulama açmadan hızlı önizleme y
 
 <a id="arac-16"></a>
 
-### 🏷️ 16- PowerRename - PowerRename
+### 🏷️ 16- PowerRename - PowerRename <!-- toc-module -->
 
 Explorer'da seçtiğin dosya ve klasörleri toplu olarak yeniden adlandırır. Basit metin arama/değiştirmeden regex'e kadar genişler; uygulamadan önce önizleme gösterir. Detaylı referans: [Microsoft Learn - PowerRename](https://learn.microsoft.com/tr-tr/windows/powertoys/powerrename)
 

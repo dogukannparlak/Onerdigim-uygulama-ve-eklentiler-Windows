@@ -90,7 +90,7 @@ Kendi yazdığın veya dosyadan gelen modlar (`.wh.cpp`) için Windhawk'ın mod 
 
 ---
 
-## 🔌 Önerdiğim Modlar
+## 🔌 Önerdiğim Modlar <!-- toc-modules -->
 
 Windhawk kataloğunda yüzlerce mod var; aşağıdakiler kişisel kurulumumda kullandıklarım. Her mod Windhawk’ta adıyla aranabilir.
 
@@ -109,7 +109,7 @@ Windhawk kataloğunda yüzlerce mod var; aşağıdakiler kişisel kurulumumda ku
 
 <a id="mod-1"></a>
 
-### 📁 1- Better File Sizes in Explorer Details
+### 📁 1- Better File Sizes in Explorer Details <!-- toc-module -->
 
 Explorer’ın **Details** (ayrıntılar) görünümünde dosya boyutlarını okunaklı gösterir; klasör boyutlarını da gösterebilir. Windows varsayılanında klasör boyutu yoktur ve büyük dosyalar KB cinsinden okunması zordur - bu mod disk temizliği ve dosya yönetimi için pratik bir çözümdür. Detaylar: [windhawk.net/mods/explorer-details-better-file-sizes](https://windhawk.net/mods/explorer-details-better-file-sizes)
 
@@ -167,7 +167,7 @@ Klasör boyutları anında gelir; manuel hesaplamadan belirgin şekilde daha hı
 
 <a id="mod-2"></a>
 
-### 🌐 2- Chrome/Edge Scroll Tabs with Mouse Wheel
+### 🌐 2- Chrome/Edge Scroll Tabs with Mouse Wheel <!-- toc-module -->
 
 Sekme çubuğunun üzerinde fare tekerleği ile kaydırarak sekmeler arasında geçiş yapmanı sağlar. Çok sekme açan kullanıcılar için `Ctrl+Tab` veya tıklamaya gerek kalmadan hızlı navigasyon sunar. Detaylar: [windhawk.net/mods/chrome-edge-scroll-tabs-with-mouse-wheel](https://windhawk.net/mods/chrome-edge-scroll-tabs-with-mouse-wheel)
 
@@ -208,7 +208,7 @@ Sekme çubuğunun üzerinde fare tekerleği ile kaydırarak sekmeler arasında g
 
 <a id="mod-3"></a>
 
-### 🏷️ 3- Taskbar Labels for Windows 11
+### 🏷️ 3- Taskbar Labels for Windows 11 <!-- toc-module -->
 
 Görev çubuğundaki çalışan programlara metin etiketi ekler ve birleştirme davranışını özelleştirir. Windows 11’de yalnızca 2 mod yerel olarak vardır; bu mod 4 modu, sabit buton genişliği, uzun isimlerde `…` kısaltması ve çalışan uygulama göstergesi stillerini sunar. Detaylar: [windhawk.net/mods/taskbar-labels](https://windhawk.net/mods/taskbar-labels)
 
@@ -288,7 +288,7 @@ Bu ayarın özeti:
 
 <a id="mod-4"></a>
 
-### 🔔 4- Windows 11 Notification Center Styler
+### 🔔 4- Windows 11 Notification Center Styler <!-- toc-module -->
 
 Bildirim merkezi, takvim, hızlı ayarlar ve bildirim kartlarının görünümünü özelleştirir. Mod ayarlarından hazır tema seçebilir veya GitHub rehberindeki stil kodlarını yapıştırabilirsin. Detaylar: [windhawk.net/mods/windows-11-notification-center-styler](https://windhawk.net/mods/windows-11-notification-center-styler) · Hazır temalar ve örnekler: [notification center styling guide](https://github.com/ramensoftware/windows-11-notification-center-styling-guide/tree/main)
 
@@ -448,7 +448,7 @@ Bu ayarın özeti:
 
 <a id="mod-5"></a>
 
-### 🚀 5- Windows 11 Start Menu Styler
+### 🚀 5- Windows 11 Start Menu Styler <!-- toc-module -->
 
 Start menüsünün düzenini, renklerini ve bileşenlerini XAML tabanlı `controlStyles` ile özelleştirir. Hazır temalar GitHub rehberinde; arama bölümü ayrıca `webContentStyles` (CSS) ile düzenlenebilir. Detaylar: [windhawk.net/mods/windows-11-start-menu-styler](https://windhawk.net/mods/windows-11-start-menu-styler) · Hazır temalar ve örnekler: [start menu styling guide](https://github.com/ramensoftware/windows-11-start-menu-styling-guide/tree/main)
 
@@ -674,7 +674,7 @@ Bu ayarın özeti:
 
 <a id="mod-6"></a>
 
-### ⚡ 6- Windows 11 Taskbar Styler
+### ⚡ 6- Windows 11 Taskbar Styler <!-- toc-module -->
 
 Görev çubuğunun arka planını, butonlarını, sistem tepsisini ve görsel efektlerini XAML tabanlı `controlStyles` ile özelleştirir. Retro (WinXP, Win7) veya modern (cam, bubble) temalar rehberde hazır. Detaylar: [windhawk.net/mods/windows-11-taskbar-styler](https://windhawk.net/mods/windows-11-taskbar-styler) · Hazır temalar ve örnekler: [taskbar styling guide](https://github.com/ramensoftware/windows-11-taskbar-styling-guide/tree/main)
 
@@ -754,7 +754,7 @@ Bu ayarın özeti:
 
 <a id="mod-7"></a>
 
-### 🎵 7- Taskbar Music Lounge
+### 🎵 7- Taskbar Music Lounge <!-- toc-module -->
 
 Görev çubuğuna yerleşen medya kontrolcüsü; çalan şarkının kapağı, başlığı ve oynat/duraklat/geç kontrollerini Windows 11 DWM stiliyle gösterir. v4 sürümü olay tabanlı çalışır - boştayken CPU kullanımı düşük, görev çubuğu animasyonlarıyla senkron hareket eder. Detaylar: [windhawk.net/mods/taskbar-music-lounge](https://windhawk.net/mods/taskbar-music-lounge)
 
@@ -833,7 +833,7 @@ Bu ayarın özeti:
 
 <a id="mod-8"></a>
 
-### 🔔 8- Taskbar tray system icon tweaks
+### 🔔 8- Taskbar tray system icon tweaks <!-- toc-module -->
 
 Görev çubuğu sistem tepsisindeki (saat yanı) Windows ikonlarını gizler veya görünümünü değiştirir. Temiz/tr minimal tepsi veya “Show desktop” butonu genişliği gibi ince ayarlar için. Detaylar: [windhawk.net/mods/taskbar-tray-system-icon-tweaks](https://windhawk.net/mods/taskbar-tray-system-icon-tweaks)
 

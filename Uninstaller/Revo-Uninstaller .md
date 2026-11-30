@@ -69,6 +69,8 @@ winget install RevoUninstaller.RevoUninstaller
 
 *Çizim: Codex ile üretildi · Uygulama kaldırıldıktan sonra kalanları inceleme.*
 
+**Örnek:** Kaldırılacak örnek programı listeden seç, kendi kaldırıcısının bitmesini bekle ve artık taramasındaki dosyaları incele. Hunter Mode programı bulmaya yardımcı olur. Programın kaldırıcısı eksikse [Revo ve BCU karşılaştırmasındaki](Revo-vs-Bulk-Crap-Uninstaller.md) zorla kaldırma ve sürüm seçeneklerini kontrol et.
+
 ### Hunter Mode
 
 1. Ana pencerede **Hunter Mode** ikonuna tıkla (hedef simgesi)

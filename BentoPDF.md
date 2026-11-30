@@ -72,6 +72,8 @@ Kendi sunucunda, şirket ağında veya air-gap ortamda çalıştırmak isteyenle
 3. Sıralamayı ayarla → işlemi başlat
 4. Birleştirilmiş PDF'i indir
 
+**Örnek:** Ders-notlari.pdf ve Ekler.pdf dosyalarını bu sırayla ekle. Çıkan dosyayı Ders-paketi.pdf olarak kaydedip ilk ve son sayfayı kontrol et. Uygulama işlemi tarayıcıda yapar. Bazı araçlar için ilk açılışta gerekli bileşenler ağdan yüklenebilir.
+
 ### Araç kategorileri (özet)
 
 | Kategori | Örnek araçlar |

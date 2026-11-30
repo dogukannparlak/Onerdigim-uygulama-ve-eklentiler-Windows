@@ -90,6 +90,8 @@ item(title='Merhaba!' cmd=msg('Selam @user.name'))
 3. Kaydet
 4. **Ctrl + sağ tık** (masaüstü veya görev çubuğunda) ile yapılandırmayı yeniden yükle
 
+**Geri alma denemesi:** Değiştireceğin yapılandırma dosyasının bir kopyasını ayır. Bir test öğesi ekleyip Shell’i yeniden yükle ve sağ tık menüsünde göründüğünü kontrol et. Sonuç beklediğin gibi değilse kopyayı geri yükleyip menüyü yeniden yükle.
+
 ### Menüyü yeniden yükleme
 
 - **Ctrl + sağ tık** - Yapılandırmayı yükle

@@ -70,6 +70,8 @@ Alternatif: [GitHub Releases](https://github.com/JosefNemec/Playnite/releases)
 2. Oyuna çift tıkla veya **Play** - ilgili platform üzerinden başlar
 3. Yeni oyun eklediysen **F5** ile kütüphaneyi yenile
 
+**İlk kütüphane:** Kurulumda tek bir mağazayı seç. Mağazanın entegrasyonunda oturum aç, içe aktarım tamamlanınca kütüphaneyi kaynağa göre filtrele ve kurulu bir oyunu başlat. Oyun listede yoksa entegrasyon ve içe aktarma durumunu kontrol et.
+
 ### Manuel oyun / emülatör
 
 1. **Insert** (veya menüden Add Game) → Oyun ekle

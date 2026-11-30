@@ -79,6 +79,8 @@ Scoop ve Chocolatey ile de kurulur: `scoop bucket add extras` + `scoop install e
 3. Paketi seç → **Yükle** / **Install**
 4. Kurulum tamamlanınca listede görünür
 
+**Örnek kontrol:** Aramada aynı adla iki satır çıkarsa satıra tıklayıp **paket kimliği**, **kaynak** ve **yayıncı** bilgilerini karşılaştır. İndirmek istediğin resmî paketle eşleşen satırı seç ve kurulumdan önce kaynağı son kez doğrula.
+
 ### Paket güncelleme ve kaldırma
 
 1. Sol menüden **Güncellemeler** veya **Yüklü paketler** sekmesine git

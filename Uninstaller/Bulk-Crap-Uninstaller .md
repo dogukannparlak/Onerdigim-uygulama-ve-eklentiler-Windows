@@ -81,6 +81,8 @@ Alternatif: [GitHub Releases](https://github.com/Klocman/Bulk-Crap-Uninstaller/r
 
 *Çizim: Codex ile üretildi · Liste, seçim ve artık dosya incelemesi.*
 
+**Örnek:** Kaldırılacağı bilinen iki uygulamayı işaretle. Devam etmeden önce seçim özetinde adları karşılaştır ve kuyruk sırasını kontrol et. Kaldırıcılar bittikten sonra artık taraması açılırsa yayıncısı veya hangi uygulamaya ait olduğu belirsiz öğeleri seçme.
+
 ### Artık temizliği
 
 1. Zaten kaldırılmış bir programın kalıntıları varsa listede ara

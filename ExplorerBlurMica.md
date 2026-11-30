@@ -58,6 +58,13 @@ Kurulumdan sonra aynı klasördeki `config.ini` dosyasını düzenle. Kaydettikt
 
 ### Efekt seçimi
 
+| Görünüm | İlk tercih |
+| --- | --- |
+| Arkadaki içeriği bulanık görmek | Blur |
+| Renkli ve yarı saydam bir görünüm | Acrylic |
+| Duvar kâğıdından ton alan görünüm | Mica |
+
+Değişiklik sorun çıkarırsa varsayılan ayara dön ve Explorer’ı yeniden başlat. Sorun sürerse bu rehberdeki **Kaldırma** bölümüne bak.
 
 | `effect` | Efekt        | Uyumluluk           |
 | -------- | ------------ | ------------------- |
@@ -67,8 +74,10 @@ Kurulumdan sonra aynı klasördeki `config.ini` dosyasını düzenle. Kaydettikt
 | `3`      | Blur (Clear) | Win10 ve Win11      |
 | `4`      | MicaAlt      | Yalnızca Win11      |
 
-
 ### Önerilen ayarlarım
+
+<details markdown="1">
+<summary>Doğukan’ın kişisel ayar örneği</summary>
 
 ```ini
 [config]
@@ -97,6 +106,8 @@ a=120
 - **Renkler** - Açık modda beyaz ton, koyu modda siyah ton; `a` değeri şeffaflığı belirler (0–255)
 
 > 💡 Performans sorununda `a` değerini düşürmeyi veya başka bir efekt türünü dene (`effect=0` Blur, Win11 22H2 sonrasında çalışmaz).
+
+</details>
 
 ---
 

@@ -62,6 +62,10 @@ winget install Stremio.Stremio
 
 ## 🚀 Temel Kullanım
 
+### İlk gezinme
+
+**Keşfet** bölümünden bir içerik sayfası aç. Daha sonra bulabilmek için **Kütüphane**ye ekle ve kayıtlı olduğunu kontrol et. Katalog kaynağını anlamak için **Eklentiler** bölümündeki resmî eklentilere bak. Topluluk eklentileri ve Trakt bağımsız ileri adımlardır.
+
 ### Keşfet ve izleme
 
 1. **Keşfet** sekmesinden film/dizi ara veya kategorilere göz at
@@ -97,6 +101,9 @@ Stremio'nun asıl gücü eklentilerdedir. Eklentiler sunucu tarafında çalış�
 2. Listeden **Install** ile kur
 3. Veya yapılandırma linkini yapıştır (Torrentio gibi)
 
+<details markdown="1">
+<summary>Topluluk eklentisi ve Trakt ayrıntıları</summary>
+
 ### Torrentio yapılandırma
 
 1. [torrentio.strem.fun/configure](https://torrentio.strem.fun/configure) adresine git
@@ -112,6 +119,8 @@ Stremio'nun asıl gücü eklentilerdedir. Eklentiler sunucu tarafında çalış�
 ### Trakt entegrasyonu
 
 Trakt eklentisi kurulduğunda izlediğin bölümler otomatik senkron olur (scrobbling). İzleme istatistikleri, takvim ve kişisel notlar için [Trakt.tv](https://trakt.tv) hesabı gerekir.
+
+</details>
 
 ---
 

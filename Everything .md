@@ -64,7 +64,35 @@ Ayarlar: **Araçlar → Seçenekler** (veya `Ctrl+P`)
 
 ---
 
+## 🚀 Temel Kullanım
+
+### Hızlı arama
+
+1. Everything'i aç
+2. Arama kutusuna yaz - sonuçlar anında listelenir
+3. Dosyaya çift tıkla veya Enter ile aç
+
+![Everything ile sonuçları daraltma (çizim)](assets/everything/arama-cizim.png)
+
+*Çizim: Codex ile üretildi · Dosya adı, biçim ve klasör ayrı arama ipuçlarıdır.*
+
+### Sık kullanılan sorgular
+
+| Sorgu | Sonuç |
+| ----- | ----- |
+| `rapor` | Adında "rapor" geçen dosyalar |
+| `*.pdf` | Tüm PDF dosyaları |
+| `*.jpg \| *.png` | JPG veya PNG dosyaları |
+| `downloads\ *.mp3` | Downloads klasöründeki MP3'ler |
+| `size:>1GB` | 1 GB'dan büyük dosyalar |
+
+> `content:kelime` ile dosya içeriği aranabilir; indekslenmediği için yavaştır.
+
+---
+
 ## 📋 Seçenekler - Son Kullanıcı İçin Önemli Ayarlar
+
+**Önce arama yap:** Örneğin `rapor` dosya adını, `*.pdf` uzantıyı, bilinen klasör yolunu ise arama kapsamını daraltmak için kullan. Ağ sürücüsü ve NTFS dışı konum görünmüyorsa indeks ayarlarını kontrol et.
 
 Sol menüdeki kategorilerden günlük kullanımda işine yarayanlar:
 
@@ -103,32 +131,6 @@ Sol menüdeki kategorilerden günlük kullanımda işine yarayanlar:
 - **Yeniden Oluşturmaya Zorla** - İndeks bozulursa sıfırdan tara
 
 > ETP/FTP ve HTTP Sunucusu gelişmiş özelliklerdir; yalnızca ağ üzerinden erişim gerekiyorsa kullan. Açarsan kullanıcı adı/parola belirle; aksi halde ağdaki herkes dosya adlarını görebilir. ETP/FTP sunucusu Lite sürümde yoktur.
-
----
-
-## 🚀 Temel Kullanım
-
-### Hızlı arama
-
-1. Everything'i aç
-2. Arama kutusuna yaz - sonuçlar anında listelenir
-3. Dosyaya çift tıkla veya Enter ile aç
-
-![Everything ile sonuçları daraltma (çizim)](assets/everything/arama-cizim.png)
-
-*Çizim: Codex ile üretildi · Dosya adı, biçim ve klasör ayrı arama ipuçlarıdır.*
-
-### Sık kullanılan sorgular
-
-| Sorgu | Sonuç |
-| ----- | ----- |
-| `rapor` | Adında "rapor" geçen dosyalar |
-| `*.pdf` | Tüm PDF dosyaları |
-| `*.jpg \| *.png` | JPG veya PNG dosyaları |
-| `downloads\ *.mp3` | Downloads klasöründeki MP3'ler |
-| `size:>1GB` | 1 GB'dan büyük dosyalar |
-
-> `content:kelime` ile dosya içeriği aranabilir; indekslenmediği için yavaştır.
 
 ---
 

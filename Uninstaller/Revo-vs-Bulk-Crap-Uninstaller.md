@@ -14,35 +14,17 @@ Detaylı rehberler: [Revo-Uninstaller .md](Revo-Uninstaller%20.md) · [Bulk-Crap
 
 ## 📊 Hızlı Karşılaştırma
 
-| | Revo Uninstaller | Bulk Crap Uninstaller |
+| İhtiyaç | Revo Uninstaller | Bulk Crap Uninstaller |
 | --- | --- | --- |
-| **Fiyat** | Free + Pro (ücretli) | Tamamen ücretsiz |
-| **Lisans** | Freeware / ticari | Apache 2.0, açık kaynak |
-| **Odak** | Tek program, derin artık tarama | Toplu kaldırma, otomasyon |
-| **Arayüz** | Daha sade, yeni kullanıcı dostu | İşlevsel, güç kullanıcı odaklı |
-| **Artık temizliği** | Güçlü (Güvenli/Orta/Gelişmiş); genişletilmiş tarama Pro'da | Evet, kaldırma sonrası tarama |
-| **Toplu kaldırma** | Yalnızca Pro | Free'de var |
-| **Zorla kaldırma** | Pro | Free'de var |
-| **Hunter Mode** | Evet | Hayır |
-| **Kurulum izleme** | Pro | Hayır |
-| **CLI / otomasyon** | Sınırlı | Konsol arayüzü, listeler |
+| Tek programı kaldır ve artıkları gözden geçir | Free sürümde temel kaldırma ve artık taraması | Tekli ve toplu kaldırma sonrası tarama |
+| Birden çok programı kuyruğa ekle | Pro | Ücretsiz |
+| Bozuk kaldırıcısı olan programı zorla kaldır | Pro | Zorla kaldırma seçeneği |
+| Pencereden uygulamayı tanı | Hunter Mode | Program listesinden seç |
+| Kurulum değişikliklerini izle | Pro | — |
+| Taşınabilir ve uyumlu paketleri listele | Sınırlı | Steam, portable ve Chocolatey gibi ek kaynaklar |
+| Lisans | Freeware ve ücretli Pro | Apache 2.0 |
 
----
-
-## 🔍 Özellik Karşılaştırması
-
-| Özellik | Revo | BCU |
-| ------- | ---- | --- |
-| Normal uygulamalar | ✅ | ✅ |
-| Gizli / korumalı uygulamalar | ⚠️ Sınırlı | ✅ |
-| Taşınabilir (portable) yazılımlar | ❌ | ✅ |
-| Windows Store (UWP) | ✅ (Free'de de var) | ✅ |
-| Steam / Oculus oyunları | ❌ | ✅ |
-| Chocolatey paketleri | ❌ | ✅ |
-| Windows Özellikleri / Update | ❌ | ✅ |
-| Başlangıç yöneticisi | ✅ (Free) | ✅ |
-| Sertifika doğrulama | - | ✅ |
-| Özel kaldırma listeleri | - | ✅ |
+Sürüme özgü daha ayrıntılı adımlar için [Revo Uninstaller](Revo-Uninstaller%20.md) ve [Bulk Crap Uninstaller](Bulk-Crap-Uninstaller%20.md) rehberlerine bak.
 
 ---
 

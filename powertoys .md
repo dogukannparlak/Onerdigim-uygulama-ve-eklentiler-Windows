@@ -66,6 +66,14 @@ winget install -e --id Microsoft.PowerToys
 
 ## 🚀 Temel Kullanım
 
+### İlk üç iş
+
+| İhtiyaç | Başlangıç |
+| --- | --- |
+| Pencereleri düzenle | [FancyZones](#arac-7) modülünü aç, bir şablon seç ve bir pencereyi bir bölgeye yerleştir. |
+| Görüntüdeki metni kopyala | [Text Extractor](#arac-4) modülünü etkinleştir ve yalnız ihtiyacın olan alanı seç. Panoya gelen metni yapıştırıp kontrol et. |
+| Dosyaları toplu yeniden adlandır | Kopya bir klasörde [PowerRename](#arac-16) aç, önizlemedeki eski ve yeni adları kontrol ettikten sonra uygula. |
+
 ### Modül yönetimi
 
 1. PowerToys Settings'i aç
@@ -168,6 +176,9 @@ PowerToys paketinde 30'dan fazla modül vardır; bu rehberde kullandığım **16
 
 ### 🎨 1- Command Palette - Komut Paleti
 
+<details markdown="1">
+<summary>Komut Paleti ayarları ve uzantıları</summary>
+
 > **PowerToys Run'ın halefi olan, ayrı bir modüldür** (PowerToys Run da resmi modül listesinde ayrıca durur). Resmi belgelerdeki varsayılan etkinleştirme tuşu `Win + Alt + Space`.
 
 macOS Spotlight veya Linux dmenu benzeri hızlı başlatıcı ve komut merkezi. Uygulama arama, dosya bulma, hesaplama, sistem komutları ve onlarca yerleşik uzantı sunar. PowerToys Settings'te **Command Palette** / **Komut Paleti** adıyla geçer.
@@ -269,6 +280,8 @@ Komutlara hızlı erişim için isteğe bağlı araç çubuğu - henüz önizlem
 > ⚠️ Eski rehberlerdeki **PowerToys Run → Plugins** yapısı Komut Paleti'nde **Uzantılar** sekmesine karşılık gelir; PowerToys Run ise ayrı bir modül olarak durmaya devam eder. Tam ekranda kısayol çalışmıyorsa **Genel** sekmesindeki tam ekran koruma seçeneklerini veya **3 kez hızlı basma** geçişini kontrol et.
 
 ---
+
+</details>
 
 <a id="arac-2"></a>
 

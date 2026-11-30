@@ -60,6 +60,8 @@ winget install -e --id RamenSoftware.Windhawk
 
 ## 🚀 Temel Kullanım
 
+**İlk deneme:** Katalogdan bir mod seç, **Install** ile etkinleştir ve etkisini ilgili Windows alanında kontrol et. Karşılaştırmak veya eski davranışa dönmek için aynı mod sayfasında devre dışı bırak.
+
 ### Mod kurma
 
 1. Windhawk’ı aç → **Browse for mods** (katalog)
@@ -290,6 +292,9 @@ Bu ayarın özeti:
 
 Bildirim merkezi, takvim, hızlı ayarlar ve bildirim kartlarının görünümünü özelleştirir. Mod ayarlarından hazır tema seçebilir veya GitHub rehberindeki stil kodlarını yapıştırabilirsin. Detaylar: [windhawk.net/mods/windows-11-notification-center-styler](https://windhawk.net/mods/windows-11-notification-center-styler) · Hazır temalar ve örnekler: [notification center styling guide](https://github.com/ramensoftware/windows-11-notification-center-styling-guide/tree/main)
 
+<details markdown="1">
+<summary>Bildirim merkezi temaları ve yapılandırma</summary>
+
 #### Nasıl görünüyor?
 
 ![Bildirim merkezi - koyu acrylic tema, yuvarlatılmış köşeler](assets/windhawk/notification-center-styler.png)
@@ -439,11 +444,16 @@ Bu ayarın özeti:
 
 ---
 
+</details>
+
 <a id="mod-5"></a>
 
 ### 🚀 5- Windows 11 Start Menu Styler
 
 Start menüsünün düzenini, renklerini ve bileşenlerini XAML tabanlı `controlStyles` ile özelleştirir. Hazır temalar GitHub rehberinde; arama bölümü ayrıca `webContentStyles` (CSS) ile düzenlenebilir. Detaylar: [windhawk.net/mods/windows-11-start-menu-styler](https://windhawk.net/mods/windows-11-start-menu-styler) · Hazır temalar ve örnekler: [start menu styling guide](https://github.com/ramensoftware/windows-11-start-menu-styling-guide/tree/main)
+
+<details markdown="1">
+<summary>Başlat menüsü tema ayarları ve örnek yapılandırma</summary>
 
 ![Başlat menüsünde arama, tüm uygulamalar ve sabitlenenlerin konumu (çizim)](assets/windhawk/baslat-duzeni-cizim.png)
 
@@ -660,11 +670,16 @@ Bu ayarın özeti:
 
 ---
 
+</details>
+
 <a id="mod-6"></a>
 
 ### ⚡ 6- Windows 11 Taskbar Styler
 
 Görev çubuğunun arka planını, butonlarını, sistem tepsisini ve görsel efektlerini XAML tabanlı `controlStyles` ile özelleştirir. Retro (WinXP, Win7) veya modern (cam, bubble) temalar rehberde hazır. Detaylar: [windhawk.net/mods/windows-11-taskbar-styler](https://windhawk.net/mods/windows-11-taskbar-styler) · Hazır temalar ve örnekler: [taskbar styling guide](https://github.com/ramensoftware/windows-11-taskbar-styling-guide/tree/main)
+
+<details markdown="1">
+<summary>Görev çubuğu tema ayarları</summary>
 
 #### Ne sağlar?
 
@@ -734,6 +749,8 @@ Bu ayarın özeti:
 > 💡 Cam efekti düzgün görünmüyorsa **Taskbar Background Helper** modunu kur; veya rehberdeki temayı JSON’a ek `controlStyles` ile genişlet.
 
 ---
+
+</details>
 
 <a id="mod-7"></a>
 

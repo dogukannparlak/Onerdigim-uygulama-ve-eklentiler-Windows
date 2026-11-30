@@ -70,6 +70,13 @@ Script indirilir ve WinUtil arayüzü açılır. Her çalıştırmada güncel s�
 
 ## 🚀 Temel Kullanım
 
+| Amaç | Sekme | Önce yapılacak kontrol |
+| --- | --- | --- |
+| Uygulama kur | **Install** | Paket adını ve seçilen yöneticiyi doğrula. |
+| Tek ayarı değiştir | **Tweaks** | Mevcut değeri ve varsa geri alma seçeneğini kaydet. Aynı anda tek değişiklikle sonucu gözle. |
+| Sorun gider | **Config** | İlgili onarım aracını ve etkisini kontrol et. |
+| Güncelleme davranışını düzenle | **Updates** | Mevcut güncelleme politikasını ve varsayılana dönüş seçeneğini incele. |
+
 1. Yönetici PowerShell'de `irm "https://christitus.com/win" | iex` komutunu çalıştır
 2. **Install** sekmesinde uygulamaları işaretle → **Install/Upgrade Applications**
 3. **Tweaks** sekmesinde yalnızca ne yaptığını bildiğin maddeleri seç; önce **Restore Point - Create** ile geri yükleme noktası oluştur
@@ -220,6 +227,9 @@ Genellikle güvenli kabul edilen temel düzenlemeler. Yine de geri yükleme nokt
 
 ### Advanced Tweaks - CAUTION
 
+<details markdown="1">
+<summary>İleri seviye ayarlar ve etkileri</summary>
+
 Sistem davranışını belirgin şekilde değiştirir. Ne yaptığını bilmeden uygulama.
 
 
@@ -248,6 +258,7 @@ Sistem davranışını belirgin şekilde değiştirir. Ne yaptığını bilmeden
 | **O&O ShutUp10++ - Run**                           | Harici gizlilik aracını başlatır                                          | Ayrı pencere açılır                                    |
 | **DNS - Set to:**                                  | Seçilen DNS sağlayıcısını tüm ağ adaptörlerine uygular                    | Default DHCP ile geri alınabilir                       |
 
+</details>
 
 ---
 

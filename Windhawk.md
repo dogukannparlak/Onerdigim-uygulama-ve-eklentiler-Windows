@@ -297,9 +297,9 @@ Bildirim merkezi, takvim, hızlı ayarlar ve bildirim kartlarının görünümü
 
 #### Nasıl görünüyor?
 
-![Bildirim merkezi - koyu acrylic tema, yuvarlatılmış köşeler](assets/windhawk/notification-center-styler.png)
+![Windows 11 bildirim ve takvim alanları ile koyu acrylic tema öğelerini gösteren çizim](assets/windhawk/bildirim-merkezi-cizim.png)
 
-*Kaynak: [Windows rehberi deposunda Doğukan Parlak’ın eklediği ekran görüntüsü](https://github.com/dogukannparlak/Onerdigim-uygulama-ve-eklentiler-Windows/commit/e59edc8) · Lisans: Görsel için ayrı yeniden kullanım lisansı belirtilmemiştir.*
+*Çizim: Codex ile üretildi · Bildirim merkezi ve takvim düzeninin kavram şeması.*
 
 Koyu cam (acrylic) arka plan, gölgeler kaldırılmış, bildirim paneli ve takvim tek blokta; köşeler yuvarlatılmış.
 

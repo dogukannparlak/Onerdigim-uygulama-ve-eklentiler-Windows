@@ -18,16 +18,16 @@ WinToys, Windows Ayarlar uygulamasında dağınık duran veya hiç bulunmayan si
 
 ## ✨ Öne Çıkan Özellikler
 
-WinToys sol menüsünde 6 sekme vardır; rehber bu yapıya göre düzenlenmiştir:
+WinToys 3.x için sık kullanılan sayfalar aşağıda yer alıyor. Ayarlar ayrıca uygulamanın davranışını yönetir.
 
 - **Giriş** - Donanım kartları, canlı CPU/GPU/RAM ve sistem özeti
-- **Uygulamalar** - Kurulu programları listele, kaldır, sıfırla
+- **Uninstaller (Kaldırıcı)** - Kurulu programları listele, kaldır, sıfırla
 - **Hizmetler** - Windows hizmetlerini filtrele, başlat veya durdur
-- **Performans** - Güç planı, oyun ayarları, başlangıç uygulamaları
+- **Optimizations (Optimizasyonlar)** - Güç planı, oyun ayarları, başlangıç uygulamaları
 - **Sağlık** - Temizlik, güncelleme, onarım (DISM/SFC/CHKDSK), pil raporu
 - **İnce Ayarlar** - Masaüstü, Explorer, gizlilik, reklam ve sistem tweak'leri
 
-> 📝 WinToys 3.0'da (Kasım 2026) bazı adlar değişti: **Performans** sayfası artık **Optimizations**, **Uygulamalar** sayfası **Uninstaller**, Giriş'teki **Sistem** kartı **Platform**. Ayrıca bir **Ayarlar (Settings)** sayfası eklendi. Bu rehberdeki başlıklar eski adları kullanır; menüde bulamazsan yeni adına bak. Profil içe/dışa aktarma gibi bazı özellikler isteğe bağlı ücretli **Wintoys+** eklentisinin parçasıdır; temel uygulama ücretsizdir.
+> WinToys 3.x’te eski **Performans** sayfasını **Optimizations**, eski **Uygulamalar** sayfasını **Uninstaller** adıyla bulabilirsin. **Settings** ayrı bir sayfadır. Profil içe/dışa aktarma gibi bazı özellikler isteğe bağlı Wintoys+ eklentisine aittir. [Geliştiricinin 3.0 notları](https://bogdan-patraucean.github.io/about/wintoys/blogs/wintoys-3.0.html).
 
 ---
 
@@ -73,17 +73,17 @@ winget install --id 9P8LTPGCBZXD --source msstore
 2. Bir seçeneğin ne yaptığını anlamak için üzerine gel; açıklama tooltip olarak görünür
 3. Anahtarı değiştir; bazı ayarlar yeniden başlatma isteyebilir (3.0'da bekleyen ayarlar bildirim rozetiyle sol menüde sayılır)
 4. Bir ayarı geri almak için 3.0'daki geri yükleme penceresini kullan; uygulamayı ilk açtığından beri değişen ayarları listeler
-5. Uygulamalar ve Hizmetler listelerinde arama kutusuna hızlı geçmek için **Ctrl + F** kullanılabilir (3.0 ile geldi)
+5. Uninstaller ve Hizmetler listelerinde arama kutusuna hızlı geçmek için **Ctrl + F** kullanılabilir (3.0 ile geldi)
 
 > 💡 Her sekmenin ayrıntısı aşağıda. Hizmet, performans ve ince ayarlarda önce küçük değişiklik yap, sonucu gör.
 
 ---
 
-# 🏠 Giriş
+## 🏠 Giriş
 
 WinToys açıldığında karşına çıkan ilk sekme; bilgisayarının genel durumunu tek bakışta gösterir.
 
-### Donanım kartları
+#### Donanım kartları
 
 
 | Kart            | Ne gösterir         |
@@ -94,7 +94,7 @@ WinToys açıldığında karşına çıkan ilk sekme; bilgisayarının genel dur
 | **Hafıza**      | Toplam RAM          |
 
 
-### Sistem durumu
+#### Sistem durumu
 
 
 | Kart               | Ne gösterir                    |
@@ -105,7 +105,7 @@ WinToys açıldığında karşına çıkan ilk sekme; bilgisayarının genel dur
 | **Performans**     | Genel performans skoru         |
 
 
-### Canlı istatistikler
+#### Canlı istatistikler
 
 Alt panelde anlık veriler görünür:
 
@@ -117,17 +117,17 @@ Alt panelde anlık veriler görünür:
 
 ---
 
-# 📱 Uygulamalar
+## 📱 Uninstaller (Kaldırıcı)
 
 Kurulu tüm programları listeler; arama, filtre ve hızlı eylemler sunar.
 
-### Nasıl kullanılır?
+#### Nasıl kullanılır?
 
-1. Sol menüden **Uygulamalar** sekmesine git
+1. Sol menüden **Uninstaller** sayfasına git
 2. Arama çubuğuyla program bul veya filtre/sıralama menüsünü kullan
 3. Her satırda sürüm, geliştirici, boyut ve kurulum tarihi görünür
 
-### Renk kodları
+#### Renk kodları
 
 
 | Renk        | Tür                              | Örnek                       |
@@ -136,7 +136,7 @@ Kurulu tüm programları listeler; arama, filtre ve hızlı eylemler sunar.
 | 🔵 **Mavi** | Microsoft Store uygulaması (UWP) | Ayarlar, Store uygulamaları |
 
 
-### ⋯ menü eylemleri
+#### ⋯ menü eylemleri
 
 
 | Eylem       | Ne işe yarar                                |
@@ -152,21 +152,21 @@ Kurulu tüm programları listeler; arama, filtre ve hızlı eylemler sunar.
 
 ---
 
-# ⚙️ Hizmetler
+## ⚙️ Hizmetler
 
 Windows arka plan hizmetlerini listeler; durumlarını görmeni ve yönetmeni sağlar.
 
-### Nasıl kullanılır?
+#### Nasıl kullanılır?
 
 1. Sol menüden **Hizmetler** sekmesine git
 2. Arama çubuğu veya filtre menüsüyle hizmet bul
 3. Yeşil çizgi = çalışıyor; çizgi yok = durdurulmuş
 
-### Filtreler
+#### Filtreler
 
 **Tümü** · **Kullanışsız** · **Microsoft** · **Üçüncü taraf** · **Durum** · **Mod**
 
-### ⋯ menü eylemleri
+#### ⋯ menü eylemleri
 
 
 | Eylem              | Ne işe yarar                                             |
@@ -183,17 +183,17 @@ Windows arka plan hizmetlerini listeler; durumlarını görmeni ve yönetmeni sa
 
 ---
 
-# 🚀 Performans
+## 🚀 Optimizations (Optimizasyonlar)
 
 Sistem hızı, güç tüketimi ve oyun performansı için Windows ayarlarını tek ekranda toplar. Her seçeneğin üzerine gelince açıklama tooltip'i görünür.
 
-### Nasıl kullanılır?
+#### Nasıl kullanılır?
 
-1. Sol menüden **Performans** sekmesine git
+1. Sol menüden **Optimizations** sayfasına git
 2. İhtiyacına göre anahtarı aç/kapat
 3. **Başlangıç uygulamaları** için **Yapılandır** butonuna tıkla
 
-### Güç ve performans
+#### Güç ve performans
 
 
 | Ayar                                             | Ne işe yarar                                                                         |
@@ -205,7 +205,7 @@ Sistem hızı, güç tüketimi ve oyun performansı için Windows ayarlarını t
 
 > 💡 **Nihai performans** bazı cihazlarda desteklenmeyebilir; WinToys uyarı gösterir. **VBS** kapatmak güvenliği düşürür - yalnızca performans için bilinçli tercih et.
 
-### Başlangıç uygulamaları
+#### Başlangıç uygulamaları
 
 **Yapılandır** ile açılan listede:
 
@@ -215,7 +215,7 @@ Sistem hızı, güç tüketimi ve oyun performansı için Windows ayarlarını t
 
 Gereksiz başlangıç programlarını kapatmak açılış süresini kısaltır.
 
-### Uygulama ve arka plan
+#### Uygulama ve arka plan
 
 
 | Ayar                            | Ne işe yarar                                             |
@@ -227,7 +227,7 @@ Gereksiz başlangıç programlarını kapatmak açılış süresini kısaltır.
 
 > 💡 **Etkinlik geçmişi** kapalıyken gizlilik artar; Windows zaman çizelgesi ve geçmiş önerileri sınırlanır.
 
-### Görsel ayarlar
+#### Görsel ayarlar
 
 Eski veya düşük donanımlı cihazlar için önerilir.
 
@@ -238,7 +238,7 @@ Eski veya düşük donanımlı cihazlar için önerilir.
 | **Saydamlık**                                         | Başlat menüsü ve görev çubuğu şeffaflık efektleri     |
 
 
-### Oyun ayarları
+#### Oyun ayarları
 
 
 | Ayar                                      | Ne işe yarar                                               |
@@ -249,7 +249,7 @@ Eski veya düşük donanımlı cihazlar için önerilir.
 | **Diskten Hızlı Getirme** (DirectStorage) | Uyumlu SSD ve oyunlarda daha hızlı yükleme                 |
 
 
-### Arka plan hizmetleri
+#### Arka plan hizmetleri
 
 
 | Ayar                                   | Ne işe yarar                                                       |
@@ -263,17 +263,17 @@ Eski veya düşük donanımlı cihazlar için önerilir.
 
 ---
 
-# 🏥 Sağlık
+## 🏥 Sağlık
 
 Sistem bakımı, temizlik, güncelleme ve onarım araçlarını tek ekranda toplar. Kilitlenme, yavaşlık veya disk doluluğu gibi sorunlarda ilk bakılacak bölümdür.
 
-### Nasıl kullanılır?
+#### Nasıl kullanılır?
 
 1. Sol menüden **Sağlık** sekmesine git
 2. Soruna göre ilgili aracı seç (temizlik, onarım, tanılama vb.)
 3. Butonlu işlemlerde (**Denetle**, **Oluştur**, **Tamirat**) işlem bitene kadar bekle
 
-### Tanılama ve hızlı onarım
+#### Tanılama ve hızlı onarım
 
 
 | Araç                | Ne işe yarar                                                    | Eylem                                               |
@@ -286,7 +286,7 @@ Sistem bakımı, temizlik, güncelleme ve onarım araçlarını tek ekranda topl
 
 > 💡 **Bellek teşhis** çalışırken bilgisayar kapanır; kaydedilmemiş işlerini kapat.
 
-### Güncelleme yönetimi
+#### Güncelleme yönetimi
 
 
 | Ayar                        | Ne işe yarar                                                             |
@@ -297,7 +297,7 @@ Sistem bakımı, temizlik, güncelleme ve onarım araçlarını tek ekranda topl
 | **Ortak kurulumcular**      | Yeni çevre birimi takılınca ek kurulum görevlerini çalıştırır            |
 
 
-### Önyükleme ve güç
+#### Önyükleme ve güç
 
 
 | Ayar                 | Ne işe yarar                                                           |
@@ -308,7 +308,7 @@ Sistem bakımı, temizlik, güncelleme ve onarım araçlarını tek ekranda topl
 
 > 💡 **Hızlı başlatma** kapalıyken tam kapatma yapılır; çift önyükleme sorunlarında kapatmayı dene. **Hazırda bekletme** kapalıyken hiberfil.sys silinir ve disk alanı açılır.
 
-### Temizlik
+#### Temizlik
 
 Disk alanı açmak için manuel temizlik seçenekleri:
 
@@ -324,7 +324,7 @@ Disk alanı açmak için manuel temizlik seçenekleri:
 
 > ⚠️ **Sistem Geri Yükleme** temizliği geri alınamaz; önemli noktaları silmeden önce düşün.
 
-### Otomatik bakım
+#### Otomatik bakım
 
 
 | Ayar                   | Ne işe yarar                                    |
@@ -333,11 +333,11 @@ Disk alanı açmak için manuel temizlik seçenekleri:
 | **Akıllı Depolama**    | Geçici sistem dosyalarını otomatik temizler     |
 
 
-### Pil raporu (dizüstü)
+#### Pil raporu (dizüstü)
 
 WinToys → Sağlık → **Pil raporu** → **Oluştur** ile Windows'un standart pil raporu (`battery-report.html`) üretilir. Dosya genelde kullanıcı klasöründe oluşur; tarayıcıda aç.
 
-#### Raporda neler var?
+##### Raporda neler var?
 
 
 | Bölüm                        | Ne gösterir                                                 |
@@ -351,7 +351,7 @@ WinToys → Sağlık → **Pil raporu** → **Oluştur** ile Windows'un standart
 | **Battery life estimates**   | Gözlemlenen tüketime göre tahmini pil ömrü                  |
 
 
-#### Installed batteries - okuma rehberi
+##### Installed batteries - okuma rehberi
 
 
 | Alan                     | Anlamı                                              |
@@ -378,7 +378,7 @@ WinToys → Sağlık → **Pil raporu** → **Oluştur** ile Windows'un standart
 | <%40    | Kritik - acil değişim önerilir    |
 
 
-#### Battery usage - pil oturumları
+##### Battery usage - pil oturumları
 
 Son 7 günde pilde geçen her oturum listelenir:
 
@@ -387,7 +387,7 @@ Son 7 günde pilde geçen her oturum listelenir:
 
 Uzun oturumlar ve yüksek mWh değerleri pilin hangi kullanımlarda hızlı bittiğini gösterir.
 
-#### Battery life estimates - tahmini ömür
+##### Battery life estimates - tahmini ömür
 
 İki sütun vardır:
 
@@ -402,7 +402,7 @@ En alttaki **Since OS install** satırı, kurulumdan bu yana tüm gözlemlere da
 
 > 💡 Raporu ayda bir oluştur; **Battery capacity history** bölümünden kapasite düşüşünü zaman içinde takip edebilirsin. Masaüstü bilgisayarlarda pil bölümü boş veya "no batteries" görünür - normaldir.
 
-### Onar (DISM / SFC / CHKDSK)
+#### Onar (DISM / SFC / CHKDSK)
 
 Kilitlenme, donma, mavi ekran veya başarısız güncelleme sonrası önerilir.
 
@@ -421,11 +421,11 @@ Kilitlenme, donma, mavi ekran veya başarısız güncelleme sonrası önerilir.
 
 ---
 
-# 🔧 İnce Ayarlar
+## 🔧 İnce Ayarlar
 
 Windows'un registry ve Ayarlar uygulamasında dağınık duran tweak'leri kategorilere ayırarak sunar. Her seçeneğin üzerine gelince açıklama tooltip'i görünür.
 
-### Nasıl kullanılır?
+#### Nasıl kullanılır?
 
 1. Sol menüden **İnce Ayarlar** sekmesine git
 2. Kategori başlığını aç (Masaüstü, Başlat Menüsü, Dosya Gezgini…)
@@ -433,7 +433,7 @@ Windows'un registry ve Ayarlar uygulamasında dağınık duran tweak'leri katego
 
 > 💡 Aşağıdaki **Benim ayarım** sütunu kişisel kurulumumu gösterir; senin ihtiyacına göre farklı seçebilirsin.
 
-### Özet - kişisel tercihlerim
+#### Özet - kişisel tercihlerim
 
 - **Gizlilik odaklı:** Telemetri, konum ve reklamlar kapalı; yalnızca CEIP ve hata raporlama açık
 - **Temiz Başlat menüsü:** Bing arama, Store önerileri ve hesap bildirimleri kapalı
@@ -443,7 +443,7 @@ Windows'un registry ve Ayarlar uygulamasında dağınık duran tweak'leri katego
 
 ---
 
-### 🖥️ Masaüstü
+#### 🖥️ Masaüstü
 
 Masaüstü simgeleri, sağ tık menüsü ve duvar kağıdı kalitesi.
 
@@ -463,7 +463,7 @@ Masaüstü simgeleri, sağ tık menüsü ve duvar kağıdı kalitesi.
 
 ---
 
-### 📱 Başlat Menüsü
+#### 📱 Başlat Menüsü
 
 Başlat araması, Store önerileri ve güç menüsü.
 
@@ -480,7 +480,7 @@ Başlat araması, Store önerileri ve güç menüsü.
 
 ---
 
-### 📁 Dosya Gezgini
+#### 📁 Dosya Gezgini
 
 Dosya görünümü, gizli dosyalar ve açılış konumu.
 
@@ -504,7 +504,7 @@ Dosya görünümü, gizli dosyalar ve açılış konumu.
 
 ---
 
-### 🛡️ Gizlilik
+#### 🛡️ Gizlilik
 
 Microsoft'a giden kullanım ve tanılama verileri.
 
@@ -526,7 +526,7 @@ Microsoft'a giden kullanım ve tanılama verileri.
 
 ---
 
-### 📢 Reklamlar
+#### 📢 Reklamlar
 
 Windows içi öneri, ipucu ve tanıtım içerikleri - hepsi kapalı.
 
@@ -548,7 +548,7 @@ Windows içi öneri, ipucu ve tanıtım içerikleri - hepsi kapalı.
 
 ---
 
-### ⚙️ Sistem
+#### ⚙️ Sistem
 
 Günlük kullanımı hızlandıran sistem davranışları.
 
@@ -568,7 +568,7 @@ Günlük kullanımı hızlandıran sistem davranışları.
 
 ---
 
-### 🔐 Yetkili Kullanıcı
+#### 🔐 Yetkili Kullanıcı
 
 Güvenlik riski taşıyabilecek gelişmiş ayarlar - dikkatli kullan.
 
@@ -612,7 +612,7 @@ Güvenlik riski taşıyabilecek gelişmiş ayarlar - dikkatli kullan.
 
 ## 📝 Notlar
 
-> Bu rehber WinToys'un 6 sekmesini (Giriş, Uygulamalar, Hizmetler, Performans, Sağlık, İnce Ayarlar) 2.x arayüzüne göre anlatır; 3.0'daki yeni adlar yukarıdaki nottadır. Hizmet, performans, onarım ve ince ayarlarda acele etme; her seçeneğin üzerine gelince açıklama tooltip'i görünür. İnce Ayarlar bölümündeki **Benim ayarım** sütunu kişisel kurulumu yansıtır.
+> **Benim ayarım** sütunundaki değerler Doğukan’ın kişisel tercihlerini gösterir. Bir sistem ayarını değiştirmeden önce uygulamadaki açıklamayı ve geri alma seçeneğini kontrol et.
 
 ---
 

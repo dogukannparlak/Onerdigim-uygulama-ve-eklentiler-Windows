@@ -100,11 +100,11 @@ Script indirilir ve WinUtil arayüzü açılır. Her çalıştırmada güncel s�
 
 ---
 
-# 📦 Install
+## 📦 Install
 
 Popüler yazılımları kategoriler halinde listeler; işaretlediklerini toplu kurar, kaldırır veya günceller.
 
-## Sol panel - Actions
+### Sol panel - Actions
 
 
 | Düğme / öğe                        | Ne işe yarar                                                                            |
@@ -120,7 +120,7 @@ Popüler yazılımları kategoriler halinde listeler; işaretlediklerini toplu k
 | **Show Installed Apps**            | Sistemde kurulu olanları otomatik işaretler                                             |
 
 
-## Kategoriler
+### Kategoriler
 
 Uygulamalar şu kategorilere ayrılır; her kategoride onlarca program bulunur:
 
@@ -140,7 +140,7 @@ Uygulamalar şu kategorilere ayrılır; her kategoride onlarca program bulunur:
 
 Tam liste arayüzde görünür; sürüme göre uygulama eklenip çıkarılabilir.
 
-## Nasıl kullanılır?
+### Nasıl kullanılır?
 
 1. **Install** sekmesine git
 2. Kategorilerden ihtiyacın olan uygulamaları işaretle
@@ -152,11 +152,11 @@ Tam liste arayüzde görünür; sürüme göre uygulama eklenip çıkarılabilir
 
 ---
 
-# ⚙️ Tweaks
+## ⚙️ Tweaks
 
 Windows gizlilik, performans ve arayüz ayarlarını toplu veya tek tek uygular. Değişiklikler kayıt defteri, servisler veya uygulama kaldırma yoluyla yapılır.
 
-## Kullanım akışı
+### Kullanım akışı
 
 1. **Recommended Selections** ile başla:
   - **Standard** - Yaygın gizlilik ve temizlik tweak'leri
@@ -169,7 +169,7 @@ Windows gizlilik, performans ve arayüz ayarlarını toplu veya tek tek uygular.
 
 > ⚠️ Bu sekmedeki ayarlar sistemi ciddi şekilde değiştirir. Emin değilsen **Standard** veya **Minimal** ile başla. Her maddenin üzerine gelince İngilizce açıklama tooltip'i görünür.
 
-## Ek araçlar
+### Ek araçlar
 
 
 | Öğe                      | Ne işe yarar                                                                                               |
@@ -178,7 +178,7 @@ Windows gizlilik, performans ve arayüz ayarlarını toplu veya tek tek uygular.
 | **DNS - Set to:**        | Sistem DNS'ini seçilen sağlayıcıya ayarlar (Default DHCP, Google, Cloudflare, Quad9, OpenDNS, AdGuard vb.) |
 
 
-## Performance Plans
+### Performance Plans
 
 
 | Düğme                                      | Ne işe yarar                                           |
@@ -189,7 +189,7 @@ Windows gizlilik, performans ve arayüz ayarlarını toplu veya tek tek uygular.
 
 ---
 
-## Essential Tweaks
+### Essential Tweaks
 
 Genellikle güvenli kabul edilen temel düzenlemeler. Yine de geri yükleme noktası oluşturman önerilir.
 
@@ -218,7 +218,7 @@ Genellikle güvenli kabul edilen temel düzenlemeler. Yine de geri yükleme nokt
 
 ---
 
-## Advanced Tweaks - CAUTION
+### Advanced Tweaks - CAUTION
 
 Sistem davranışını belirgin şekilde değiştirir. Ne yaptığını bilmeden uygulama.
 
@@ -251,7 +251,7 @@ Sistem davranışını belirgin şekilde değiştirir. Ne yaptığını bilmeden
 
 ---
 
-## Customize Preferences
+### Customize Preferences
 
 Toggle anahtarları: **açık** = madde adındaki özellik etkin, **kapalı** = devre dışı. Run Tweaks ile birlikte uygulanır.
 
@@ -286,11 +286,11 @@ Toggle anahtarları: **açık** = madde adındaki özellik etkin, **kapalı** = 
 
 ---
 
-# 🔧 Config
+## 🔧 Config
 
 Windows özelliklerini aç/kapat, sistem onarımı çalıştır ve klasik yönetim panellerine kısayol eriş.
 
-## Features
+### Features
 
 İşaretle → **Run Features** ile uygula. Bazı özellikler yeniden başlatma gerektirir.
 
@@ -308,7 +308,7 @@ Windows özelliklerini aç/kapat, sistem onarımı çalıştır ve klasik yönet
 | **Legacy F8 Boot Recovery - Disable**                  | F8 menüsünü kapatır; daha hızlı önyükleme           |
 
 
-## Fixes
+### Fixes
 
 Tek tıkla sistem onarımı. Sorun yaşamadan rastgele çalıştırma.
 
@@ -323,13 +323,13 @@ Tek tıkla sistem onarımı. Sorun yaşamadan rastgele çalıştırma.
 | **WinGet - Reinstall**           | Windows Package Manager'ı yeniden kurar                                |
 
 
-## Legacy Windows Panels
+### Legacy Windows Panels
 
 İlgili Windows aracını doğrudan açar:
 
 Computer Management · Control Panel · Network Connections · Power Panel · Printer Panel · Region · Sound Settings · System Properties · Time and Date · Windows Restore
 
-## PowerShell Profile (PowerShell 7+ Only)
+### PowerShell Profile (PowerShell 7+ Only)
 
 
 | Düğme                                | Ne işe yarar                                                     |
@@ -338,7 +338,7 @@ Computer Management · Control Panel · Network Connections · Power Panel · Pr
 | **CTT PowerShell Profile - Remove**  | CTT profilini kaldırır; varsayılana döner                        |
 
 
-## Remote Access
+### Remote Access
 
 
 | Düğme                       | Ne işe yarar                                |
@@ -350,17 +350,17 @@ Computer Management · Control Panel · Network Connections · Power Panel · Pr
 
 ---
 
-# 🔄 Updates
+## 🔄 Updates
 
 Windows Update politikasını üç hazır profilden biriyle yapılandırır.
 
-## Default Settings
+### Default Settings
 
 Windows Update'i fabrika varsayılanına döndürür. WinUtil'in daha önce uyguladığı güncelleme politikalarını ve ilgili Group Policy ayarlarını siler.
 
 **Kim için:** Güncelleme ayarlarını eski haline almak isteyenler.
 
-## Security Settings
+### Security Settings
 
 Dengeli güvenlik profili (Windows **Pro** gerekir - Group Policy kullanır):
 
@@ -372,7 +372,7 @@ Dengeli güvenlik profili (Windows **Pro** gerekir - Group Policy kullanır):
 
 > 💡 Windows **Home** sürümünde Group Policy olmadığı için bu profilin bir kısmı uygulanmayabilir.
 
-## Disable All Updates - Önerilmez
+### Disable All Updates - Önerilmez
 
 Tüm Windows güncellemelerini tamamen kapatır. Güvenlik yamaları da gelmez; sistem savunmasız kalır.
 

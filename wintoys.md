@@ -10,7 +10,7 @@
 
 WinToys, Windows Ayarlar uygulamasında dağınık duran veya hiç bulunmayan sistem yönetimi araçlarını tek yerde toplar. Donanım bilgisi, uygulama kaldırma, hizmet yönetimi, temizlik ve gizlilik ayarları gibi işlemleri terminal veya registry açmadan yapmanı sağlar. Windows'un yerleşik araçlarına kıyasla daha hızlı erişim ve açıklayıcı arayüz sunar.
 
-![WinToys sekme haritası (çizim)](assets/wintoys/sekmeler-cizim.png)
+![WinToys 3.x menüleri için Uninstaller, Optimizations ve Settings seçim çizimi](assets/wintoys/wintoys-3-sekmeler.png)
 
 *Çizim: Codex ile üretildi · İşlem türüne göre gidilecek bölüm.*
 
@@ -96,7 +96,7 @@ WinToys açıldığında karşına çıkan ilk sekme; bilgisayarının genel dur
 
 | Kart            | Ne gösterir         |
 | --------------- | ------------------- |
-| **Sistem**      | Bilgisayar modeli   |
+| **Platform**    | Bilgisayar modeli ve sistem bilgileri |
 | **İşlemci**     | CPU marka ve modeli |
 | **Ekran Kartı** | GPU bilgisi         |
 | **Hafıza**      | Toplam RAM          |
@@ -599,6 +599,12 @@ Güvenlik riski taşıyabilecek gelişmiş ayarlar - dikkatli kullan.
 ---
 
 </details>
+
+## ⚙️ Settings (Ayarlar)
+
+Uygulamanın nasıl açılacağını ve bölümlerin ilk durumda açık veya kapalı olmasını Settings sayfasından yönet. Sistem ayarını değiştirmek için ilgili işlemin kendi sayfasını kullan. [3.x sürüm notları](https://bogdan-patraucean.github.io/about/wintoys/changelog.html).
+
+---
 
 ## ⚠️ Bilinen Sorunlar ve Çözümleri
 

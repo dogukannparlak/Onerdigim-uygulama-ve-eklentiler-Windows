@@ -10,6 +10,11 @@
 
 Monitorian, Windows'un yerleşik parlaklık kontrolünün ötesinde harici monitörleri DDC/CI üzerinden yönetir. Her monitör için ayrı kaydırıcı sunar; istersen hepsini birlikte ayarlayabilirsin. Türkçe dil desteği vardır.
 
+![Monitorian parlaklık kaydırıcıları (çoklu monitör)](assets/monitorian/monitorian.png)
+
+*Kaynak: https://github.com/emoacht/monitorian (Images/Screenshot_main.png) · Lisans: MIT*
+
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

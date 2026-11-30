@@ -10,6 +10,15 @@
 
 Nilesoft Shell, Dosya Gezgini, masaüstü ve görev çubuğundaki bağlam menüsünü metin tabanlı `shell.nss` dosyasıyla yönetir. Windows'un kalabalık sağ tık menüsünden kurtulmak, WinRAR/7-Zip gibi üçüncü parti girişleri düzenlemek veya tek tıkla uygulama/komut eklemek isteyenler için uygundur. Registry düzenlemek yerine okunabilir bir yapılandırma dosyası kullanır.
 
+![Nilesoft Shell ile özelleştirilmiş sağ tık menüsü (File manage alt menüsü)](assets/nilesoft-shell/nilesoft-file.png)
+
+*Kaynak: https://github.com/moudey/Shell (screenshots/file-manage.png) · Lisans: MIT*
+
+![Nilesoft Shell ile özelleştirilmiş sağ tık menüsü (View alt menüsü)](assets/nilesoft-shell/nilesoft-view.png)
+
+*Kaynak: https://github.com/moudey/Shell (screenshots/view.png) · Lisans: MIT*
+
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

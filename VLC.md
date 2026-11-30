@@ -10,6 +10,11 @@ Güncel · Windows / Android · Ücretsiz / açık kaynak · Medya
 
 VLC, VideoLAN tarafından geliştirilen evrensel bir medya oynatıcısıdır. MP4, MKV, AVI, MP3, FLAC ve yüzlerce formatı ek yazılım kurmadan açar. Windows Media Player veya tarayıcı oynatıcıların açamadığı dosyaları, bozuk veya yarım kalmış medyayı bile çoğu zaman oynatabilir.
 
+![VLC media player Windows 11 üzerinde video oynatırken](assets/vlc/vlc.jpg)
+
+*Kaynak: Wikimedia Commons, Big Buck Bunny viewed on VLC in Italian running on Windows 11.png (https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_viewed_on_VLC_in_Italian_running_on_Windows_11.png) · Lisans: CC BY-SA 4.0*
+
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

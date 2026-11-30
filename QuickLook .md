@@ -10,6 +10,11 @@
 
 QuickLook, Dosya Gezgini, masaüstü ve Aç/Kaydet pencerelerinde seçili dosyayı tek tuşla önizlemeni sağlar. Resim, PDF, video, metin ve Office dosyalarını ayrı program açmadan hızlıca kontrol etmek isteyenler için idealdir. Windows'un yerleşik önizlemesinden farklı olarak ok tuşlarıyla klasördeki diğer dosyalar arasında gezinebilirsin.
 
+![QuickLook önizleme akışı (çizim)](assets/quicklook/quicklook.png)
+
+*Çizim: Claude ile üretildi*
+
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

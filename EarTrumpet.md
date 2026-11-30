@@ -10,6 +10,11 @@ Güncel · Windows 10/11 · Ücretsiz · Sistem Araçları
 
 EarTrumpet, Windows'un varsayılan ses karıştırıcısının ötesinde uygulama bazlı ses kontrolü sunar. Discord, tarayıcı, oyun ve medya oynatıcısının sesini birbirinden bağımsız ayarlayabilir; kulaklık, hoparlör veya HDMI çıkışı arasında geçiş yapabilirsin. Microsoft Store Community Choice Awards 2022 kazananıdır.
 
+![EarTrumpet tepsi simgesi eylemleri (çizim)](assets/eartrumpet/eartrumpet.png)
+
+*Çizim: Claude ile üretildi*
+
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

@@ -10,6 +10,11 @@ Güncel · Windows 10/11 · Ücretsiz / açık kaynak · Sistem Araçları
 
 UniGetUI (eski adı WingetUI; Mart 2026'dan beri Devolutions tarafından sürdürülüyor, MIT lisanslı ve ücretsiz), Windows'ta komut satırı bilgisi gerektirmeden yazılım kurulumu ve güncellemesi yapmanı sağlar. WinGet, Chocolatey, Scoop, pip, npm ve .NET Tool paketlerini tek yerden yönetir. Bu repodaki diğer uygulama rehberlerinde geçen "UniGetUI ile kur" yöntemi bu aracı kullanır.
 
+![UniGetUI yazılım güncellemeleri ekranı](assets/unigetui/unigetui.png)
+
+*Kaynak: https://github.com/Devolutions/UniGetUI (media/UniGetUI-Image.png) · Lisans: MIT*
+
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

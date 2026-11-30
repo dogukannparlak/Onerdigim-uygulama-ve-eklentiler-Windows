@@ -10,6 +10,11 @@ Güncel · Windows 10/11 · Ücretsiz / açık kaynak · İndirme
 
 qBittorrent, dosyaları merkezi sunucudan değil diğer kullanıcılardan (P2P) parçalar halinde indiren BitTorrent protokolünü kullanan bir istemcidir. `.torrent` dosyası veya magnet link ile indirme başlatılır. µTorrent'e reklamsız alternatif olarak bilinir; Web arayüzü, arama ve RSS desteği sunar. Yerleşik arama motoru eklentileri Python gerektirir (Windows kurucusuyla gelmez; Python'u ayrıca kurman gerekir).
 
+![qBittorrent 5.0.1 ana penceresi (Windows)](assets/qbittorrent/qbit.jpg)
+
+*Kaynak: Wikimedia Commons, QBittorrent 5.0.1 screenshot.png (https://commons.wikimedia.org/wiki/File:QBittorrent_5.0.1_screenshot.png) · Lisans: GPL*
+
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

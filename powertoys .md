@@ -12,6 +12,11 @@ PowerToys, Windows deneyimini güçlendiren ücretsiz ve açık kaynaklı bir ar
 
 > En güncel bilgi için [Microsoft PowerToys resmi sitesini](https://learn.microsoft.com/tr-tr/windows/powertoys) ve kurulu uygulamadaki **PowerToys Settings** ekranını kontrol et. Modül listesi, kısayollar ve ayar adları sürüme göre değişebilir.
 
+![PowerToys modül simgeleri](assets/powertoys/powertoys.png)
+
+*Kaynak: https://github.com/microsoft/PowerToys (doc/images/readme/pt-hero.dark.png) · Lisans: MIT*
+
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

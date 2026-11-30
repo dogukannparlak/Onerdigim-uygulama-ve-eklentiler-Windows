@@ -10,6 +10,11 @@
 
 Bulk Crap Uninstaller (BCU), Windows'un yerleşik kaldırıcısının ötesinde gizli, taşınabilir, Steam, UWP ve Chocolatey paketlerini de algılar. Önce programın kendi kaldırıcısını çalıştırır; ardından artıkları tarar. Bloatware temizliği veya format öncesi toplu kaldırma için idealdir; tamamen ücretsiz ve açık kaynaktır.
 
+![Bulk Crap Uninstaller ana penceresi](../assets/bulk-crap-uninstaller/bcu.png)
+
+*Kaynak: https://github.com/Klocman/Bulk-Crap-Uninstaller (gh-pages/assets/1.png) · Lisans: Apache-2.0*
+
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

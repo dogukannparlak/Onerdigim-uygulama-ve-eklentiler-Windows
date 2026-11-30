@@ -10,6 +10,11 @@ Güncel · Windows · Açık kaynak (LGPL) · Sistem Araçları
 
 7-Zip, Igor Pavlov tarafından geliştirilen ücretsiz bir arşiv yöneticisidir. Windows'un yerleşik ZIP desteğine kıyasla daha yüksek sıkıştırma (özellikle 7z formatında), AES-256 şifreleme ve 60'tan fazla arşiv formatını açma imkânı sunar. Reklamsızdır ve düşük bellek kullanır.
 
+![7-Zip dosya yöneticisi ana penceresi](assets/7-zip/7zip.png)
+
+*Kaynak: Wikimedia Commons, 7-zip FileManager En.jpg (https://commons.wikimedia.org/wiki/File:7-zip_FileManager_En.jpg) · Lisans: LGPL*
+
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

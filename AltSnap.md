@@ -10,6 +10,11 @@
 
 AltSnap, Linux'taki gibi **Alt + sürükle** ile pencere taşımayı Windows'a getirir. Başlık çubuğuna hassas tıklama zorunluluğu kalkar; pencere içinde istediğin yerden tutup hareket ettirebilirsin. [AltDrag](https://stefansundin.github.io/altdrag/)'in güncel ve sürdürülen sürümüdür.
 
+![AltSnap pencere taşıma ve yeniden boyutlandırma kısayolları (çizim)](assets/altsnap/altsnap.png)
+
+*Çizim: Claude ile üretildi*
+
+
 ---
 
 ## ✨ Öne Çıkan Özellikler

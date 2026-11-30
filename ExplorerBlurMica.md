@@ -14,6 +14,11 @@ ExplorerBlurMica, yalnızca **Dosya Gezgini** pencerelerine cam benzeri arka pla
 
 > ⚠️ **Güven notu:** ExplorerBlurMica, Dosya Gezgini'ne (explorer.exe) bir DLL yükleyerek çalışır ve geliştirici 2.0.0 sürümünden beri tam kaynak kodunu yayımlamıyor; yani yüklenen kodu dışarıdan denetlemek mümkün değil. Yalnız resmi [GitHub Releases](https://github.com/Maplespe/ExplorerBlurMica/releases) sayfasından indir; Explorer çöküyor ya da antivirüs uyarı veriyorsa kaldırıp ilk sürüme dön.
 
+![ExplorerBlurMica ile Dosya Gezgini'nde Mica/blur efekti (Çince arayüz)](assets/explorerblurmica/ebm.jpg)
+
+*Kaynak: https://github.com/Maplespe/ExplorerBlurMica (screenshot/012949.png) · Lisans: LGPL-3.0*
+
+
 ---
 
 ## ✨ Öne Çıkan Özellikler
